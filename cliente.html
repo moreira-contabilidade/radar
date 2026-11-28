@@ -413,6 +413,41 @@ html.cliente .appbox .appbtns{margin-top:8px}
 html.cliente .appbox .appbtns button{min-height:38px;font-size:14px;padding:0 12px}
 @media(max-width:520px){html.cliente .cnav button{min-height:118px;padding:14px}html.cliente .cnav small{display:none}.nxt{grid-template-columns:76px 1fr;padding:16px;gap:14px}.nxdia b{font-size:36px}html.cliente .hero h1{font-size:27px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* ===== Portal de notícias do cliente ===== */
+html.cliente .cnav{display:flex;gap:4px;background:#fff;border:1px solid #E1E7EF;border-radius:14px;padding:4px;margin:0 0 16px;position:sticky;top:0;z-index:30;grid-template-columns:none}
+html.cliente .cnav button{flex:1;min-height:44px;padding:8px 6px;border:0;border-radius:10px;background:none;color:#41516A;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:6px;box-shadow:none}
+html.cliente .cnav button b{font-size:15px}
+html.cliente .cnav button[aria-selected="true"]{background:#1D2E46;color:#fff}
+html.cliente .cnav .cnt{position:static;background:#D9B54A;color:#1D2E46;font-style:normal;font-size:11.5px;font-weight:800;border-radius:999px;min-width:20px;height:20px;display:inline-grid;place-items:center;padding:0 5px}
+html.cliente .cnav .cnt[hidden]{display:none}
+.nxbar{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:#fff;border:1px solid #E1E7EF;border-left:5px solid #355380;border-radius:14px;padding:10px 14px;margin:0 0 14px;font:inherit;color:#1D2E46;cursor:pointer}
+.nxbar.urg{border-left-color:#B42318}.nxbar .nxd b{font-size:20px;font-weight:800}.nxbar .nxt2{flex:1;font-weight:600;font-size:15px;line-height:1.3}.nxbar small{display:block;color:#5A6B82;font-weight:600;font-size:12.5px}.nxbar.urg small{color:#B42318}.nxbar .garr{font-size:24px;color:#A6841F}
+.chap{display:inline-block;font-size:13.5px;font-weight:700;color:#355380;margin-bottom:4px}.chap.dp{color:#8A6A10}
+.qnd{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:#6B7A90;background:none;padding:0;margin:0}
+.man{display:grid;grid-template-columns:1fr;background:#fff;border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;border:1px solid #E1E7EF;margin:0 0 18px}
+.manimg{background:#1D2E46;display:flex;justify-content:center;max-height:340px;overflow:hidden}.manimg img{width:100%;max-width:420px;height:auto;object-fit:cover;object-position:top;display:block}
+.mantxt{padding:16px 18px 18px}.man h2{font-size:25px;line-height:1.2;margin:2px 0 8px;color:#1D2E46;letter-spacing:-.01em}.man .mantxt>p{margin:0 0 10px;color:#41516A;font-size:16.5px;line-height:1.5}
+@media(min-width:760px){.man{grid-template-columns:300px 1fr}.manimg{max-height:none}.mantxt{padding:22px 24px;align-self:center}.man h2{font-size:28px}}
+.fhead{font-size:19px;color:#1D2E46;margin:22px 0 8px;padding-bottom:8px;border-bottom:2px solid #1D2E46}
+.feed{display:flex;flex-direction:column}
+.fit{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:start;padding:14px 2px;border-bottom:1px solid #E1E7EF;text-decoration:none;color:inherit}
+.fit:hover h3{color:#355380}
+.fico{width:64px;height:64px;border-radius:14px;background:#EAF0F8;display:grid;place-items:center;font-size:30px}.fico.dp{background:#FFF4D9}
+.fit h3{font-size:17.5px;line-height:1.3;margin:0 0 6px;color:#1D2E46}
+.mdet{background:#fff;border:1px solid #F1C9C4;border-radius:14px;margin:0 0 12px}.mdet>summary{cursor:pointer;list-style:none;padding:12px 14px;font-weight:700;color:#B42318;display:flex;gap:10px;align-items:center}.mdet>summary::-webkit-details-marker{display:none}.mdet .mbox{margin:0 12px 12px;border:0;box-shadow:none}.mdet .mbox .mhead{display:none}.mdet .mico{width:24px;height:24px;border-radius:50%;background:#B42318;color:#fff;display:inline-grid;place-items:center;font-size:14px}
+html.cliente .gbanner{border-radius:14px;margin:0 0 12px;padding:12px 14px;background:#fff;color:#1D2E46;border:1px solid #E1E7EF}html.cliente .gbanner small{color:#5A6B82}html.cliente .gbanner .gbico{background:none;font-size:26px;width:auto}html.cliente .gbanner .garr{color:#A6841F}
+.mat{background:#fff;border-radius:18px;padding:18px 18px 22px;border:1px solid #E1E7EF}
+.mat .voltar{border:0;background:none;color:#355380;font:inherit;font-weight:700;padding:0 0 12px;cursor:pointer}
+.mat h1{font-size:28px;line-height:1.18;margin:4px 0 10px;color:#1D2E46;letter-spacing:-.01em}.mat .linha{font-size:18px;line-height:1.5;color:#2E3E56;margin:0 0 10px}
+.mat .qnd{margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid #E1E7EF}.mat .qnd a{color:#355380}
+.mat h2{font-size:19px;color:#1D2E46;margin:22px 0 8px}.mat p{line-height:1.6}.mtexto p{margin:0 0 12px;color:#2E3E56;line-height:1.65}
+.matimg{margin:20px 0 0;text-align:center}.matimg img{width:100%;max-width:360px;border-radius:12px;display:block;margin:0 auto 8px}
+.crow2{margin:4px 0 12px}.lnkpdf{color:#355380;font-weight:700}
+.agl{display:flex;flex-direction:column;gap:6px}.agn{font-size:14px!important;color:#5A6B82!important}
+html.cliente #cnext{margin:0}
+@media(max-width:520px){html.cliente .appbox.apptopo .appico{display:none}html.cliente .appbox.apptopo{padding:10px 12px}html.cliente .appbox .apptxt b{font-size:14.5px}html.cliente .appbox .appbtns{gap:6px}}
+.mat .cacao2{background:#FFF8E6;border-left:0;border-radius:14px;font-weight:600}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1D2E46">
@@ -469,10 +504,10 @@ html.cliente .appbox .appbtns button{min-height:38px;font-size:14px;padding:0 12
   </section>
   <div id="capp" hidden>
     <div id="cnext"></div>
-    <p class="cpergunta">Sobre o que você quer saber?</p>
-    <div class="cnav" role="tablist" aria-label="Área">
-      <button role="tab" data-a="fiscal" aria-selected="true"><span class="cico" aria-hidden="true">🧾</span><span><b>Impostos e notas</b><small>Fiscal: impostos, notas fiscais e declarações</small></span><em class="cnt" data-cnt="fiscal"></em></button>
-      <button role="tab" data-a="dp" aria-selected="false"><span class="cico dp" aria-hidden="true">👷</span><span><b>Funcionários</b><small>Departamento Pessoal: salário, FGTS, escalas e feriados</small></span><em class="cnt" data-cnt="dp"></em></button>
+    <div class="cnav" role="tablist" aria-label="Seções">
+      <button role="tab" data-a="todas" aria-selected="true"><b>Tudo</b><em class="cnt" data-cnt="todas"></em></button>
+      <button role="tab" data-a="fiscal" aria-selected="false"><b>Impostos</b><em class="cnt" data-cnt="fiscal"></em></button>
+      <button role="tab" data-a="dp" aria-selected="false"><b>Funcionários</b><em class="cnt" data-cnt="dp"></em></button>
     </div>
     <nav class="cview" role="tablist" aria-label="O que ver"><button role="tab" data-v="nov" aria-selected="true"><i aria-hidden="true">📰</i>Novidades</button><button role="tab" data-v="cal" aria-selected="false"><i aria-hidden="true">📅</i>Prazos</button><button role="tab" data-v="siglas" aria-selected="false"><i aria-hidden="true">📖</i>Siglas</button><a class="cwa" href="https://wa.me/5594991198085?text=Ol%C3%A1%2C%20Moreira!%20Tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener"><i aria-hidden="true">💬</i>WhatsApp</a></nav>
     <div id="cappBox"></div>
@@ -672,7 +707,7 @@ function clienteItem(i){const u=safeUrl(i.fonte_url);const fale='https://wa.me/'
 /* ===== Área do cliente v4 ===== */
 let cCidade=(()=>{try{return localStorage.getItem('radar_cidade')||''}catch(e){return ''}})();
 const CIDADES=['Marabá','Parauapebas','Castanhal','Xinguara','Itupiranga'];
-let cArea=(()=>{try{return localStorage.getItem('radar_area')||'fiscal'}catch(e){return 'fiscal'}})(),cView='nov';
+let cArea=(()=>{try{return localStorage.getItem('radar_area')||'todas'}catch(e){return 'todas'}})(),cView='nov',cLer='';
 const vistosAntes=(()=>{try{const v=localStorage.getItem('radar_vistos_c');return v?JSON.parse(v):null}catch(e){return null}})();
 let vistosSalvo=false;
 const isNovo=i=>vistosAntes&&!vistosAntes.includes(i.id);
@@ -738,13 +773,13 @@ function oQueFazer(p){const t=p.titulo;if(p.tipo==='feriado')return p.cidade?'Fe
   if(p.tipo==='declaracao'||/eSocial|DCTFWeb|EFD|declara/i.test(t))return 'A Moreira entrega. Envie a tempo as notas, a folha e os documentos do mês.';
   return 'Fique atento a esta data.'}
 function renderSemana(){const t=hoje();const DS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
-  let ps=allP().filter(p=>p.data>=t&&ddiff(p.data)<=7&&prazoArea(p)===cArea&&(!p.cidade||!cCidade||p.cidade===cCidade));
+  let ps=allP().filter(p=>p.data>=t&&ddiff(p.data)<=7&&(cArea==='todas'||prazoArea(p)===cArea)&&(!p.cidade||!cCidade||p.cidade===cCidade));
   const seen=new Set();ps=ps.filter(p=>{const k=p.data+'|'+amigo(p);if(seen.has(k))return false;seen.add(k);return true});
-  const extra=[];if(cArea==='dp'&&t<='2026-12-16'){const k=ddiff('2026-12-16');extra.push(`<li class="sq-escala"><span class="sqdia"><b>16/12</b><small>${k===0?'hoje':'em '+k+' dias'}</small></span><span class="sqtxt"><b>Nova escala: 42 horas e 2 folgas por semana</b><small>Monte a escala nova de cada funcionário e envie para a Moreira conferir. Escala errada gera multa.</small></span></li>`)}
+  const extra=[];if(cArea!=='fiscal'&&t<='2026-12-16'){const k=ddiff('2026-12-16');extra.push(`<li class="sq-escala"><span class="sqdia"><b>16/12</b><small>${k===0?'hoje':'em '+k+' dias'}</small></span><span class="sqtxt"><b>Nova escala: 42 horas e 2 folgas por semana</b><small>Monte a escala nova de cada funcionário e envie para a Moreira conferir. Escala errada gera multa.</small></span></li>`)}
   const lis=ps.map(p=>{const id=p.id||p.data+amigo(p);const k=ddiff(p.data);const feito=FEITOS.includes(id);const dt=new Date(p.data+'T12:00:00');
     return `<li class="${feito?'ok':''}${k<=1?' urg':''}"><span class="sqdia"><b>${esc(p.data.slice(8))}/${esc(p.data.slice(5,7))}</b><small>${k===0?'hoje':k===1?'amanhã':DS[dt.getDay()]}</small></span><span class="sqtxt"><b>${esc(p.tipo==='feriado'?p.titulo:amigo(p))}</b><small>${esc(oQueFazer(p))}</small></span><label class="sqok"><input type="checkbox" data-feito="${esc(id)}" ${feito?'checked':''}><span>Feito</span></label></li>`}).join('');
-  if(!lis&&!extra.length)return `<section class="sqbox vazio"><b>O que fazer esta semana</b><p>Nada vence nos próximos 7 dias em ${cArea==='dp'?'Departamento Pessoal':'Fiscal'}.</p></section>`;
-  return `<section class="sqbox"><div class="sqhead"><b>O que fazer esta semana</b><small>${cArea==='dp'?'Departamento Pessoal':'Fiscal'} · próximos 7 dias${cArea==='dp'&&cCidade?' · '+esc(cCidade):''}</small></div><ul>${extra.join('')}${lis}</ul><small class="sqnota">Marque "Feito" para se organizar. A marcação fica só neste aparelho.</small></section>`}
+  if(!lis&&!extra.length)return `<section class="sqbox vazio"><b>O que fazer esta semana</b><p>Nada vence nos próximos 7 dias${cArea==='todas'?'':' em '+(cArea==='dp'?'Funcionários':'Impostos e notas')}.</p></section>`;
+  return `<section class="sqbox"><div class="sqhead"><b>O que fazer esta semana</b><small>Próximos 7 dias${cArea==='todas'?'':', '+(cArea==='dp'?'Funcionários':'Impostos e notas')}${cArea!=='fiscal'&&cCidade?', '+esc(cCidade):''}</small></div><ul>${extra.join('')}${lis}</ul><small class="sqnota">Marque "Feito" para se organizar. A marcação fica só neste aparelho.</small></section>`}
 const GLOSS={
 'DCTFWeb':'Declaração mensal enviada à Receita Federal com os impostos e contribuições da empresa (INSS dos funcionários, impostos retidos e outros). A Moreira faz a entrega.',
 'FGTS Digital':'Sistema do governo onde é gerada a guia do FGTS dos funcionários (e, agora, também do consignado). O pagamento vence no dia 20.',
@@ -798,45 +833,67 @@ function glPop(el){document.querySelectorAll('.glpop').forEach(x=>x.remove());co
 document.addEventListener('click',e=>{const g=e.target.closest('.sigla');if(g){e.preventDefault();e.stopPropagation();glPop(g);return}if(!e.target.closest('.glpop'))document.querySelectorAll('.glpop').forEach(x=>x.remove())},true);
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('sigla'))glPop(e.target);if(e.key==='Escape')document.querySelectorAll('.glpop').forEach(x=>x.remove())});
 function renderSiglas(){return `<div class="gtop"><button class="sm" data-v2="nov">‹ Voltar</button><div><h2>O que significa cada sigla</h2><p>Os termos que aparecem nas novidades e nos prazos, explicados de forma simples. Nas notícias, toque em uma palavra sublinhada para ver o significado.</p></div></div><dl class="glist">${Object.keys(GLOSS).sort((a,b)=>a.localeCompare(b,'pt')).map(k=>`<div><dt>${esc(k)}</dt><dd>${esc(GLOSS[k])}</dd></div>`).join('')}</dl>`}
-function agendaBox(){const B='moreira-contabilidade.github.io/radar/';const arq=cArea==='fiscal'?'agenda-fiscal.ics':(cCidade?'agenda-dp-'+cCidade.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()+'.ics':'agenda-dp.ics');
-  const webcal='webcal://'+B+arq,https='https://'+B+arq,g='https://calendar.google.com/calendar/render?cid='+encodeURIComponent(webcal);
-  return `<div class="agbox"><div><b>📅 Receba estes prazos na agenda do seu celular</b><small>Adicione uma vez e pronto: os prazos novos e as datas corrigidas pela Moreira aparecem sozinhos na sua agenda${cArea==='dp'?(cCidade?', com os feriados de '+esc(cCidade):'. Escolha sua cidade acima para incluir os feriados municipais'):''}.</small></div>
-  <div class="row"><a class="agbtn g" href="${esc(g)}" target="_blank" rel="noopener">Google Agenda (Android)</a><a class="agbtn" href="${esc(webcal)}">iPhone / Outlook</a><button class="agcopy" data-agcopy="${esc(https)}">Copiar link da agenda</button></div></div>`}
+function agendaBox(){const B='moreira-contabilidade.github.io/radar/';const dpArq=cCidade?'agenda-dp-'+cCidade.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()+'.ics':'agenda-dp.ics';
+  const arqs=cArea==='fiscal'?[['Impostos e notas','agenda-fiscal.ics']]:cArea==='dp'?[['Funcionários',dpArq]]:[['Impostos e notas','agenda-fiscal.ics'],['Funcionários e feriados',dpArq]];
+  const linha=([nome,arq])=>{const webcal='webcal://'+B+arq,https='https://'+B+arq,g='https://calendar.google.com/calendar/render?cid='+encodeURIComponent(webcal);return `<div class="agl">${arqs.length>1?`<b class="agn">${esc(nome)}</b>`:''}<div class="row"><a class="agbtn g" href="${esc(g)}" target="_blank" rel="noopener">Google Agenda</a><a class="agbtn" href="${esc(webcal)}">iPhone</a><button class="agcopy" data-agcopy="${esc(https)}">Copiar link</button></div></div>`};
+  return `<div class="agbox"><div><b>📅 Receba os prazos na agenda do celular</b><small>Adicione uma vez e os prazos novos aparecem sozinhos${cArea!=='fiscal'&&!cCidade?'. Escolha sua cidade acima para incluir os feriados municipais':''}.</small></div>${arqs.map(linha).join('')}</div>`}
 function saudacao(){const h=new Date().getHours();return h<12?'Bom dia!':h<18?'Boa tarde!':'Boa noite!'}
-function renderNext(){const el=$('#cnext');if(!el)return;const t=hoje();const DS=['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];const MS=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+function renderNext(){const el=$('#cnext');if(!el)return;if(cView!=='nov'){el.innerHTML='';return}const t=hoje();
   const ps=allP().filter(p=>p.data>=t&&p.tipo!=='feriado'&&(!p.cidade||!cCidade||p.cidade===cCidade));if(!ps.length){el.innerHTML='';return}
-  const d0=ps[0].data;const mesmo=ps.filter(p=>p.data===d0);const vistos=new Set();const lst=mesmo.filter(p=>{const k=amigo(p);if(vistos.has(k))return false;vistos.add(k);return true});
-  const k=ddiff(d0);const dt=new Date(d0+'T12:00:00');const quando=k===0?'É hoje':k===1?'É amanhã':'Faltam '+k+' dias';
-  el.innerHTML=`<section class="nxt" aria-label="Próxima data importante"><div class="nxdia"><b>${esc(d0.slice(8))}</b><span>${MS[dt.getMonth()]}</span></div><div class="nxtxt"><span class="nxk${k<=2?' urg':''}">${quando} · ${DS[dt.getDay()]}</span><h2>${esc(amigo(lst[0]))}${lst.length>1?` <small>e mais ${lst.length-1}</small>`:''}</h2><p>${esc(oQueFazer(lst[0]))}</p><button class="nxbtn" data-v2="cal">Ver todos os prazos</button></div></section>`}
+  const p=ps[0];const k=ddiff(p.data);const n=ps.filter(x=>x.data===p.data).length;
+  el.innerHTML=`<button class="nxbar${k<=2?' urg':''}" data-v2="cal"><span class="nxd"><b>${esc(p.data.slice(8))}/${esc(p.data.slice(5,7))}</b></span><span class="nxt2"><small>${k===0?'Vence hoje':k===1?'Vence amanhã':'Próximo prazo, em '+k+' dias'}</small>${esc(amigo(p))}${n>1?' e mais '+(n-1):''}</span><span class="garr" aria-hidden="true">›</span></button>`}
+const TEMAS=[[/reforma|cbs|ibs|seletivo|dere/i,'🏛️'],[/nota|nfs-e|nf-e|emissor/i,'📄'],[/estoque|invent/i,'📦'],[/dividend|lucro|ir |imposto de renda|irpf|tabela do ir/i,'💰'],[/simples|mei|das\b/i,'🏪'],[/icms|sefa|prorefis|ipva/i,'🏢'],[/fgts|consign|crédito do trabalhador/i,'🏦'],[/escala|jornada|6x1|5x2|hora extra/i,'⏰'],[/13º|salário|salario/i,'💵'],[/débito|transação|regulariz/i,'🤝']];
+function tema(i){const t=[i.card_tema,i.titulo].join(' ');for(const [r,e] of TEMAS)if(r.test(t))return e;return i.setor==='dp'?'👷':'🧾'}
+function chapeu(i){return `<span class="chap${i.setor==='dp'?' dp':''}">${esc(i.card_tema||(i.setor==='dp'?'Funcionários':'Impostos'))}</span>`}
+function ha(d){const k=-ddiff(d);return k<=0?'Hoje':k===1?'Ontem':k<7?'Há '+k+' dias':k<30?'Há '+Math.floor(k/7)+(Math.floor(k/7)>1?' semanas':' semana'):'Em '+fmt(d)}
+function titulo(i){return esc(P(i.card_titulo||i.titulo))+(i.card_destaque?' '+esc(P(i.card_destaque)):'')}
+function selos(i){return (isNovo(i)?'<span class="cnovo">Novo</span>':'')+((i.multa===true||(i.setor==='dp'&&temMulta(i)))?'<span class="cmulta">Pode gerar multa</span>':'')}
+function manchete(i){return `<a class="man" href="#ler/${esc(i.id)}" data-ler="${esc(i.id)}"><div class="manimg"><img data-post="${esc(i.id)}" alt=""></div><div class="mantxt">${chapeu(i)}<h2>${titulo(i)}</h2><p>${esc(P(i.card_sub||i.resumo))}</p><span class="qnd">${ha(i.data)} ${selos(i)}</span></div></a>`}
+function linhaFeed(i){return `<a class="fit" href="#ler/${esc(i.id)}" data-ler="${esc(i.id)}"><div class="fico${i.setor==='dp'?' dp':''}" aria-hidden="true">${tema(i)}</div><div class="ftx">${chapeu(i)}<h3>${titulo(i)}</h3><span class="qnd">${ha(i.data)} ${selos(i)}</span></div></a>`}
+function materia(i){const u=safeUrl(i.fonte_url);const fale='https://wa.me/'+WA+'?text='+encodeURIComponent('Olá, Moreira! Vi no aplicativo a notícia "'+P(i.card_titulo||i.titulo)+'" e quero saber se isso afeta a minha empresa.');
+  return `<article class="mat"><button class="voltar" data-v2="nov">‹ Voltar para as notícias</button>${chapeu(i)}<h1>${titulo(i)}</h1><p class="linha">${MoreiraHL(i.card_sub||i.resumo)}</p><p class="qnd">${esc(fmt(i.data))} · Fonte: ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(i.fonte_card||i.fonte_nome||'oficial')}</a>`:esc(i.fonte_card||i.fonte_nome||'')} ${selos(i)}</p>
+  <div class="cacao2"><span>O que você precisa fazer</span>${esc(P(i.card_acao||i.acao))}</div>
+  ${(i.card_pontos||[]).length?`<h2>O que muda para você</h2><ul class="cpts">${i.card_pontos.map(x=>`<li>${MoreiraHL(x)}</li>`).join('')}</ul>`:''}
+  ${i.card_quando?`<h2>Quando</h2><p>${esc(P(i.card_quando))}</p>`:''}
+  ${i.comunicado?`<h2>Explicação completa</h2><div class="mtexto">${esc(i.comunicado).replace(/\n\n/g,'</p><p>').replace(/^/,'<p>').replace(/$/,'</p>').replace(/\n/g,'<br>')}</div>`:''}
+  <figure class="matimg"><img data-post="${esc(i.id)}" alt="Imagem da notícia para compartilhar"><button class="sm" data-dlpost="${esc(i.id)}">Baixar imagem</button></figure>
+  <div class="cacts"><a class="btn cfale" href="${esc(fale)}" target="_blank" rel="noopener">Tirar dúvida com a Moreira</a><a class="btn cshare" href="${esc(waLink(waText(i)))}" target="_blank" rel="noopener">Compartilhar</a></div></article>`}
 function renderCliente(){if(!CLIENTE)return;try{renderNext()}catch(e){}$('#capp').hidden=false;
   const vis=items.filter(visivel);
-  document.querySelectorAll('.cnav button').forEach(b=>{const a=b.dataset.a;b.setAttribute('aria-selected',a===cArea);const n=vis.filter(i=>(i.setor||'fiscal')===a&&isNovo(i)).length;const c=b.querySelector('.cnt');c.textContent=n?n+(n>1?' novas':' nova'):'';c.hidden=!n});
-  document.querySelectorAll('.cview button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===cView||((cView==='guia'||cView==='siglas')&&b.dataset.v==='nov')));
-  const nomeA=cArea==='dp'?'Departamento Pessoal':'Fiscal';
-  if(cView==='guia'){$('#cbody').innerHTML=renderGuia();glossar($('#cbody'));return}
+  document.querySelectorAll('.cnav button').forEach(b=>{const a=b.dataset.a;b.setAttribute('aria-selected',a===cArea);const n=vis.filter(i=>(a==='todas'||(i.setor||'fiscal')===a)&&isNovo(i)).length;const c=b.querySelector('.cnt');c.textContent=n?String(n):'';c.hidden=!n});
+  document.querySelectorAll('.cview button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===cView||((cView==='guia'||cView==='siglas'||cView==='ler')&&b.dataset.v==='nov')));
+  const nomeA=cArea==='dp'?'Funcionários':cArea==='fiscal'?'Impostos e notas':'todas as áreas';
+  const okA=i=>cArea==='todas'||(i.setor||'fiscal')===cArea;const okP=p=>cArea==='todas'||prazoArea(p)===cArea;
+  if(cView==='guia'){$('#cbody').innerHTML=renderGuia();glossar($('#cbody'));renderPost();return}
   if(cView==='siglas'){$('#cbody').innerHTML=renderSiglas();return}
-  if(cView==='nov'){const f=vis.filter(i=>(i.setor||'fiscal')===cArea).sort((a,b)=>String(b.data).localeCompare(String(a.data)));
-    $('#cbody').innerHTML=renderSemana()+(cArea==='dp'?renderMultas():'')+(cArea==='fiscal'?`<button class="gbanner" data-v2="guia"><span class="gbico">RT</span><span><b>Entenda a Reforma Tributária</b><small>O que muda, quais impostos, alíquotas, Simples, nota fiscal, multas e juros. Toque aqui.</small></span><span class="garr">›</span></button>`:'')+`<p class="vendo">Você está vendo <b>${f.length} ${f.length===1?'novidade':'novidades'}</b> de <b>${nomeA}</b>, da mais recente para a mais antiga.</p>`+(f.map(cCard).join('')||'<p class="empty">Nenhuma novidade nesta área por enquanto.</p>');}
+  const f=vis.filter(okA).sort((a,b)=>String(b.data).localeCompare(String(a.data)));
+  if(cView==='ler'){const i=vis.find(x=>x.id===cLer);if(i){$('#cbody').innerHTML=materia(i);glossar($('#cbody'));renderPost();window.scrollTo({top:0});return}cView='nov'}
+  if(cView==='nov'){
+    const man=f.find(i=>i.impacto==='alto')||f[0];const resto=f.filter(i=>i!==man);
+    $('#cbody').innerHTML=(man?manchete(man):'<p class="empty">Nenhuma novidade nesta seção por enquanto.</p>')
+      +(cArea!=='dp'?`<button class="gbanner" data-v2="guia"><span class="gbico" aria-hidden="true">📘</span><span><b>Entenda a Reforma Tributária</b><small>O que muda nos impostos, em 9 tópicos curtos</small></span><span class="garr" aria-hidden="true">›</span></button>`:'')
+      +(cArea!=='fiscal'?`<details class="mdet">${renderMultas().replace('<section class="mbox">','<summary><span class="mico" aria-hidden="true">!</span> O que pode gerar multa para quem tem funcionários</summary><section class="mbox">')}</details>`:'')
+      +(resto.length?`<h2 class="fhead">Últimas notícias</h2><div class="feed">${resto.map(linhaFeed).join('')}</div>`:'');}
   else{const t=hoje();const lim=new Date();lim.setDate(lim.getDate()+120);const L=lim.toISOString().slice(0,10);
-    const ps=allP().filter(p=>p.data>=t&&p.data<=L&&prazoArea(p)===cArea&&(!p.cidade||!cCidade||p.cidade===cCidade));
-    const sem=ps.filter(p=>ddiff(p.data)<=7);const meses=[...new Set(ps.map(p=>p.data.slice(0,7)))];
-    $('#cbody').innerHTML=`<p class="vendo">Prazos e datas de <b>${nomeA}</b> dos próximos meses. A Moreira cuida das entregas; fique atento ao que depende de você, como enviar informações e pagar as guias.</p>
-    ${sem.length?`<div class="csemana"><b>Esta semana</b>${sem.map(p=>{const k=ddiff(p.data);return `<span class="achip${k<=3?' urg':''}${p.tipo==='feriado'?' fer':''}"><b>${esc(p.data.slice(8))}/${esc(p.data.slice(5,7))}</b> ${esc(p.tipo==='feriado'?p.titulo:amigo(p))}</span>`}).join('')}</div>`:''}
-    ${cArea==='dp'?`<label class="ccid">Sua cidade (para os feriados municipais): <select id="cCid"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===cCidade?' selected':''}>${c}</option>`).join('')}</select></label>`:''}
-    <div class="row" style="margin:6px 0 4px"><button class="gold2" data-icsarea="1">Adicionar estes prazos à minha agenda</button><a class="btnpdf" href="https://moreira-contabilidade.github.io/radar/resumo.html${cCidade?'?cidade='+encodeURIComponent(cCidade):''}" target="_blank" rel="noopener">Baixar o resumo do mês (PDF)</a></div>
+    const ps=allP().filter(p=>p.data>=t&&p.data<=L&&okP(p)&&(!p.cidade||!cCidade||p.cidade===cCidade));
+    const meses=[...new Set(ps.map(p=>p.data.slice(0,7)))];
+    $('#cbody').innerHTML=renderSemana()+`
+    ${cArea!=='fiscal'?`<label class="ccid">Sua cidade (para os feriados): <select id="cCid"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===cCidade?' selected':''}>${c}</option>`).join('')}</select></label>`:''}
     ${agendaBox()}
+    <p class="crow2"><a class="lnkpdf" href="https://moreira-contabilidade.github.io/radar/resumo.html${cCidade?'?cidade='+encodeURIComponent(cCidade):''}" target="_blank" rel="noopener">Baixar o resumo do mês em PDF</a></p>
     ${meses.map(mk=>{const [y,m]=mk.split('-');let nome=new Date(+y,+m-1,1).toLocaleDateString('pt-BR',{month:'long',year:'numeric'});nome=nome.charAt(0).toUpperCase()+nome.slice(1);
-      return `<h3 class="cmes">${esc(nome)}</h3>`+ps.filter(p=>p.data.startsWith(mk)).map(p=>{const dt=new Date(p.data+'T12:00:00');const k=ddiff(p.data);
-        return `<div class="cprazo${p.tipo==='feriado'?' fer':''}"><div class="cdia"><b>${esc(p.data.slice(8))}</b><small>${DSEM[dt.getDay()]}</small></div><div><div class="ctit">${p.tipo==='feriado'?'<span class="tfer">'+(p.cidade?'Feriado · '+esc(p.cidade):'Feriado')+'</span> ':''}${esc(p.tipo==='feriado'?p.titulo:amigo(p))}${k<=3?' <span class="cimp">'+(k===0?'hoje':k===1?'amanhã':'em '+k+' dias')+'</span>':''}${cArea==='dp'&&p.tipo!=='feriado'?' <span class="cmulta">Atraso gera multa</span>':''}</div>${p.detalhe?`<p>${esc(p.detalhe.replace(/ Data calculada pela regra oficial;.*$/,''))}</p>`:''}</div></div>`}).join('')}).join('')||'<p class="empty">Nenhum prazo cadastrado para os próximos meses.</p>'}`}
+      return `<h3 class="cmes">${esc(nome)}</h3>`+ps.filter(p=>p.data.startsWith(mk)).map(p=>{const dt=new Date(p.data+'T12:00:00');const k=ddiff(p.data);const dpz=prazoArea(p)==='dp';
+        return `<div class="cprazo${p.tipo==='feriado'?' fer':''}"><div class="cdia"><b>${esc(p.data.slice(8))}</b><small>${DSEM[dt.getDay()]}</small></div><div><div class="ctit">${p.tipo==='feriado'?'<span class="tfer">'+(p.cidade?'Feriado em '+esc(p.cidade):'Feriado')+'</span> ':''}${esc(p.tipo==='feriado'?p.titulo:amigo(p))}${k<=3?' <span class="cimp">'+(k===0?'hoje':k===1?'amanhã':'em '+k+' dias')+'</span>':''}</div><p>${esc(oQueFazer(p))}${dpz&&p.tipo!=='feriado'?' Atraso gera multa.':''}</p></div></div>`}).join('')}).join('')||'<p class="empty">Nenhum prazo cadastrado para os próximos meses.</p>'}`}
   try{if(cView!=='siglas')glossar($('#cbody'))}catch(e){}
   if(!vistosSalvo&&items.length){vistosSalvo=true;try{localStorage.setItem('radar_vistos_c',JSON.stringify(items.map(i=>i.id)))}catch(e){}}
   renderPost()}
 if(CLIENTE){
   $('#capp').addEventListener('change',e=>{if(e.target.id==='cCid'){cCidade=e.target.value;try{localStorage.setItem('radar_cidade',cCidade)}catch(x){}renderCliente()}});
   $('#capp').addEventListener('change',e=>{const f=e.target.closest('input[data-feito]');if(!f)return;const id=f.dataset.feito;const i=FEITOS.indexOf(id);if(f.checked&&i<0)FEITOS.push(id);if(!f.checked&&i>=0)FEITOS.splice(i,1);try{localStorage.setItem('radar_feitos',JSON.stringify(FEITOS.slice(-300)))}catch(x){}f.closest('li').classList.toggle('ok',f.checked)});
-  $('#capp').addEventListener('click',e=>{const a=e.target.closest('.cnav button');if(a){cArea=a.dataset.a;if(cView==='guia')cView='nov';try{localStorage.setItem('radar_area',cArea)}catch(x){}renderCliente();return}
+  $('#capp').addEventListener('click',e=>{const a=e.target.closest('.cnav button');if(a){cArea=a.dataset.a;if(cView==='guia'||cView==='ler'||cView==='siglas')cView='nov';try{localStorage.setItem('radar_area',cArea)}catch(x){}renderCliente();return}
     const ac=e.target.closest('[data-agcopy]');if(ac){const u=ac.dataset.agcopy;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast('Link da agenda copiado.')).catch(()=>prompt('Copie o link:',u));return}
     const v=e.target.closest('.cview button');if(v){cView=v.dataset.v;renderCliente();return}
+    const lr=e.target.closest('[data-ler]');if(lr){e.preventDefault();cLer=lr.dataset.ler;cView='ler';renderCliente();return}
     const v2=e.target.closest('[data-v2]');if(v2){cView=v2.dataset.v2;renderCliente();window.scrollTo({top:$('#capp').offsetTop-10,behavior:'smooth'});return}
     const im=e.target.closest('button[data-verimg]');if(im){const box=im.closest('.ccard').querySelector('.cimg');box.hidden=!box.hidden;im.textContent=box.hidden?'Ver imagem':'Esconder imagem';return}
     const ic=e.target.closest('button[data-icsarea]');if(ic){const t=hoje();saveBlob(ics(allP().filter(p=>p.data>=t&&prazoArea(p)===cArea&&(!p.cidade||!cCidade||p.cidade===cCidade))),`prazos-moreira-${cArea}.ics`);return}
