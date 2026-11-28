@@ -18,3 +18,18 @@ button.lnk2{border:0;background:none;color:var(--mute);font-weight:500;text-deco
 
 .appbox[hidden]{display:none!important}
 .appdepois{display:block;width:100%;color:#6B7A90;font-size:12.5px;margin-top:4px}
+
+.folha{position:fixed;inset:0;z-index:100;background:rgba(15,25,40,.62);display:flex;align-items:flex-end;justify-content:center;padding:0}
+.folhabox{background:#fff;width:100%;max-width:480px;border-radius:24px 24px 0 0;padding:26px 22px calc(22px + env(safe-area-inset-bottom));text-align:center;box-shadow:0 -10px 40px rgba(0,0,0,.25);animation:sobe .28s ease-out}
+@media(min-width:700px){.folha{align-items:center}.folhabox{border-radius:24px}}
+@keyframes sobe{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.folhabox{animation:none}}
+.folhaico{width:76px;height:76px;border-radius:20px;box-shadow:0 8px 20px rgba(29,46,70,.25);margin:0 auto 14px;display:block}
+.folhabox h2{font-size:23px;color:#1D2E46;margin:0 0 8px;line-height:1.2}.folhabox>p{color:#41516A;line-height:1.5;margin:0 0 18px;font-size:16px}
+.folhabtn{width:100%;min-height:54px;border:0;border-radius:14px;background:#1F8F55;color:#fff;font:inherit;font-size:18px;font-weight:800;cursor:pointer}
+.folhabtn:focus-visible,.folhanao:focus-visible{outline:3px solid #D9B54A;outline-offset:2px}
+.folhanao{margin-top:10px;width:100%;min-height:46px;border:0;background:none;color:#5A6B82;font:inherit;font-size:15px;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.folhaios{text-align:left;background:#F3F6FA;border-radius:14px;padding:14px 16px;color:#1D2E46;line-height:1.5;margin-top:4px}.folhaios ol{margin:8px 0 6px;padding-left:20px}.folhaios small{color:#5A6B82}
+.ishare{display:inline-block;border:1.5px solid #355380;border-radius:5px;padding:0 4px;font-size:13px;color:#355380}
+.folhaok{color:#1F8F55;font-weight:700;margin:12px 0 0}
+html.semrolar,html.semrolar body{overflow:hidden}

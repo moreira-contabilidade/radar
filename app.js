@@ -37,6 +37,25 @@ Promise.all([fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json(
 montar();
 (function(){if(instalado)return;function por(){const tb=document.querySelector('.hero .topbar');if(!tb){setTimeout(por,300);return}if(document.getElementById('appTopo'))return;
   const b=document.createElement('button');b.type='button';b.id='appTopo';b.className='apptopobtn';b.innerHTML='<span aria-hidden="true">📲</span> Instalar o app';
-  b.addEventListener('click',()=>{LS.set('radar_app_fechado','0');atualizar();box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'});box.classList.add('destaque');setTimeout(()=>box.classList.remove('destaque'),1800)});
+  b.addEventListener('click',()=>{LS.set('radar_app_fechado','0');atualizar();abrirFolha()});
   tb.appendChild(b)}por()})();
+
+/* Janela "Baixe o aplicativo" ao abrir o link no navegador */
+function abrirFolha(){if(instalado||document.getElementById('folhaApp'))return;
+  const o=document.createElement('div');o.id='folhaApp';o.className='folha';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-labelledby','folhaTit');
+  o.innerHTML=`<div class="folhabox"><img src="app/icon-192.png" alt="" class="folhaico"><h2 id="folhaTit">Baixe o aplicativo da Moreira</h2>
+  <p>Tenha as novidades e os prazos da sua empresa na tela do celular, como um aplicativo. É gratuito e ocupa pouco espaço.</p>
+  <button class="folhabtn" id="folhaBaixar">Baixar o aplicativo</button>
+  <div class="folhaios" id="folhaIos" hidden><b>No iPhone são 2 toques:</b><ol><li>Toque em <b>Compartilhar</b> <span class="ishare" aria-hidden="true">⬆︎</span> na barra do Safari.</li><li>Escolha <b>Adicionar à Tela de Início</b> e toque em <b>Adicionar</b>.</li></ol><small>Se estiver no Chrome do iPhone, abra este link no Safari.</small></div>
+  <div class="folhaios" id="folhaOutro" hidden><b>Para instalar:</b> no menu do navegador <b>(⋮)</b>, toque em <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</div>
+  <p class="folhaok" id="folhaOk" hidden>Pronto! Procure o ícone <b>Radar Moreira</b> na tela do celular.</p>
+  <button class="folhanao" id="folhaNao">Continuar no navegador</button></div>`;
+  document.body.appendChild(o);document.documentElement.classList.add('semrolar');setTimeout(()=>document.getElementById('folhaBaixar').focus(),50);
+  const fechar=()=>{o.remove();document.documentElement.classList.remove('semrolar')};
+  o.addEventListener('click',async e=>{if(e.target===o||e.target.id==='folhaNao'){LS.set('radar_folha_em',String(Date.now()));fechar();return}
+    if(e.target.id==='folhaBaixar'){if(promptEvt){promptEvt.prompt();const r=await promptEvt.userChoice;promptEvt=null;if(r&&r.outcome==='accepted'){document.getElementById('folhaOk').hidden=false;e.target.hidden=true;setTimeout(fechar,2500)}}
+      else if(ios){document.getElementById('folhaIos').hidden=false;e.target.hidden=true}else{document.getElementById('folhaOutro').hidden=false;e.target.hidden=true}}});
+  document.addEventListener('keydown',function k(ev){if(ev.key==='Escape'&&document.getElementById('folhaApp')){LS.set('radar_folha_em',String(Date.now()));fechar();document.removeEventListener('keydown',k)}});}
+(function(){if(instalado||!window.MODO_CLIENTE)return;const ult=+(LS.get('radar_folha_em')||0);if(Date.now()-ult<2*24*3600*1000)return;
+  setTimeout(()=>{if(document.visibilityState==='visible')abrirFolha();else document.addEventListener('visibilitychange',function v(){if(document.visibilityState==='visible'){abrirFolha();document.removeEventListener('visibilitychange',v)}})},1200)})();
 })();
