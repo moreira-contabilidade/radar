@@ -255,7 +255,26 @@ a.btn.pri{background:var(--azul);color:#fff}
 .sqtxt{display:flex;flex-direction:column;gap:3px}.sqtxt b{font-size:15px;color:#1D2E46}.sqtxt small{font-size:13.5px;color:#41516A;line-height:1.4}
 .sqok{display:flex;flex-direction:column;align-items:center;font-size:11.5px;color:#5A6B82;gap:2px;cursor:pointer}.sqok input{width:22px;height:22px;accent-color:#1F8F55}
 .sqnota{display:block;margin-top:10px;color:#7A8AA0;font-size:12px}
-.btnpdf{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;border-radius:10px;border:1.5px solid #1D2E46;color:#1D2E46;background:#fff;font-weight:700;text-decoration:none;font-size:14.5px}.btnpdf:hover{background:#1D2E46;color:#fff}.visall{border-color:#1F8F55!important;color:#1F8F55!important;font-weight:700}.vischk{display:flex;align-items:center;gap:10px;font-weight:700;color:#1D2E46;cursor:pointer;font-size:15px}.vischk input{width:22px;height:22px;accent-color:#1F8F55;cursor:pointer}.visst{font-weight:700;color:#1D2E46}.visbtn{cursor:pointer}.visbtn:hover{filter:brightness(.96);box-shadow:0 0 0 3px rgba(31,143,85,.15)}.vis small a{color:var(--azul);font-weight:600}
+.btnpdf{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;border-radius:10px;border:1.5px solid #1D2E46;color:#1D2E46;background:#fff;font-weight:700;text-decoration:none;font-size:14.5px}.btnpdf:hover{background:#1D2E46;color:#fff}.visall{border-color:#1F8F55!important;color:#1F8F55!important;font-weight:700}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 16px;align-items:center}.chips button{border:1.5px solid #C9D3E0;background:#fff;color:#1D2E46;border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.chips button.on{background:#1D2E46;border-color:#1D2E46;color:#fff}.chips .chipsep{flex:1}.chips .modo{border-style:dashed}
+.decidir{background:#fff;border:2px solid #A6841F;border-radius:16px;padding:16px 18px;margin:0 0 20px;box-shadow:0 6px 18px rgba(29,46,70,.08)}
+.decidir.ok{border-color:#1F8F55;color:#1F8F55;padding:12px 18px}.decidir.ok span{color:#41516A}
+.dechead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start;margin-bottom:10px}.dechead b{font-size:18px;color:#1D2E46;display:block}.dechead small{color:#5A6B82}
+.decidir ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.decidir li{display:grid;grid-template-columns:70px 1fr auto;gap:12px;align-items:center;padding:9px 10px;border-radius:10px;background:#F7F9FC}
+.decidir .dd{font-weight:700;color:#5A6B82;font-size:13px}.decidir .dt{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.decidir .dt a{color:#1D2E46;font-weight:600;text-decoration:none;flex-basis:100%}.decidir .dt a:hover{text-decoration:underline}
+.decidir .area{font-size:11px}.dimp,.dmul{font-style:normal;font-size:11px;font-weight:700;border-radius:4px;padding:1px 6px;background:#FFF1D6;color:#8A6A10}.dmul{background:#FDE7E5;color:#B42318}
+.decidir button{font-size:13px}.decyes,.decall{background:#1F8F55!important;color:#fff!important;border-color:#1F8F55!important}
+@media(max-width:700px){.decidir li{grid-template-columns:1fr}}
+.item.flash{box-shadow:0 0 0 4px #D9B54A;transition:box-shadow .3s}
+body.compacto .item{display:block;padding:12px 16px}body.compacto .item .ibody>p,body.compacto .item .meta,body.compacto .item .perf,body.compacto .item .acts,body.compacto .item details,body.compacto .item .imedia,body.compacto .item .vis small{display:none}
+body.compacto .item h3{font-size:16px;margin:2px 0 0}body.compacto .item .vis{margin:8px 0 0;padding:6px 10px}body.compacto .item .head{margin:0}
+.pvovl{position:fixed;inset:0;z-index:70;background:rgba(29,46,70,.6);display:grid;place-items:center;padding:14px}
+.pvbox{background:#E9EEF5;border-radius:16px;width:min(1100px,100%);height:min(92vh,980px);display:flex;flex-direction:column;overflow:hidden}
+.pvbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;background:#1D2E46;color:#fff}.pvbar button,.pvbar a{border:0;border-radius:8px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer;background:#355380;color:#fff;text-decoration:none}.pvbar button.on{background:#D9B54A;color:#1D2E46;font-weight:700}
+.pvarea{flex:1;display:flex;justify-content:center;align-items:stretch;padding:14px;overflow:auto}.pvarea iframe{border:0;background:#fff;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.25);height:100%}
+.pvarea iframe.cel{width:390px;border:10px solid #1D2E46}.pvarea iframe.pc{width:100%;border-radius:10px}.pvbox>small{padding:6px 14px 10px;color:#41516A}
+.vischk{display:flex;align-items:center;gap:10px;font-weight:700;color:#1D2E46;cursor:pointer;font-size:15px}.vischk input{width:22px;height:22px;accent-color:#1F8F55;cursor:pointer}.visst{font-weight:700;color:#1D2E46}.visbtn{cursor:pointer}.visbtn:hover{filter:brightness(.96);box-shadow:0 0 0 3px rgba(31,143,85,.15)}.vis small a{color:var(--azul);font-weight:600}
 .vis small{color:var(--mute);font-size:13px}
 .eye{font-size:16px}
 .cliente .rule,.cliente .tools,.cliente #status,.cliente #alerta,.cliente #list,.cliente #areaTabs{display:none!important}
@@ -345,7 +364,7 @@ button.gold2{background:var(--ouroL);border-color:var(--ouroL);color:var(--navy)
   <span class="eyebrow" id="eyebrow">Radar Moreira · uso interno</span>
   <h1 id="h1">Radar Fiscal e Trabalhista</h1>
   <p class="lede" id="lede">Novidades fiscais, da Reforma Tributária e do Departamento Pessoal, com prazos e vencimentos. Somente fontes oficiais do governo, com comunicado e post no padrão Moreira prontos para baixar.</p>
-  <div class="row hero-links" id="heroLinks"><a class="btn-ghost" href="https://moreira-contabilidade.github.io/radar/cliente.html" target="_blank" rel="noopener">Ver página para clientes</a></div>
+  <div class="row hero-links" id="heroLinks"><button type="button" class="btn-ghost" id="verCliente">👁 Ver como o cliente vê</button><a class="btn-ghost" href="https://moreira-contabilidade.github.io/radar/cliente.html" target="_blank" rel="noopener">Abrir página do cliente ↗</a></div>
   <div class="status kpis" id="status"><div class="kpi"><span>Carregando…</span></div></div>
 </div></header>
 
@@ -371,6 +390,11 @@ button.gold2{background:var(--ouroL);border-color:var(--ouroL);color:var(--navy)
       <option value="">Todos os impactos</option><option value="vis:on">Visíveis para o cliente</option><option value="vis:off">Ocultas / aguardando aprovação</option><option value="alto">Impacto alto</option><option value="medio">Impacto médio</option><option value="baixo">Impacto baixo</option>
     </select>
   </div>
+  <div class="chips" id="chips" role="toolbar" aria-label="Filtros rápidos">
+    <button data-chip="todas" class="on">Todas</button><button data-chip="fiscal">Fiscal</button><button data-chip="dp">Departamento Pessoal</button><button data-chip="alto">Alto impacto</button><button data-chip="multa">Gera multa</button><button data-chip="vis:on">☑ Visíveis</button><button data-chip="vis:off">☐ Ocultas</button>
+    <span class="chipsep"></span><button id="modoBtn" class="modo" aria-pressed="false">☰ Lista compacta</button>
+  </div>
+  <section class="decidir" id="decidir" hidden></section>
   <div class="cal" id="cal" hidden><div class="calhead"><h2 style="margin:0">Calendário semanal</h2><span class="lede" style="font-size:14px">Cada semana guarda o seu resumo. Escolha uma semana para ver o post e as atualizações dela.</span></div><div class="weeks" id="weeks" role="tablist"></div></div>
   <section class="week" id="week" hidden>
     <div class="weekimg"><img id="weekImg" alt="Resumo semanal no padrão Moreira para Instagram"></div>
@@ -514,18 +538,47 @@ $('#viewBtns').addEventListener('click',e=>{const b=e.target.closest('button[dat
 $('#icsAll').addEventListener('click',()=>{const t=hoje();const l=allP().filter(p=>p.data>=t);saveBlob(ics(l),'prazos-moreira.ics')});
 $('#calList').addEventListener('click',e=>{const b=e.target.closest('button[data-ics]');if(!b)return;const p=allP().find(x=>(x.id||x.data)===b.dataset.ics);if(p)saveBlob(ics([p]),`prazo-${p.data}.ics`)});
 $('#tipoBtns').addEventListener('click',e=>{const b=e.target.closest('button[data-tipo]');if(!b)return;tipoSel=b.dataset.tipo;renderTrack()});
+let chipMulta=false;
+function renderDecidir(){const box=$('#decidir');if(!box)return;
+  if(!DB||!DB.__site||!DB.visOk){box.hidden=true;return}
+  const pend=items.filter(i=>i.cliente===false&&i.aguardando).sort((a,b)=>String(b.data).localeCompare(String(a.data)));
+  if(!pend.length){box.hidden=false;box.className='decidir ok';box.innerHTML='<b>✓ Tudo decidido.</b> <span>Nenhuma notícia nova esperando sua escolha.</span>';return}
+  box.hidden=false;box.className='decidir';
+  box.innerHTML=`<div class="dechead"><div><b>Para decidir</b><small>${pend.length} ${pend.length===1?'notícia nova está':'notícias novas estão'} oculta${pend.length===1?'':'s'} para o cliente. Escolha o que ele vê.</small></div><div class="row"><button class="decall" data-dec-all="1">☑ Mostrar todas</button><button data-dec-all="0">Manter todas ocultas</button></div></div>
+  <ul>${pend.map(i=>`<li><span class="dd">${esc(fmt(i.data))}</span><span class="dt"><b class="area ${i.setor==='dp'?'dp':''}">${i.setor==='dp'?'DP':'Fiscal'}</b>${i.impacto==='alto'?'<em class="dimp">Alto impacto</em>':''}${(i.multa===true||(i.setor==='dp'&&temMulta(i)))?'<em class="dmul">Gera multa</em>':''}<a href="#it-${esc(i.id)}" data-goto="${esc(i.id)}">${esc(i.titulo)}</a></span><span class="row"><button class="decyes" data-dec="${esc(i.id)}" data-val="1">☑ Mostrar ao cliente</button><button data-dec="${esc(i.id)}" data-val="0">Manter oculta</button></span></li>`).join('')}</ul>`}
+async function decidirVis(ids,val){const lst=items.filter(i=>ids.includes(i.id));const antes=lst.map(i=>({i,c:i.cliente,a:i.aguardando}));lst.forEach(i=>{i.cliente=val;i.aguardando=false});render();status();
+  let ok=0;for(const i of lst){try{await DB.setVis(i.id,val);ok++}catch(e){const b=antes.find(x=>x.i===i);i.cliente=b.c;i.aguardando=b.a}}render();status();
+  toast(ok===lst.length?(val?(ok>1?ok+' notícias agora aparecem para o cliente.':'Agora o cliente vê esta notícia.'):(ok>1?ok+' notícias continuam ocultas.':'Notícia mantida oculta.')):'Salvei '+ok+' de '+lst.length+'. Tente de novo.',4000)}
+function abrirPrevia(){const o=document.createElement('div');o.className='pvovl';o.innerHTML=`<div class="pvbox"><div class="pvbar"><b>Como o cliente vê</b><span class="row"><button data-pv="cel" class="on">📱 Celular</button><button data-pv="pc">🖥 Computador</button><a href="https://moreira-contabilidade.github.io/radar/cliente.html" target="_blank" rel="noopener">Abrir em nova aba ↗</a><button class="pvx" aria-label="Fechar">✕</button></span></div><div class="pvarea"><iframe src="https://moreira-contabilidade.github.io/radar/cliente.html?previa=1" title="Prévia da página do cliente" class="cel"></iframe></div><small>Só aparecem as notícias marcadas com ☑. Depois de marcar ou desmarcar, recarregue a prévia.</small></div>`;
+  document.body.appendChild(o);const fr=o.querySelector('iframe');o.addEventListener('click',e=>{if(e.target===o||e.target.closest('.pvx'))o.remove();const b=e.target.closest('[data-pv]');if(b){o.querySelectorAll('[data-pv]').forEach(x=>x.classList.toggle('on',x===b));fr.className=b.dataset.pv}})}
+(function(){
+  const vc=$('#verCliente');if(vc)vc.addEventListener('click',()=>abrirPrevia());
+  const ch=$('#chips');if(ch){
+    try{if(localStorage.getItem('radar_compacto')==='1'){document.body.classList.add('compacto');$('#modoBtn').setAttribute('aria-pressed','true');$('#modoBtn').textContent='▦ Ver cartões'}}catch(e){}
+    ch.addEventListener('click',e=>{const m=e.target.closest('#modoBtn');if(m){const on=document.body.classList.toggle('compacto');m.setAttribute('aria-pressed',on);m.textContent=on?'▦ Ver cartões':'☰ Lista compacta';try{localStorage.setItem('radar_compacto',on?'1':'0')}catch(x){}return}
+      const b=e.target.closest('[data-chip]');if(!b)return;const c=b.dataset.chip;const st=$('#setor'),imp=$('#imp');
+      ch.querySelectorAll('[data-chip]').forEach(x=>x.classList.toggle('on',x===b));
+      st.value='';imp.value='';chipMulta=false;
+      if(c==='fiscal'||c==='dp')st.value=c;else if(c==='alto'||c==='vis:on'||c==='vis:off')imp.value=c;else if(c==='multa')chipMulta=true;
+      if(typeof selWeek!=='undefined'&&c!=='todas'){try{selWeek='todas'}catch(x){}}
+      render()});}
+  const dc=$('#decidir');if(dc)dc.addEventListener('click',e=>{const g=e.target.closest('[data-goto]');if(g){e.preventDefault();const el=document.getElementById('it-'+g.dataset.goto);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600)}return}
+    const b=e.target.closest('[data-dec]');if(b){decidirVis([b.dataset.dec],b.dataset.val==='1');return}
+    const a=e.target.closest('[data-dec-all]');if(a){const ids=items.filter(i=>i.cliente===false&&i.aguardando).map(i=>i.id);if(ids.length)decidirVis(ids,a.dataset.decAll==='1')}});
+})();
 function render(){
   const q=$('#q').value.trim().toLowerCase(),imp=$('#imp').value,st=$('#setor').value,pf=$('#perfil').value;
-  const W=CLIENTE?null:((selWeek&&selWeek!=='todas')?semana():(selWeek==='todas'?null:semana()));const f=items.filter(i=>(!W||(i.data>=W.ini&&i.data<=W.fim)||(i.aguardando&&i.cliente===false))&&(!imp||(imp==='vis:on'?i.cliente!==false:imp==='vis:off'?i.cliente===false:i.impacto===imp))&&(!st||(i.setor||'fiscal')===st)&&(!pf||perfis(i).includes(pf)||perfis(i).includes('todos'))&&(!q||[i.titulo,i.orgao,i.resumo,i.quem,i.acao].join(' ').toLowerCase().includes(q)))
+  const W=CLIENTE?null:((selWeek&&selWeek!=='todas')?semana():(selWeek==='todas'?null:semana()));const f=items.filter(i=>(!W||(i.data>=W.ini&&i.data<=W.fim)||(i.aguardando&&i.cliente===false))&&(!imp||(imp==='vis:on'?i.cliente!==false:imp==='vis:off'?i.cliente===false:i.impacto===imp))&&(!st||(i.setor||'fiscal')===st)&&(!pf||perfis(i).includes(pf)||perfis(i).includes('todos'))&&(!chipMulta||temMulta(i)||i.multa===true)&&(!q||[i.titulo,i.orgao,i.resumo,i.quem,i.acao,i.comunicado].join(' ').toLowerCase().includes(q)))
     .sort((a,b)=>String(b.data).localeCompare(String(a.data)));
   if(CLIENTE){renderCliente();return}
+  try{renderDecidir()}catch(e){}
   if(!f.length){if(CLIENTE)$('#vendo').innerHTML='Nenhuma notícia encontrada para esta escolha.';$('#list').innerHTML=`<p class="empty">${items.length?'Nada encontrado com esses filtros.':'Ainda não há atualizações registradas.'}</p>`;return}
   if(CLIENTE){renderCliente();return;const nome={'':'Fiscal e Departamento Pessoal',fiscal:'Fiscal (impostos, notas e obrigações)',dp:'Departamento Pessoal (folha, jornada, FGTS e 13º)'}[st];$('#vendo').innerHTML=`Você está vendo <b>${f.length} ${f.length===1?'notícia':'notícias'}</b> de <b>${esc(nome)}</b>.`;$('#list').innerHTML=f.map(clienteItem).join('');return}
   const days=[...new Set(f.map(i=>i.data))];
   $('#list').innerHTML=days.map(d=>{
     const g=f.filter(i=>i.data===d);
     return `<div class="day"><span><span class="dchip">${fmt(d)}</span> ${g.length} atualizaç${g.length>1?'ões':'ão'}</span><span class="row"><button class="pri" data-dlday="${esc(d)}">Baixar comunicado do dia</button><button data-day="${esc(d)}">Copiar texto</button>${DB&&DB.__site&&DB.visOk&&g.some(x=>x.cliente===false)?`<button class="visall" data-visall="${esc(d)}">☑ Mostrar todas deste dia ao cliente</button>`:''}</span></div>`+
-    g.map(i=>{const u=safeUrl(i.fonte_url);return `<article class="item ${i.setor==='dp'?'is-dp':''}">
+    g.map(i=>{const u=safeUrl(i.fonte_url);return `<article class="item ${i.setor==='dp'?'is-dp':''}" id="it-${esc(i.id)}">
       <div class="ibody">
       <div class="head"><div><div class="org"><b class="area ${i.setor==='dp'?'dp':''}">${i.setor==='dp'?'Departamento Pessoal':'Fiscal'}</b> · ${esc(i.orgao)}</div><h3>${esc(i.titulo)}</h3></div><span class="tag ${esc(i.impacto)}">${esc(IMP[i.impacto]||i.impacto)}</span></div>
       <p>${esc(i.resumo)}</p>
