@@ -385,7 +385,7 @@ html.cliente .cnav button[aria-selected="true"] small{color:#C9D3E0}
 html.cliente .cnav .cico{background:none!important;font-size:30px;width:auto;height:auto;line-height:1}
 html.cliente .cnav b{font-size:18px}html.cliente .cnav small{font-size:13px;line-height:1.35;color:#5A6B82;display:block;margin-top:2px}
 html.cliente .cnav .cnt{position:absolute;top:12px;right:12px}
-html.cliente .cview{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border-top:1px solid #E1E7EF;padding:6px 6px calc(6px + env(safe-area-inset-bottom));margin:0;border-radius:0;box-shadow:0 -8px 24px -12px rgba(29,46,70,.25)}
+html.cliente .cview{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:repeat(5,1fr);gap:0;background:#fff;border-top:1px solid #E1E7EF;padding:6px 6px calc(6px + env(safe-area-inset-bottom));margin:0;border-radius:0;box-shadow:0 -8px 24px -12px rgba(29,46,70,.25)}
 html.cliente .cview button,html.cliente .cview .cwa{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;background:none;color:#5A6B82;font:inherit;font-size:12.5px;font-weight:600;padding:6px 2px;border-radius:12px;text-decoration:none;cursor:pointer;min-height:auto}
 html.cliente .cview i{font-style:normal;font-size:22px;line-height:1}
 html.cliente .cview button[aria-selected="true"]{color:#1D2E46;background:#EAF0F8}
@@ -448,6 +448,52 @@ html.cliente .gbanner{border-radius:14px;margin:0 0 12px;padding:12px 14px;backg
 html.cliente #cnext{margin:0}
 @media(max-width:520px){html.cliente .appbox.apptopo .appico{display:none}html.cliente .appbox.apptopo{padding:10px 12px}html.cliente .appbox .apptxt b{font-size:14.5px}html.cliente .appbox .appbtns{gap:6px}}
 .mat .cacao2{background:#FFF8E6;border-left:0;border-radius:14px;font-weight:600}
+
+html.na-capa .cnav,html.na-capa #cnext{display:none!important}
+.capa{background:#fff;border:1px solid #E1E7EF;border-radius:24px;padding:24px 20px 22px;margin:0 0 18px}
+.capa-oi{margin:0 0 6px;color:#A6841F;font-weight:700;font-size:15px}
+.capa-tit{font-size:26px;line-height:1.2;margin:0 0 10px;color:#1D2E46;letter-spacing:-.01em}
+.capa-txt{margin:0 0 18px;color:#41516A;font-size:16.5px;line-height:1.55}
+.capa-sem{background:#F3F6FA;border-radius:18px;padding:14px 14px 6px;margin:0 0 14px}
+.capa-semhead{display:flex;justify-content:space-between;align-items:center;margin:0 2px 6px}.capa-semhead b{font-size:17px;color:#1D2E46}.capa-semhead span{font-size:13px;font-weight:700;color:#1D2E46;background:#D9B54A;border-radius:999px;padding:3px 10px}
+.capa-sem ul{list-style:none;margin:0;padding:0}.capa-sem li a{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:10px 2px;border-top:1px solid #E1E7EF;text-decoration:none;color:#1D2E46}.capa-sem li:first-child a{border-top:0}
+.capa-sem li b{display:block;font-size:16px;line-height:1.3}.capa-sem .chap{margin-bottom:2px;font-size:12.5px}
+.capa-ico{width:44px;height:44px;border-radius:12px;background:#fff;display:grid;place-items:center;font-size:22px}
+.capa-prazo{width:100%;display:flex;gap:12px;align-items:center;text-align:left;background:#fff;border:1px solid #E1E7EF;border-left:5px solid #355380;border-radius:14px;padding:10px 14px;margin:0 0 16px;font:inherit;color:#1D2E46;font-weight:600;cursor:pointer}
+.capa-prazo.urg{border-left-color:#B42318}.capa-prazo .cpd{font-size:20px;font-weight:800}.capa-prazo small{display:block;font-size:12.5px;color:#5A6B82}.capa-prazo.urg small{color:#B42318}
+.capa-cta{width:100%;min-height:56px;border:0;border-radius:16px;background:#1D2E46;color:#fff;font:inherit;font-size:18px;font-weight:800;cursor:pointer;margin:0 0 20px}
+.capa-cta:focus-visible{outline:3px solid #D9B54A;outline-offset:3px}
+.capa-mapa{display:grid;grid-template-columns:1fr 1fr;gap:10px}.capa-mapa p{grid-column:1/-1;margin:0;font-weight:700;color:#1D2E46}
+.capa-mapa button{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;background:#fff;border:1px solid #E1E7EF;border-radius:16px;padding:12px;font:inherit;color:#1D2E46;cursor:pointer}
+.capa-mapa i{font-style:normal;font-size:24px}.capa-mapa b{font-size:15.5px}.capa-mapa small{font-size:13px;color:#5A6B82;line-height:1.35}
+@media(min-width:760px){.capa{padding:34px 36px}.capa-tit{font-size:32px}.capa-mapa{grid-template-columns:repeat(4,1fr)}}
+.capa-prazo .cpd{flex-shrink:0;white-space:nowrap}
+html.cliente .appbox{display:none!important}
+html.na-capa #h1{display:none}html.na-capa .hero{padding-bottom:16px}html.na-capa .hero .topbar{margin-bottom:0}
+
+.cv-capa{background:#1D2E46;border-radius:24px;padding:20px 20px 22px;color:#fff;margin:0 0 14px;position:relative;overflow:hidden}
+.cv-capa::after{content:'';position:absolute;right:-90px;top:-90px;width:260px;height:260px;border-radius:50%;border:38px solid rgba(255,255,255,.05);pointer-events:none}
+.cv-ed{margin:0 0 14px;font-size:14px;font-weight:600;color:#D9B54A}
+.cv-man{display:grid;grid-template-columns:1fr;gap:16px;text-decoration:none;color:#fff;position:relative;z-index:1}
+.cv-chap{display:inline-block;font-size:13px;font-weight:700;color:#1D2E46;background:#D9B54A;border-radius:6px;padding:3px 8px;margin-bottom:10px}
+.cv-man h2{font-size:28px;line-height:1.15;margin:0 0 10px;letter-spacing:-.015em}
+.cv-man p{margin:0 0 14px;color:#D4DCE8;font-size:16px;line-height:1.5}
+.cv-ler{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff;border-bottom:2px solid #D9B54A;padding-bottom:2px}
+.cv-mimg{border-radius:16px;overflow:hidden;background:#162338;max-height:300px}.cv-mimg img{width:100%;display:block;object-fit:cover;object-position:top}
+@media(min-width:760px){.cv-capa{padding:30px 32px}.cv-man{grid-template-columns:1fr 260px;align-items:center;gap:28px}.cv-man h2{font-size:34px}.cv-mimg{max-height:none}}
+.cv-num{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 14px}
+.cv-num button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:#fff;border:1px solid #E1E7EF;border-radius:16px;padding:12px;font:inherit;color:#1D2E46;cursor:pointer}
+.cv-num b{font-size:24px;font-weight:800;letter-spacing:-.01em;line-height:1}.cv-num span{font-size:12.5px;color:#5A6B82;line-height:1.3}
+.cv-num .urg{border-color:#F1C9C4;background:#FDF3F2}.cv-num .urg b{color:#B42318}
+.cv-alerta{width:100%;display:flex;gap:14px;align-items:center;text-align:left;background:#FFF8E6;border:1px solid #F0DDA6;border-radius:18px;padding:14px 16px;margin:0 0 14px;font:inherit;color:#1D2E46;cursor:pointer}
+.cv-cont{flex-shrink:0;width:64px;height:64px;border-radius:16px;background:#A6841F;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}.cv-cont b{font-size:26px}.cv-cont small{font-size:12px;font-weight:600;margin-top:2px}
+.cv-alerta b{display:block;font-size:16.5px;margin-bottom:3px}.cv-alerta small{display:block;font-size:14px;color:#5C4A12;line-height:1.45}
+.cv-mais{background:#fff;border:1px solid #E1E7EF;border-radius:20px;padding:16px 16px 4px;margin:0 0 14px}
+.cv-mais h3{margin:0 0 4px;font-size:18px;color:#1D2E46}.cv-mais ul{list-style:none;margin:0;padding:0}
+.cv-mais li a{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:11px 0;border-top:1px solid #E1E7EF;text-decoration:none;color:#1D2E46}.cv-mais li:first-child a{border-top:0}
+.cv-mais li b{display:block;font-size:16px;line-height:1.3}.cv-mais .capa-ico{background:#F3F6FA}.cv-mais .capa-cta{margin:12px 0 14px}
+.cv .capa-mapa{background:none;padding:0}
+@media(max-width:400px){.cv-num b{font-size:20px}.cv-man h2{font-size:25px}}
 </style>
 </head>
 <body>
@@ -502,7 +548,7 @@ html.cliente #cnext{margin:0}
       <button role="tab" data-a="fiscal" aria-selected="false"><b>Impostos</b><em class="cnt" data-cnt="fiscal"></em></button>
       <button role="tab" data-a="dp" aria-selected="false"><b>Funcionários</b><em class="cnt" data-cnt="dp"></em></button>
     </div>
-    <nav class="cview" role="tablist" aria-label="O que ver"><button role="tab" data-v="nov" aria-selected="true"><i aria-hidden="true">📰</i>Novidades</button><button role="tab" data-v="cal" aria-selected="false"><i aria-hidden="true">📅</i>Prazos</button><button role="tab" data-v="siglas" aria-selected="false"><i aria-hidden="true">📖</i>Siglas</button><a class="cwa" href="https://wa.me/5594991198085?text=Ol%C3%A1%2C%20Moreira!%20Tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener"><i aria-hidden="true">💬</i>WhatsApp</a></nav>
+    <nav class="cview" role="tablist" aria-label="O que ver"><button role="tab" data-v="capa" aria-selected="true"><i aria-hidden="true">🏠</i>Início</button><button role="tab" data-v="nov" aria-selected="false"><i aria-hidden="true">📰</i>Novidades</button><button role="tab" data-v="cal" aria-selected="false"><i aria-hidden="true">📅</i>Prazos</button><button role="tab" data-v="siglas" aria-selected="false"><i aria-hidden="true">📖</i>Siglas</button><a class="cwa" href="https://wa.me/5594991198085?text=Ol%C3%A1%2C%20Moreira!%20Tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener"><i aria-hidden="true">💬</i>WhatsApp</a></nav>
     <div id="cappBox"></div>
     <div id="cbody"></div>
   </div>
@@ -699,7 +745,7 @@ function clienteItem(i){const u=safeUrl(i.fonte_url);const fale='https://wa.me/'
 /* ===== Área do cliente v4 ===== */
 let cCidade=(()=>{try{return localStorage.getItem('radar_cidade')||''}catch(e){return ''}})();
 const CIDADES=['Marabá','Parauapebas','Castanhal','Xinguara','Itupiranga'];
-let cArea=(()=>{try{return localStorage.getItem('radar_area')||'todas'}catch(e){return 'todas'}})(),cView='nov',cLer='';
+let cArea=(()=>{try{return localStorage.getItem('radar_area')||'todas'}catch(e){return 'todas'}})(),cView='capa',cLer='';
 const vistosAntes=(()=>{try{const v=localStorage.getItem('radar_vistos_c');return v?JSON.parse(v):null}catch(e){return null}})();
 let vistosSalvo=false;
 const isNovo=i=>vistosAntes&&!vistosAntes.includes(i.id);
@@ -850,14 +896,44 @@ function materia(i){const u=safeUrl(i.fonte_url);const fale='https://wa.me/'+WA+
   ${i.comunicado?`<h2>Explicação completa</h2><div class="mtexto">${esc(i.comunicado).replace(/\n\n/g,'</p><p>').replace(/^/,'<p>').replace(/$/,'</p>').replace(/\n/g,'<br>')}</div>`:''}
   <figure class="matimg"><img data-post="${esc(i.id)}" alt="Imagem da notícia para compartilhar"><button class="sm" data-dlpost="${esc(i.id)}">Baixar imagem</button></figure>
   <div class="cacts"><a class="btn cfale" href="${esc(fale)}" target="_blank" rel="noopener">Tirar dúvida com a Moreira</a><a class="btn cshare" href="${esc(waLink(waText(i)))}" target="_blank" rel="noopener">Compartilhar</a></div></article>`}
+function renderCapa(vis){const t=hoje();const MS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+  const ini=new Date();ini.setDate(ini.getDate()-((ini.getDay()+6)%7));const fim=new Date(ini);fim.setDate(ini.getDate()+6);
+  const ed=ini.getMonth()===fim.getMonth()?`${ini.getDate()} a ${fim.getDate()} de ${MS[fim.getMonth()]}`:`${ini.getDate()} de ${MS[ini.getMonth()]} a ${fim.getDate()} de ${MS[fim.getMonth()]}`;
+  const ord=vis.slice().sort((a,b)=>String(b.data).localeCompare(String(a.data)));const sem=ord.filter(i=>-ddiff(i.data)<=7);
+  const base=sem.length?sem:ord;const man=base.find(i=>i.impacto==='alto')||base[0];const outras=base.filter(i=>i!==man).slice(0,4);
+  const ps=allP().filter(p=>p.data>=t&&p.tipo!=='feriado');const p0=ps[0];const k0=p0?ddiff(p0.data):0;
+  const sal=allP().find(p=>p.data>=t&&/sal[aá]rio/i.test(p.titulo)&&/5º dia/i.test(p.titulo));
+  const dEsc=ddiff('2026-12-16');
+  const dd=d=>esc(d.slice(8))+'/'+esc(d.slice(5,7));
+  return `<section class="cv">
+  <div class="cv-capa">
+    <p class="cv-ed">Radar Moreira · edição de ${esc(ed)}</p>
+    ${man?`<a class="cv-man" href="#ler/${esc(man.id)}" data-ler="${esc(man.id)}"><div class="cv-mtx"><span class="cv-chap">${esc(man.card_tema||(man.setor==='dp'?'Funcionários':'Impostos'))}</span><h2>${titulo(man)}</h2><p>${esc(P(man.card_sub||man.resumo))}</p><span class="cv-ler">Ler a notícia principal</span></div><div class="cv-mimg"><img data-post="${esc(man.id)}" alt=""></div></a>`:''}
+  </div>
+  <div class="cv-num">
+    <button data-v2="nov"><b>${sem.length||ord.length}</b><span>${sem.length?(sem.length===1?'novidade nesta semana':'novidades nesta semana'):'novidades recentes'}</span></button>
+    ${p0?`<button data-v2="cal" class="${k0<=2?'urg':''}"><b>${dd(p0.data)}</b><span>${k0===0?'prazo vence hoje':k0===1?'prazo vence amanhã':'próximo prazo, em '+k0+' dias'}</span></button>`:''}
+    ${sal?`<button data-v2="cal"><b>${dd(sal.data)}</b><span>pagar os salários (5º dia útil)</span></button>`:''}
+  </div>
+  ${dEsc>=0?`<button class="cv-alerta" data-v2="nov"><span class="cv-cont"><b>${dEsc}</b><small>${dEsc===1?'dia':'dias'}</small></span><span><b>Nova escala de trabalho a partir de 16/12</b><small>Máximo de 42 horas e 2 folgas por semana. Monte a escala de cada funcionário e envie para a Moreira conferir: escala errada gera multa.</small></span></button>`:''}
+  ${outras.length?`<div class="cv-mais"><h3>Também nesta semana</h3><ul>${outras.map(i=>`<li><a href="#ler/${esc(i.id)}" data-ler="${esc(i.id)}"><span class="capa-ico" aria-hidden="true">${tema(i)}</span><span>${chapeu(i)}<b>${titulo(i)}</b></span></a></li>`).join('')}</ul><button class="capa-cta" data-v2="nov">Ver todas as novidades</button></div>`:''}
+  <div class="capa-mapa"><p>Navegue pelo Radar</p>
+    <button data-v2="nov"><i aria-hidden="true">📰</i><b>Novidades</b><small>Mudanças explicadas e o que fazer</small></button>
+    <button data-v2="cal"><i aria-hidden="true">📅</i><b>Prazos</b><small>Vencimentos, salários e feriados</small></button>
+    <button data-v2="guia"><i aria-hidden="true">📘</i><b>Reforma Tributária</b><small>O que muda nos impostos</small></button>
+    <button data-v2="siglas"><i aria-hidden="true">📖</i><b>Siglas</b><small>O que significa cada termo</small></button>
+  </div></section>`}
 function renderCliente(){if(!CLIENTE)return;try{renderNext()}catch(e){}$('#capp').hidden=false;
   const vis=items.filter(visivel);
   document.querySelectorAll('.cnav button').forEach(b=>{const a=b.dataset.a;b.setAttribute('aria-selected',a===cArea);const n=vis.filter(i=>(a==='todas'||(i.setor||'fiscal')===a)&&isNovo(i)).length;const c=b.querySelector('.cnt');c.textContent=n?String(n):'';c.hidden=!n});
   document.querySelectorAll('.cview button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===cView||((cView==='guia'||cView==='siglas'||cView==='ler')&&b.dataset.v==='nov')));
   const nomeA=cArea==='dp'?'Funcionários':cArea==='fiscal'?'Impostos e notas':'todas as áreas';
+  document.documentElement.classList.toggle('na-capa',cView==='capa');
   const okA=i=>cArea==='todas'||(i.setor||'fiscal')===cArea;const okP=p=>cArea==='todas'||prazoArea(p)===cArea;
   if(cView==='guia'){$('#cbody').innerHTML=renderGuia();glossar($('#cbody'));renderPost();return}
   if(cView==='siglas'){$('#cbody').innerHTML=renderSiglas();return}
+  document.documentElement.classList.toggle('na-capa',cView==='capa');
+  if(cView==='capa'){$('#cbody').innerHTML=renderCapa(vis);renderPost();return}
   const f=vis.filter(okA).sort((a,b)=>String(b.data).localeCompare(String(a.data)));
   if(cView==='ler'){const i=vis.find(x=>x.id===cLer);if(i){$('#cbody').innerHTML=materia(i);glossar($('#cbody'));renderPost();window.scrollTo({top:0});return}cView='nov'}
   if(cView==='nov'){
