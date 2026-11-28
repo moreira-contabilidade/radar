@@ -358,7 +358,7 @@ button.gold2{background:var(--ouroL);border-color:var(--ouroL);color:var(--navy)
 
 /* ===== Página do cliente: visual 2026 ===== */
 html.cliente body{background:#F3F6FA;font-size:17px}
-html.cliente .chips,html.cliente #decidir,html.cliente #eyebrow,html.cliente #heroLinks{display:none!important}
+html.cliente .chips,html.cliente #decidir,html.cliente #eyebrow,html.cliente #heroLinks,html.cliente #lede{display:none!important}
 html.cliente .hero{padding-top:18px;padding-bottom:22px;background:#1D2E46}
 html.cliente .hero .topbar{margin-bottom:18px}
 html.cliente .hero .topbar img{height:30px}
@@ -898,7 +898,7 @@ $('#dlWeek').addEventListener('click',()=>{const w=semana();if(w)savePng(cvSeman
 $('#copyWeek').addEventListener('click',()=>{const w=semana();if(w)copy(legendaSemana(w))});
 $('#q').addEventListener('input',()=>{render();renderPost()});$('#imp').addEventListener('change',()=>{render();renderPost()});$('#setor').addEventListener('change',()=>{render();renderPost()});$('#perfil').addEventListener('change',()=>{render();renderPost()});
 if(false){$('#areaTabs').hidden=false;$('#areaTabs').addEventListener('click',e=>{const b=e.target.closest('button[data-area]');if(!b)return;$('#setor').value=b.dataset.area;document.querySelectorAll('#areaTabs button').forEach(x=>x.setAttribute('aria-selected',x===b));render();renderPost()})}
-if(CLIENTE){$('#eyebrow').textContent='';$('#h1').textContent=saudacao();$('#lede').textContent='Aqui a Moreira mostra, em palavras simples, o que mudou nos impostos e nas regras dos funcionários, e o que você precisa fazer.';$('#heroLinks').innerHTML='';document.title='Novidades e prazos · Moreira Contabilidade';}
+if(CLIENTE){$('#eyebrow').textContent='';$('#h1').textContent='Novidades e prazos da sua empresa';$('#lede').textContent='';$('#lede').hidden=true;$('#heroLinks').innerHTML='';document.title='Novidades e prazos · Moreira Contabilidade';}
 
 function status(){
   const last=meta.ultima_verificacao?new Date(meta.ultima_verificacao).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}):'—';
