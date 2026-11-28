@@ -274,7 +274,7 @@ body.compacto .item h3{font-size:16px;margin:2px 0 0}body.compacto .item .vis{ma
 .pvbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;background:#1D2E46;color:#fff}.pvbar button,.pvbar a{border:0;border-radius:8px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer;background:#355380;color:#fff;text-decoration:none}.pvbar button.on{background:#D9B54A;color:#1D2E46;font-weight:700}
 .pvarea{flex:1;display:flex;justify-content:center;align-items:stretch;padding:14px;overflow:auto}.pvarea iframe{border:0;background:#fff;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.25);height:100%}
 .pvarea iframe.cel{width:390px;border:10px solid #1D2E46}.pvarea iframe.pc{width:100%;border-radius:10px}.pvbox>small{padding:6px 14px 10px;color:#41516A}
-.gl{border-bottom:2px dotted #A6841F;cursor:help;color:inherit}.gl:focus{outline:2px solid #D9B54A;border-radius:3px}
+.sigla{display:inline;padding:0;margin:0;border-bottom:2px dotted #A6841F;cursor:help;color:inherit}.sigla:focus{outline:2px solid #D9B54A;border-radius:3px}
 .glpop{position:absolute;z-index:80;background:#1D2E46;color:#fff;border-radius:12px;padding:12px 14px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:14px;line-height:1.45}.glpop b{color:#D9B54A;display:block;margin-bottom:4px}.glpop p{margin:0 0 8px}.glpop button{border:0;background:#D9B54A;color:#1D2E46;font-weight:700;border-radius:8px;padding:6px 12px;cursor:pointer}
 .glist{display:grid;gap:8px;margin:0}.glist div{background:#fff;border:1px solid #E1E7EF;border-radius:12px;padding:10px 14px}.glist dt{font-weight:800;color:#1D2E46}.glist dd{margin:3px 0 0;color:#41516A;line-height:1.45}
 .cview .vsig{margin-left:auto}
@@ -306,7 +306,7 @@ body.compacto .item h3{font-size:16px;margin:2px 0 0}body.compacto .item .vis{ma
 .ccard h3{font-size:21px;line-height:1.3;color:var(--navy);margin:6px 0 8px}
 .csub{font-size:16.5px;color:#26354D;margin:0}
 .ccard mark{background:#F5E9C2;color:var(--navy);font-weight:700;padding:0 3px;border-radius:3px}
-.cbloco{margin-top:14px}.cbloco span,.cquando span,.cacao2 span{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:700;margin-bottom:4px}
+.cbloco{margin-top:14px}.cbloco span,.cquando span,.cacao2 span{display:block;font-size:13px;letter-spacing:0;color:var(--mute);font-weight:700;margin-bottom:4px}
 .cbloco ul{margin:0;padding-left:20px}.cbloco li{margin:5px 0;font-size:16px}
 .cquando{margin-top:14px;display:inline-block;background:#FFF8E6;border:1px solid #EBD9A6;border-radius:10px;padding:8px 14px;font-weight:700;color:var(--navy)}
 .cacao2{margin-top:14px;background:var(--soft);border-left:4px solid var(--azul);border-radius:8px;padding:12px 14px;font-weight:700;color:var(--navy);font-size:16px}
@@ -355,6 +355,64 @@ button.gold2{background:var(--ouroL);border-color:var(--ouroL);color:var(--navy)
 .cmulta{background:#B83A1B;color:#fff;border-radius:6px;padding:1px 8px;font-weight:700;font-size:12px}
 .mitem mark{background:#F5E9C2;color:var(--navy);font-weight:700;padding:0 3px;border-radius:3px}
 .cmulta,.cimp,.cnovo{white-space:nowrap;display:inline-block}
+
+/* ===== Página do cliente: visual 2026 ===== */
+html.cliente body{background:#F3F6FA;font-size:17px}
+html.cliente .chips,html.cliente #decidir,html.cliente #eyebrow,html.cliente #heroLinks{display:none!important}
+html.cliente .hero{padding-top:18px;padding-bottom:22px;background:#1D2E46}
+html.cliente .hero .topbar{margin-bottom:18px}
+html.cliente .hero .topbar img{height:30px}
+html.cliente .hero .topbar .contato{font-size:14px}
+@media(max-width:520px){html.cliente .hero .topbar .contato{display:none}}
+html.cliente .hero h1{font-size:30px;margin:0 0 6px;letter-spacing:-.01em}
+html.cliente .hero .lede{font-size:16px;max-width:52ch;color:#D4DCE8;margin:0}
+html.cliente .band:not(.hero){padding-top:18px}
+html.cliente #capp{max-width:760px;margin:0 auto;padding-bottom:96px}
+.nxt{display:grid;grid-template-columns:92px 1fr;gap:18px;align-items:start;background:#fff;border-radius:22px;padding:20px;margin:0 0 22px;border:1px solid #E1E7EF;box-shadow:0 14px 34px -18px rgba(29,46,70,.35)}
+.nxdia{background:#1D2E46;color:#fff;border-radius:18px;text-align:center;padding:12px 0 10px;line-height:1}
+.nxdia b{display:block;font-size:44px;font-weight:800;color:#D9B54A;letter-spacing:-.02em}
+.nxdia span{display:block;margin-top:6px;font-size:15px;font-weight:600;text-transform:lowercase}
+.nxk{display:inline-block;font-size:13.5px;font-weight:700;color:#355380;background:#EAF0F8;border-radius:999px;padding:4px 10px}
+.nxk.urg{color:#fff;background:#B42318}
+.nxtxt h2{font-size:21px;line-height:1.25;margin:8px 0 6px;color:#1D2E46}.nxtxt h2 small{font-size:14px;color:#5A6B82;font-weight:600}
+.nxtxt p{margin:0 0 12px;color:#41516A;line-height:1.5}
+.nxbtn{border:0;background:none;color:#355380;font:inherit;font-weight:700;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.cpergunta{font-weight:700;color:#1D2E46;margin:0 0 10px;font-size:17px}
+html.cliente .cnav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+html.cliente .cnav button{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;background:#fff;border:2px solid #E1E7EF;border-radius:18px;padding:16px;min-height:132px;position:relative;color:#1D2E46;box-shadow:none}
+html.cliente .cnav button[aria-selected="true"]{border-color:#1D2E46;background:#1D2E46;color:#fff}
+html.cliente .cnav button[aria-selected="true"] small{color:#C9D3E0}
+html.cliente .cnav .cico{background:none!important;font-size:30px;width:auto;height:auto;line-height:1}
+html.cliente .cnav b{font-size:18px}html.cliente .cnav small{font-size:13px;line-height:1.35;color:#5A6B82;display:block;margin-top:2px}
+html.cliente .cnav .cnt{position:absolute;top:12px;right:12px}
+html.cliente .cview{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border-top:1px solid #E1E7EF;padding:6px 6px calc(6px + env(safe-area-inset-bottom));margin:0;border-radius:0;box-shadow:0 -8px 24px -12px rgba(29,46,70,.25)}
+html.cliente .cview button,html.cliente .cview .cwa{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;background:none;color:#5A6B82;font:inherit;font-size:12.5px;font-weight:600;padding:6px 2px;border-radius:12px;text-decoration:none;cursor:pointer;min-height:auto}
+html.cliente .cview i{font-style:normal;font-size:22px;line-height:1}
+html.cliente .cview button[aria-selected="true"]{color:#1D2E46;background:#EAF0F8}
+html.cliente .cview .cwa{color:#1F8F55}
+@media(min-width:900px){html.cliente .cview{position:sticky;top:0;bottom:auto;max-width:760px;margin:0 auto 18px;border:1px solid #E1E7EF;border-radius:16px;box-shadow:none}html.cliente #capp{padding-bottom:30px}}
+html.cliente .ccard{background:#fff;border:1px solid #E1E7EF;border-radius:20px;padding:20px;margin:0 0 16px;box-shadow:none}
+html.cliente .ccard .cmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}
+html.cliente .ccard .cdata{color:#5A6B82;font-size:14px;font-weight:600;margin-right:4px}
+html.cliente .ccard h3{font-size:21px;line-height:1.28;margin:0 0 8px;color:#1D2E46}
+html.cliente .ccard .csub{font-size:16.5px;line-height:1.6;color:#2E3E56;margin:0 0 14px}
+html.cliente .ccard .cacao2{background:#FFF8E6;border-radius:14px;padding:12px 14px;color:#1D2E46;font-weight:600;line-height:1.5;border:0}
+html.cliente .cacao2 span{display:block;font-size:14px;color:#8A6A10;font-weight:700;margin-bottom:2px;text-transform:none;letter-spacing:0}
+.cmais{margin:12px 0 0}.cmais summary{cursor:pointer;color:#355380;font-weight:700;padding:6px 0;list-style:none}.cmais summary::-webkit-details-marker{display:none}.cmais summary::before{content:'＋ '}.cmais[open] summary::before{content:'－ '}
+.cpts{margin:6px 0 10px;padding-left:20px;line-height:1.55;color:#2E3E56}.cpts li{margin-bottom:4px}.cquando,.cfonte{margin:0 0 8px;color:#41516A;font-size:15px}
+.cacts{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:14px}
+.cacts .btn{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:12px;font-weight:700;text-decoration:none;font-size:15px}
+.cfale{background:#1D2E46;color:#fff!important}.cshare{background:#fff;color:#1F8F55!important;border:1.5px solid #1F8F55}
+html.cliente .cnovo,html.cliente .cimp,html.cliente .cmulta{font-size:12.5px;border-radius:999px;padding:3px 9px}
+html.cliente .sqbox{border-width:1px;border-color:#E1E7EF;border-radius:20px}
+html.cliente .appbox.apptopo{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:12px 14px;border:1px solid #E1E7EF;border-radius:18px;max-width:760px;margin:0 auto 18px;box-shadow:none}
+html.cliente .appbox .apptxt>p:not(.appios):not(.appmsg){display:none}
+html.cliente .appbox .apptxt b{font-size:15.5px}
+html.cliente .appbox .appico img{width:40px;height:40px}
+html.cliente .appbox .appbtns{margin-top:8px}
+html.cliente .appbox .appbtns button{min-height:38px;font-size:14px;padding:0 12px}
+@media(max-width:520px){html.cliente .cnav button{min-height:118px;padding:14px}html.cliente .cnav small{display:none}.nxt{grid-template-columns:76px 1fr;padding:16px;gap:14px}.nxdia b{font-size:36px}html.cliente .hero h1{font-size:27px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1D2E46">
@@ -410,11 +468,13 @@ button.gold2{background:var(--ouroL);border-color:var(--ouroL);color:var(--navy)
       <div class="msg" id="weekCap" style="margin-top:14px"></div></div>
   </section>
   <div id="capp" hidden>
+    <div id="cnext"></div>
+    <p class="cpergunta">Sobre o que você quer saber?</p>
     <div class="cnav" role="tablist" aria-label="Área">
-      <button role="tab" data-a="fiscal" aria-selected="true"><span class="cico">F</span><span><b>Fiscal</b><small>Impostos, notas fiscais e declarações</small></span><em class="cnt" data-cnt="fiscal"></em></button>
-      <button role="tab" data-a="dp" aria-selected="false"><span class="cico dp">DP</span><span><b>Departamento Pessoal</b><small>Funcionários, folha, FGTS, escalas e feriados</small></span><em class="cnt" data-cnt="dp"></em></button>
+      <button role="tab" data-a="fiscal" aria-selected="true"><span class="cico" aria-hidden="true">🧾</span><span><b>Impostos e notas</b><small>Fiscal: impostos, notas fiscais e declarações</small></span><em class="cnt" data-cnt="fiscal"></em></button>
+      <button role="tab" data-a="dp" aria-selected="false"><span class="cico dp" aria-hidden="true">👷</span><span><b>Funcionários</b><small>Departamento Pessoal: salário, FGTS, escalas e feriados</small></span><em class="cnt" data-cnt="dp"></em></button>
     </div>
-    <div class="cview" role="tablist" aria-label="O que ver"><button role="tab" data-v="nov" aria-selected="true">Novidades</button><button role="tab" data-v="cal" aria-selected="false">Calendário e prazos</button><button role="tab" data-v="siglas" aria-selected="false" class="vsig">📖 Siglas</button></div>
+    <nav class="cview" role="tablist" aria-label="O que ver"><button role="tab" data-v="nov" aria-selected="true"><i aria-hidden="true">📰</i>Novidades</button><button role="tab" data-v="cal" aria-selected="false"><i aria-hidden="true">📅</i>Prazos</button><button role="tab" data-v="siglas" aria-selected="false"><i aria-hidden="true">📖</i>Siglas</button><a class="cwa" href="https://wa.me/5594991198085?text=Ol%C3%A1%2C%20Moreira!%20Tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener"><i aria-hidden="true">💬</i>WhatsApp</a></nav>
     <div id="cappBox"></div>
     <div id="cbody"></div>
   </div>
@@ -624,16 +684,20 @@ function amigo(p){const t=p.titulo;const m=t.match(/\((compet[eê]ncia [^)]*)\)/
   for(const [re,nome] of R)if(re.test(t))return nome+comp;return t}
 function MoreiraHL(t){return esc(String(t||'')).replace(/\*\*(.+?)\*\*/g,'<mark>$1</mark>')}
 function cCard(i){const u=safeUrl(i.fonte_url);const fale='https://wa.me/'+WA+'?text='+encodeURIComponent('Olá, Moreira! Vi no aplicativo a notícia "'+P(i.card_titulo||i.titulo)+(i.card_destaque?' '+P(i.card_destaque):'')+'" e quero saber se isso afeta a minha empresa.');
+  const tem=(i.card_pontos||[]).length||i.card_quando||u;
   return `<article class="ccard${i.setor==='dp'?' is-dp':''}">
-  <div class="cmeta">${esc(fmt(i.data))}${isNovo(i)?' <span class="cnovo">Novo</span>':''}${i.impacto==='alto'?' <span class="cimp">Importante</span>':''}${i.setor==='dp'&&temMulta(i)?' <span class="cmulta">Pode gerar multa</span>':''}</div>
+  <div class="cmeta"><span class="cdata">${esc(fmt(i.data))}</span>${isNovo(i)?'<span class="cnovo">Novo</span>':''}${i.impacto==='alto'?'<span class="cimp">Importante</span>':''}${(i.multa===true||(i.setor==='dp'&&temMulta(i)))?'<span class="cmulta">Pode gerar multa</span>':''}</div>
   <h3>${esc(P(i.card_titulo||i.titulo))}${i.card_destaque?' '+esc(P(i.card_destaque)):''}</h3>
   <p class="csub">${MoreiraHL(i.card_sub||i.resumo)}</p>
-  ${(i.card_pontos||[]).length?`<div class="cbloco"><span>O que muda para você</span><ul>${i.card_pontos.map(x=>`<li>${MoreiraHL(x)}</li>`).join('')}</ul></div>`:''}
-  ${i.card_quando?`<div class="cquando"><span>Quando</span>${esc(P(i.card_quando))}</div>`:''}
-  <div class="cacao2"><span>O que você deve fazer</span>${esc(P(i.card_acao||i.acao))}</div>
-  <div class="cfoot"><span>Fonte oficial: ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(i.fonte_card||i.fonte_nome||'abrir')}</a>`:esc(i.fonte_card||i.fonte_nome||'')}</span>
-   <span class="row"><a class="btn pri sm" href="${esc(fale)}" target="_blank" rel="noopener">Falar com a Moreira</a><a class="btn wa sm" href="${esc(waLink(waText(i)))}" target="_blank" rel="noopener">Compartilhar</a><button class="sm" data-verimg="${esc(i.id)}">Ver imagem</button></span></div>
-  <div class="cimg" hidden><img data-post="${esc(i.id)}" alt="Card da notícia"><button class="pri" data-dlpost="${esc(i.id)}">Baixar imagem</button></div>
+  <div class="cacao2"><span>O que você precisa fazer</span>${esc(P(i.card_acao||i.acao))}</div>
+  ${tem?`<details class="cmais"><summary>Entenda melhor</summary>
+    ${(i.card_pontos||[]).length?`<ul class="cpts">${i.card_pontos.map(x=>`<li>${MoreiraHL(x)}</li>`).join('')}</ul>`:''}
+    ${i.card_quando?`<p class="cquando"><b>Quando:</b> ${esc(P(i.card_quando))}</p>`:''}
+    <p class="cfonte">Fonte oficial: ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(i.fonte_card||i.fonte_nome||'abrir')}</a>`:esc(i.fonte_card||i.fonte_nome||'')}</p>
+    <div class="row"><button class="sm" data-verimg="${esc(i.id)}">Ver imagem</button></div>
+    <div class="cimg" hidden><img data-post="${esc(i.id)}" alt="Imagem da notícia"><button class="pri" data-dlpost="${esc(i.id)}">Baixar imagem</button></div>
+  </details>`:''}
+  <div class="cacts"><a class="btn cfale" href="${esc(fale)}" target="_blank" rel="noopener">Tirar dúvida com a Moreira</a><a class="btn cshare" href="${esc(waLink(waText(i)))}" target="_blank" rel="noopener">Compartilhar</a></div>
 </article>`}
 
 const GUIA=[
@@ -721,24 +785,30 @@ const GLOSS={
 'Crédito do Trabalhador':'Empréstimo consignado do funcionário, com a parcela descontada direto no salário pela empresa.'};
 const GLK=Object.keys(GLOSS).sort((a,b)=>b.length-a.length);
 const GLRE=new RegExp('(^|[^\\wÀ-ú])('+GLK.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![\\wÀ-ú])','gi');
-function glossar(root){if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;if(!p||p.closest('button,a,.gl,script,style,h3.cmes,select,label,.glist'))return NodeFilter.FILTER_REJECT;return GLRE.test(n.nodeValue)?(GLRE.lastIndex=0,NodeFilter.FILTER_ACCEPT):NodeFilter.FILTER_REJECT}});
+function glossar(root){if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;if(!p||p.closest('button,a,.sigla,script,style,h3.cmes,select,label,.glist'))return NodeFilter.FILTER_REJECT;return GLRE.test(n.nodeValue)?(GLRE.lastIndex=0,NodeFilter.FILTER_ACCEPT):NodeFilter.FILTER_REJECT}});
   const ns=[];while(w.nextNode())ns.push(w.currentNode);
   const usado=new Set();
   ns.forEach(n=>{const t=n.nodeValue;GLRE.lastIndex=0;let m,last=0,frag=document.createDocumentFragment(),ok=false;const card=n.parentElement.closest('.ccard,.cprazo,.sqbox,.mbox,.gtop,details,section,div')||root;
     while((m=GLRE.exec(t))){const termo=m[2];const k=GLK.find(x=>x.toLowerCase()===termo.toLowerCase());const chave=k+'|'+(card.dataset.glid||(card.dataset.glid=Math.random().toString(36).slice(2)));if(usado.has(chave))continue;usado.add(chave);
-      const ini=m.index+m[1].length;frag.append(t.slice(last,ini));const b=document.createElement('span');b.className='gl';b.tabIndex=0;b.setAttribute('role','button');b.dataset.g=k;b.textContent=termo;frag.append(b);last=ini+termo.length;ok=true}
+      const ini=m.index+m[1].length;frag.append(t.slice(last,ini));const b=document.createElement('span');b.className='sigla';b.tabIndex=0;b.setAttribute('role','button');b.dataset.g=k;b.textContent=termo;frag.append(b);last=ini+termo.length;ok=true}
     if(ok){frag.append(t.slice(last));n.replaceWith(frag)}})}
 function glPop(el){document.querySelectorAll('.glpop').forEach(x=>x.remove());const k=el.dataset.g;const d=document.createElement('div');d.className='glpop';d.innerHTML='<b></b><p></p><button type="button">Entendi</button>';d.querySelector('b').textContent=k;d.querySelector('p').textContent=GLOSS[k]||'';document.body.appendChild(d);
   const r=el.getBoundingClientRect();const W=Math.min(320,window.innerWidth-20);d.style.width=W+'px';let x=r.left+window.scrollX;if(x+W>window.scrollX+window.innerWidth-10)x=window.scrollX+window.innerWidth-W-10;d.style.left=Math.max(10,x)+'px';d.style.top=(r.bottom+window.scrollY+8)+'px';
   d.querySelector('button').onclick=()=>d.remove()}
-document.addEventListener('click',e=>{const g=e.target.closest('.gl');if(g){e.preventDefault();e.stopPropagation();glPop(g);return}if(!e.target.closest('.glpop'))document.querySelectorAll('.glpop').forEach(x=>x.remove())},true);
-document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('gl'))glPop(e.target);if(e.key==='Escape')document.querySelectorAll('.glpop').forEach(x=>x.remove())});
+document.addEventListener('click',e=>{const g=e.target.closest('.sigla');if(g){e.preventDefault();e.stopPropagation();glPop(g);return}if(!e.target.closest('.glpop'))document.querySelectorAll('.glpop').forEach(x=>x.remove())},true);
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('sigla'))glPop(e.target);if(e.key==='Escape')document.querySelectorAll('.glpop').forEach(x=>x.remove())});
 function renderSiglas(){return `<div class="gtop"><button class="sm" data-v2="nov">‹ Voltar</button><div><h2>O que significa cada sigla</h2><p>Os termos que aparecem nas novidades e nos prazos, explicados de forma simples. Nas notícias, toque em uma palavra sublinhada para ver o significado.</p></div></div><dl class="glist">${Object.keys(GLOSS).sort((a,b)=>a.localeCompare(b,'pt')).map(k=>`<div><dt>${esc(k)}</dt><dd>${esc(GLOSS[k])}</dd></div>`).join('')}</dl>`}
 function agendaBox(){const B='moreira-contabilidade.github.io/radar/';const arq=cArea==='fiscal'?'agenda-fiscal.ics':(cCidade?'agenda-dp-'+cCidade.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()+'.ics':'agenda-dp.ics');
   const webcal='webcal://'+B+arq,https='https://'+B+arq,g='https://calendar.google.com/calendar/render?cid='+encodeURIComponent(webcal);
   return `<div class="agbox"><div><b>📅 Receba estes prazos na agenda do seu celular</b><small>Adicione uma vez e pronto: os prazos novos e as datas corrigidas pela Moreira aparecem sozinhos na sua agenda${cArea==='dp'?(cCidade?', com os feriados de '+esc(cCidade):'. Escolha sua cidade acima para incluir os feriados municipais'):''}.</small></div>
   <div class="row"><a class="agbtn g" href="${esc(g)}" target="_blank" rel="noopener">Google Agenda (Android)</a><a class="agbtn" href="${esc(webcal)}">iPhone / Outlook</a><button class="agcopy" data-agcopy="${esc(https)}">Copiar link da agenda</button></div></div>`}
-function renderCliente(){if(!CLIENTE)return;$('#capp').hidden=false;
+function saudacao(){const h=new Date().getHours();return h<12?'Bom dia!':h<18?'Boa tarde!':'Boa noite!'}
+function renderNext(){const el=$('#cnext');if(!el)return;const t=hoje();const DS=['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];const MS=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+  const ps=allP().filter(p=>p.data>=t&&p.tipo!=='feriado'&&(!p.cidade||!cCidade||p.cidade===cCidade));if(!ps.length){el.innerHTML='';return}
+  const d0=ps[0].data;const mesmo=ps.filter(p=>p.data===d0);const vistos=new Set();const lst=mesmo.filter(p=>{const k=amigo(p);if(vistos.has(k))return false;vistos.add(k);return true});
+  const k=ddiff(d0);const dt=new Date(d0+'T12:00:00');const quando=k===0?'É hoje':k===1?'É amanhã':'Faltam '+k+' dias';
+  el.innerHTML=`<section class="nxt" aria-label="Próxima data importante"><div class="nxdia"><b>${esc(d0.slice(8))}</b><span>${MS[dt.getMonth()]}</span></div><div class="nxtxt"><span class="nxk${k<=2?' urg':''}">${quando} · ${DS[dt.getDay()]}</span><h2>${esc(amigo(lst[0]))}${lst.length>1?` <small>e mais ${lst.length-1}</small>`:''}</h2><p>${esc(oQueFazer(lst[0]))}</p><button class="nxbtn" data-v2="cal">Ver todos os prazos</button></div></section>`}
+function renderCliente(){if(!CLIENTE)return;try{renderNext()}catch(e){}$('#capp').hidden=false;
   const vis=items.filter(visivel);
   document.querySelectorAll('.cnav button').forEach(b=>{const a=b.dataset.a;b.setAttribute('aria-selected',a===cArea);const n=vis.filter(i=>(i.setor||'fiscal')===a&&isNovo(i)).length;const c=b.querySelector('.cnt');c.textContent=n?n+(n>1?' novas':' nova'):'';c.hidden=!n});
   document.querySelectorAll('.cview button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===cView||((cView==='guia'||cView==='siglas')&&b.dataset.v==='nov')));
@@ -836,7 +906,7 @@ $('#dlWeek').addEventListener('click',()=>{const w=semana();if(w)savePng(cvSeman
 $('#copyWeek').addEventListener('click',()=>{const w=semana();if(w)copy(legendaSemana(w))});
 $('#q').addEventListener('input',()=>{render();renderPost()});$('#imp').addEventListener('change',()=>{render();renderPost()});$('#setor').addEventListener('change',()=>{render();renderPost()});$('#perfil').addEventListener('change',()=>{render();renderPost()});
 if(false){$('#areaTabs').hidden=false;$('#areaTabs').addEventListener('click',e=>{const b=e.target.closest('button[data-area]');if(!b)return;$('#setor').value=b.dataset.area;document.querySelectorAll('#areaTabs button').forEach(x=>x.setAttribute('aria-selected',x===b));render();renderPost()})}
-if(CLIENTE){$('#eyebrow').textContent='Moreira Contabilidade · para você, cliente';$('#h1').textContent='Novidades e prazos para a sua empresa';$('#lede').textContent='Escolha a área: Fiscal ou Departamento Pessoal. Em cada uma você vê as novidades explicadas de forma simples e o calendário de prazos e feriados.';$('#heroLinks').innerHTML='<a class="btn-gold" href="https://wa.me/'+WA+'" target="_blank" rel="noopener">Falar com a Moreira no WhatsApp</a>';document.title='Novidades e prazos · Moreira Contabilidade';}
+if(CLIENTE){$('#eyebrow').textContent='';$('#h1').textContent=saudacao();$('#lede').textContent='Aqui a Moreira mostra, em palavras simples, o que mudou nos impostos e nas regras dos funcionários, e o que você precisa fazer.';$('#heroLinks').innerHTML='';document.title='Novidades e prazos · Moreira Contabilidade';}
 
 function status(){
   const last=meta.ultima_verificacao?new Date(meta.ultima_verificacao).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}):'—';
