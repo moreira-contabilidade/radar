@@ -1,0 +1,2428 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Moreira Contabilidade//Radar//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Moreira · Prazos Fiscais
+X-WR-TIMEZONE:America/Belem
+X-WR-CALDESC:Prazos e datas importantes enviados pela Moreira Contabilida
+ de. Atualiza sozinho.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-11-30-dctfweb-202610@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:📌 DCTFWeb (competência outubro/2026): entrega
+DESCRIPTION:Empresas com empregados\, pró-labore ou retenções entregam
+  a DCTFWeb de outubro/2026 até o último dia útil de novembro (IN RFB 
+ nº 2.248/2025). Data confirmada na Agenda Tributária oficial.\n\nFonte
+  oficial: Receita Federal – Agenda Tributária https://www.gov.br/rece
+ itafederal/pt-br/assuntos/agenda-tributaria/2026/Novembro/dia-30-11-2026
+ \n\nMoreira Contabilidade · (94) 99119-8085 · https://moreira-contabil
+ idade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/20
+ 26/Novembro/dia-30-11-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DCTFWeb (competência outubro/2026): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30-irpf-quota-7@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:📌 IR pessoa física 2026: 7ª quota do imposto parcelado
+DESCRIPTION:Quem parcelou o imposto a pagar da declaração do IR 2026 pa
+ ga a 7ª quota (código 0211)\, com juros Selic. Data confirmada na Agen
+ da Tributária oficial.\n\nFonte oficial: Receita Federal – Agenda Tri
+ butária https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributa
+ ria/2026/Novembro/dia-30-11-2026\n\nMoreira Contabilidade · (94) 99119-
+ 8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/20
+ 26/Novembro/dia-30-11-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IR pessoa física 2026: 7ª quota do imposto p
+ arcelado
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30-irpj-csll-estimativa-202610@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:📌 IRPJ e CSLL por estimativa mensal (competência outubro/2026)
+DESCRIPTION:Empresas do Lucro Real anual pagam a estimativa mensal até o
+  último dia útil do mês seguinte. Data calculada pela regra oficial\;
+  a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte ofi
+ cial: Receita Federal (gov.br) https://www.gov.br/receitafederal/pt-br/a
+ ssuntos/orientacao-tributaria/tributos/CSLL\n\nMoreira Contabilidade · 
+ (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente
+ .html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/CSLL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL por estimativa mensal (competênci
+ a outubro/2026)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30-irpj-csll-trimestral-2quota@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:📌 IRPJ e CSLL trimestral: 2ª quota (3º trimestre/2026)
+DESCRIPTION:Empresas do Lucro Presumido ou Real trimestral que dividiram 
+ o imposto do 3º trimestre em quotas pagam a 2ª quota até o último di
+ a útil de novembro\, com juros (Selic). Data calculada pela regra ofici
+ al\; a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte
+  oficial: Receita Federal (gov.br) https://www.gov.br/receitafederal/pt-
+ br/assuntos/orientacao-tributaria/tributos/IRPJ\n\nMoreira Contabilidade
+  · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/cli
+ ente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/IRPJ
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL trimestral: 2ª quota (3º trimest
+ re/2026)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30-carne-leao-202610@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:📌 Carnê-leão (rendimentos de outubro/2026)
+DESCRIPTION:Pessoas físicas que receberam aluguel\, honorários de pesso
+ a física ou rendimentos do exterior pagam o imposto até o último dia 
+ útil do mês seguinte. Data calculada pela regra oficial\; a tarefa di
+ ária confere com a Agenda Tributária do mês.\n\nFonte oficial: Receit
+ a Federal (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/meu-
+ imposto-de-renda/pagamento/carne-leao\n\nMoreira Contabilidade · (94) 9
+ 9119-8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda
+ /pagamento/carne-leao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Carnê-leão (rendimentos de outubro/2026)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-efd-contribuicoes-202610@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:📌 EFD-Contribuições (competência outubro/2026): entrega
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real enviam a escritur
+ ação de PIS/Cofins até o 10º dia útil do segundo mês seguinte. Dat
+ a calculada pela regra oficial\; a tarefa diária confere com a Agenda T
+ ributária do mês.\n\nFonte oficial: Receita Federal / Sped (gov.br) ht
+ tps://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/migracao
+ /efd-contribuicoes/o-que-e-1\n\nMoreira Contabilidade · (94) 99119-8085
+  · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/mig
+ racao/efd-contribuicoes/o-que-e-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Contribuições (competência outubro/2026
+ ): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-dere@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:📌 DeRE: 1ª entrega mensal da 2ª fase (competência nov.)
+DESCRIPTION:Declaração da Reforma para serviços financeiros\, planos d
+ e saúde e loterias.\n\nFonte oficial: Comitê Gestor do IBS https://cgi
+ bs.gov.br/cgibs-aprova-ajustes-ao-regulamento-do-ibs-e-prorroga-a-dere-e
+ m-reuniao-em-joinville\n\nMoreira Contabilidade · (94) 99119-8085 · ht
+ tps://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://cgibs.gov.br/cgibs-aprova-ajustes-ao-regulamento-do-ibs-e-pro
+ rroga-a-dere-em-reuniao-em-joinville
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DeRE: 1ª entrega mensal da 2ª fase (competê
+ ncia nov.)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-efd-reinf@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:📌 EFD-Reinf (competência novembro): entrega
+DESCRIPTION:Até o dia 15 do mês seguinte\; se não houver expediente ba
+ ncário\, antecipa para o dia útil anterior.\n\nFonte oficial: Receita 
+ Federal · SPED http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12
+ D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%C3%A3o%202.1.2.1.pdf\n\
+ nMoreira Contabilidade · (94) 99119-8085 · https://moreira-contabilida
+ de.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C
+ 6BCA/Manual%20da%20EFD-Reinf%20vers%C3%A3o%202.1.2.1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Reinf (competência novembro): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-senado@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:📌 Prazo do Senado para fixar a alíquota de referência da CBS
+DESCRIPTION:O Senado fixa a alíquota de referência da CBS para 2027 (o 
+ TCU calculou 11\,3%).\n\nFonte oficial: TCU https://portal.tcu.gov.br/im
+ prensa/noticias/presidente-do-tcu-entrega-ao-senado-acordao-sobre-aliquo
+ ta-de-referencia-da-cbs\n\nMoreira Contabilidade · (94) 99119-8085 · h
+ ttps://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://portal.tcu.gov.br/imprensa/noticias/presidente-do-tcu-entrega
+ -ao-senado-acordao-sobre-aliquota-de-referencia-da-cbs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Prazo do Senado para fixar a alíquota de refe
+ rência da CBS
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-prorefis-pa@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:📌 Prorefis Pará: prazo para pagar à vista ou a 1ª parcela (
+ 50%) com desconto em multas e juros
+DESCRIPTION:Último dia para quitar débitos de ICMS\, IPVA\, ITCD\, TFRM
+  e TFRH (fatos ou vencimentos até 30/06/2026) com redução de até 100
+ % das multas e juros à vista\, ou 80% no parcelamento com 50% de entrad
+ a (Lei estadual nº 11.797/2026). As adesões dependem de decreto estadu
+ al.\n\nFonte oficial: Sefa-PA (sefa.pa.gov.br) https://www.sefa.pa.gov.b
+ r/post/bbgfb\n\nMoreira Contabilidade · (94) 99119-8085 · https://more
+ ira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.sefa.pa.gov.br/post/bbgfb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Prorefis Pará: prazo para pagar à vista ou a
+  1ª parcela (50%) com desconto em multas e juros
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-darf-prev-irrf-202611@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:📌 DARF da DCTFWeb: INSS e IRRF da folha (competência novembro
+ /2026)
+DESCRIPTION:Pagamento das contribuições previdenciárias e do Imposto d
+ e Renda retido de empregados\, pró-labore e autônomos. Data calculada 
+ pela regra oficial\; a tarefa diária confere com a Agenda Tributária d
+ o mês.\n\nFonte oficial: Receita Federal (gov.br) https://www.gov.br/re
+ ceitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfwe
+ b-guia-rapido.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https:/
+ /moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicac
+ oes/passo-a-passo/dctfweb-guia-rapido.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DARF da DCTFWeb: INSS e IRRF da folha (compet
+ ência novembro/2026)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-das@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:📌 DAS do Simples Nacional (competência novembro): vencimento
+DESCRIPTION:O prazo é o dia 20\, que cai num domingo\; sem expediente ba
+ ncário\, o DAS passa para o dia útil seguinte.\n\nFonte oficial: Porta
+ l do Simples Nacional https://www8.receita.fazenda.gov.br/SimplesNaciona
+ l/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabilidade · (94) 9911
+ 9-8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS do Simples Nacional (competência novembro
+ ): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-das-mei-202611@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:📌 DAS-MEI (competência novembro/2026): vencimento
+DESCRIPTION:O microempreendedor individual paga a guia mensal do MEI até
+  o dia 20. Data calculada pela regra oficial\; a tarefa diária confere 
+ com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Simples Na
+ cional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.br/Simp
+ lesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabilidade ·
+  (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/client
+ e.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS-MEI (competência novembro/2026): vencimen
+ to
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-pis-cofins-202611@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:📌 PIS/Cofins (competência novembro/2026): vencimento
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a C
+ ofins do mês\; se o dia 25 não for útil\, antecipa. Data calculada pe
+ la regra oficial\; a tarefa diária confere com a Agenda Tributária do 
+ mês.\n\nFonte oficial: Planalto (Lei nº 10.637/2002) https://www.plana
+ lto.gov.br/ccivil_03/leis/2002/l10637.htm\n\nMoreira Contabilidade · (9
+ 4) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente.h
+ tml
+TRANSP:TRANSPARENT
+URL:https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: PIS/Cofins (competência novembro/2026): venci
+ mento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-ipi-202611@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:📌 IPI (competência novembro/2026): vencimento
+DESCRIPTION:Indústrias e equiparadas pagam o IPI do mês (regra geral)\;
+  se o dia 25 não for útil\, antecipa. Data calculada pela regra oficia
+ l\; a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte 
+ oficial: Presidência da República https://www.presidencia.gov.br/ccivi
+ l_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm\n\nMoreira Contabilida
+ de · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/c
+ liente.html
+TRANSP:TRANSPARENT
+URL:https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-18
+ 9-mf-mpv-447.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IPI (competência novembro/2026): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-transacao@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:📌 Adesão aos Editais de Transação RFB nº 9 e nº 10/2026 (
+ regularização de débitos)
+DESCRIPTION:Prazo prorrogado pela Receita Federal para quem tem débitos 
+ em discussão administrativa.\n\nFonte oficial: Receita Federal (gov.br)
+  https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro
+ /receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tribu
+ taria-ate-30-de-dezembro\n\nMoreira Contabilidade · (94) 99119-8085 · 
+ https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novemb
+ ro/receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tri
+ butaria-ate-30-de-dezembro
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Adesão aos Editais de Transação RFB nº 9 e
+  nº 10/2026 (regularização de débitos)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-irpj-csll-estimativa-202611@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:📌 IRPJ e CSLL por estimativa mensal (competência novembro/202
+ 6)
+DESCRIPTION:Empresas do Lucro Real anual pagam a estimativa mensal até o
+  último dia útil do mês seguinte. Data calculada pela regra oficial\;
+  a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte ofi
+ cial: Receita Federal (gov.br) https://www.gov.br/receitafederal/pt-br/a
+ ssuntos/orientacao-tributaria/tributos/CSLL\n\nMoreira Contabilidade · 
+ (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente
+ .html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/CSLL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL por estimativa mensal (competênci
+ a novembro/2026)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-carne-leao-202611@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:📌 Carnê-leão (rendimentos de novembro/2026)
+DESCRIPTION:Pessoas físicas que receberam aluguel\, honorários de pesso
+ a física ou rendimentos do exterior pagam o imposto até o último dia 
+ útil do mês seguinte. Data calculada pela regra oficial\; a tarefa di
+ ária confere com a Agenda Tributária do mês.\n\nFonte oficial: Receit
+ a Federal (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/meu-
+ imposto-de-renda/pagamento/carne-leao\n\nMoreira Contabilidade · (94) 9
+ 9119-8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda
+ /pagamento/carne-leao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Carnê-leão (rendimentos de novembro/2026)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-irpf-quota-8@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:📌 IR pessoa física 2026: 8ª e última quota
+DESCRIPTION:Quem parcelou o IR 2026 em 8 vezes paga a última quota (cód
+ igo 0211)\, no último dia útil bancário do ano. Data calculada pela r
+ egra oficial (em 2025 a quota venceu em 30/12)\; a tarefa diária confer
+ e com a Agenda Tributária do mês.\n\nFonte oficial: Receita Federal 
+ – Agenda Tributária https://www.gov.br/receitafederal/pt-br/assuntos/
+ agenda-tributaria/2025/dezembro/dia-30-12-2025\n\nMoreira Contabilidade 
+ · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/clie
+ nte.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/20
+ 25/dezembro/dia-30-12-2025
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IR pessoa física 2026: 8ª e última quota
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-dctfweb-202611@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:📌 DCTFWeb (competência novembro/2026): entrega
+DESCRIPTION:Empresas com empregados\, pró-labore ou retenções declaram
+  as contribuições previdenciárias e\, no módulo MIT\, os tributos fe
+ derais (IRPJ\, CSLL\, PIS/Cofins\, IPI). Prazo alterado por IN RFB nº 2
+ .248/2025: a entrega vai até o último dia útil do mês seguinte ao do
+ s fatos geradores (não mais dia 15). O vencimento dos DARFs não mudou.
+  Data confirmada pelo padrão da Agenda Tributária oficial (em 2025\, a
+  DCTFWeb de novembro venceu em 31/12).\n\nFonte oficial: Receita Federal
+  (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025
+ /fevereiro/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb\n\nMo
+ reira Contabilidade · (94) 99119-8085 · https://moreira-contabilidade.
+ github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevere
+ iro/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DCTFWeb (competência novembro/2026): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-inventario@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:📌 Inventário físico dos estoques em 31/12/2026 (Livro Regist
+ ro de Inventário)
+DESCRIPTION:Toda empresa contribuinte do ICMS (comércio e indústria)\, 
+ inclusive do Simples Nacional\, conta e avalia os estoques existentes no
+  fim do ano e registra no Livro Registro de Inventário. Faça a contage
+ m física no último dia do ano.\n\nFonte oficial: Resolução CGSN nº 
+ 140/2018 (normas.receita.fazenda.gov.br) https://normas.receita.fazenda.
+ gov.br/sijut2consulta/link.action?idAto=92278\n\nMoreira Contabilidade 
+ · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/clie
+ nte.html
+TRANSP:TRANSPARENT
+URL:https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAt
+ o=92278
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Inventário físico dos estoques em 31/12/2026
+  (Livro Registro de Inventário)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-cbs@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:📌 Início previsto da CBS e do IBS\; 3ª fase da DeRE
+DESCRIPTION:Começam CBS e IBS no Simples e as novas regras da Reforma.\n
+ \nFonte oficial: Receita Federal https://www.gov.br/receitafederal/pt-br
+ /assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publi
+ ca-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tr
+ ibutaria\n\nMoreira Contabilidade · (94) 99119-8085 · https://moreira-
+ contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novemb
+ ro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples
+ -nacional-e-para-a-transicao-da-reforma-tributaria
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Início previsto da CBS e do IBS\; 3ª fase da
+  DeRE
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-efd-reinf@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:📌 EFD-Reinf (competência dezembro): entrega
+DESCRIPTION:Até o dia 15 do mês seguinte.\n\nFonte oficial: Receita Fed
+ eral · SPED http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D27
+ 90B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%C3%A3o%202.1.2.1.pdf\n\nMo
+ reira Contabilidade · (94) 99119-8085 · https://moreira-contabilidade.
+ github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C
+ 6BCA/Manual%20da%20EFD-Reinf%20vers%C3%A3o%202.1.2.1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Reinf (competência dezembro): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-efd-contribuicoes-202611@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:📌 EFD-Contribuições (competência novembro/2026): entrega
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real enviam a escritur
+ ação de PIS/Cofins até o 10º dia útil do segundo mês seguinte. Dat
+ a calculada pela regra oficial\; a tarefa diária confere com a Agenda T
+ ributária do mês.\n\nFonte oficial: Receita Federal / Sped (gov.br) ht
+ tps://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/migracao
+ /efd-contribuicoes/o-que-e-1\n\nMoreira Contabilidade · (94) 99119-8085
+  · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/mig
+ racao/efd-contribuicoes/o-que-e-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Contribuições (competência novembro/202
+ 6): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-das@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:📌 DAS do Simples Nacional (competência dezembro): vencimento
+DESCRIPTION:Até o dia 20 do mês seguinte.\n\nFonte oficial: Portal do S
+ imples Nacional https://www8.receita.fazenda.gov.br/SimplesNacional/Cont
+ eudoApoio/agenda/agenda.aspx\n\nMoreira Contabilidade · (94) 99119-8085
+  · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS do Simples Nacional (competência dezembro
+ ): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-das-mei-202612@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:📌 DAS-MEI (competência dezembro/2026): vencimento
+DESCRIPTION:O microempreendedor individual paga a guia mensal do MEI até
+  o dia 20. Data calculada pela regra oficial\; a tarefa diária confere 
+ com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Simples Na
+ cional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.br/Simp
+ lesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabilidade ·
+  (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/client
+ e.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS-MEI (competência dezembro/2026): vencimen
+ to
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-darf-prev-irrf-202612@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:📌 DARF da DCTFWeb: INSS e IRRF da folha (competência dezembro
+ /2026)
+DESCRIPTION:Pagamento das contribuições previdenciárias e do Imposto d
+ e Renda retido de empregados\, pró-labore e autônomos. Data calculada 
+ pela regra oficial\; a tarefa diária confere com a Agenda Tributária d
+ o mês.\n\nFonte oficial: Receita Federal (gov.br) https://www.gov.br/re
+ ceitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfwe
+ b-guia-rapido.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https:/
+ /moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicac
+ oes/passo-a-passo/dctfweb-guia-rapido.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DARF da DCTFWeb: INSS e IRRF da folha (compet
+ ência dezembro/2026)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-pis-cofins-202612@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:📌 PIS/Cofins (competência dezembro/2026): vencimento
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a C
+ ofins do mês\; se o dia 25 não for útil\, antecipa. Data calculada pe
+ la regra oficial\; a tarefa diária confere com a Agenda Tributária do 
+ mês.\n\nFonte oficial: Planalto (Lei nº 10.637/2002) https://www.plana
+ lto.gov.br/ccivil_03/leis/2002/l10637.htm\n\nMoreira Contabilidade · (9
+ 4) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente.h
+ tml
+TRANSP:TRANSPARENT
+URL:https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: PIS/Cofins (competência dezembro/2026): venci
+ mento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-ipi-202612@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:📌 IPI (competência dezembro/2026): vencimento
+DESCRIPTION:Indústrias e equiparadas pagam o IPI do mês (regra geral)\;
+  se o dia 25 não for útil\, antecipa. Data calculada pela regra oficia
+ l\; a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte 
+ oficial: Presidência da República https://www.presidencia.gov.br/ccivi
+ l_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm\n\nMoreira Contabilida
+ de · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/c
+ liente.html
+TRANSP:TRANSPARENT
+URL:https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-18
+ 9-mf-mpv-447.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IPI (competência dezembro/2026): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-dctfweb-202612@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:📌 DCTFWeb (competência dezembro/2026): entrega
+DESCRIPTION:Empresas com empregados\, pró-labore ou retenções declaram
+  as contribuições previdenciárias e\, no módulo MIT\, os tributos fe
+ derais (IRPJ\, CSLL\, PIS/Cofins\, IPI). Prazo alterado por IN RFB nº 2
+ .248/2025: a entrega vai até o último dia útil do mês seguinte ao do
+ s fatos geradores (não mais dia 15). O vencimento dos DARFs não mudou.
+  Data calculada pela regra oficial\; a tarefa diária confere com a Agen
+ da Tributária do mês.\n\nFonte oficial: Receita Federal (gov.br) https
+ ://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevereiro/cont
+ ribuintes-ganham-mais-tempo-para-entregar-a-dctfweb\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevere
+ iro/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DCTFWeb (competência dezembro/2026): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-irpj-csll-estimativa-202612@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:📌 IRPJ e CSLL por estimativa mensal (competência dezembro/202
+ 6)
+DESCRIPTION:Empresas do Lucro Real anual pagam a estimativa mensal até o
+  último dia útil do mês seguinte. Data calculada pela regra oficial\;
+  a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte ofi
+ cial: Receita Federal (gov.br) https://www.gov.br/receitafederal/pt-br/a
+ ssuntos/orientacao-tributaria/tributos/CSLL\n\nMoreira Contabilidade · 
+ (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente
+ .html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/CSLL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL por estimativa mensal (competênci
+ a dezembro/2026)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-carne-leao-202612@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:📌 Carnê-leão (rendimentos de dezembro/2026)
+DESCRIPTION:Pessoas físicas que receberam aluguel\, honorários de pesso
+ a física ou rendimentos do exterior pagam o imposto até o último dia 
+ útil do mês seguinte. Data calculada pela regra oficial\; a tarefa di
+ ária confere com a Agenda Tributária do mês.\n\nFonte oficial: Receit
+ a Federal (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/meu-
+ imposto-de-renda/pagamento/carne-leao\n\nMoreira Contabilidade · (94) 9
+ 9119-8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda
+ /pagamento/carne-leao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Carnê-leão (rendimentos de dezembro/2026)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-irpj-csll-trimestral-202701@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:📌 IRPJ e CSLL trimestrais (4º trimestre/2026): quota única o
+ u 1ª quota
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real trimestral pagam 
+ o IRPJ e a CSLL do trimestre até o último dia útil do mês seguinte (
+ ou parcelam em 3 quotas). Data calculada pela regra oficial\; a tarefa d
+ iária confere com a Agenda Tributária do mês.\n\nFonte oficial: Recei
+ ta Federal (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/ori
+ entacao-tributaria/tributos/CSLL\n\nMoreira Contabilidade · (94) 99119-
+ 8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/CSLL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL trimestrais (4º trimestre/2026): 
+ quota única ou 1ª quota
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-02-is@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:📌 Início da cobrança do Imposto Seletivo
+DESCRIPTION:Início previsto da cobrança do Imposto Seletivo.\n\nFonte o
+ ficial: Ministério da Fazenda https://www.gov.br/fazenda/pt-br/assuntos
+ /noticias/2026/novembro/governo-federal-define-aliquotas-do-imposto-sele
+ tivo-para-2027-por-meio-de-medida-provisoria\n\nMoreira Contabilidade ·
+  (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/client
+ e.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/gove
+ rno-federal-define-aliquotas-do-imposto-seletivo-para-2027-por-meio-de-m
+ edida-provisoria
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Início da cobrança do Imposto Seletivo
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-efd-reinf-202701@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:📌 EFD-Reinf (competência janeiro/2027): entrega
+DESCRIPTION:Empresas que contratam serviços com retenção\, pagam a pes
+ soas físicas sem vínculo ou recolhem CPRB. Data calculada pela regra o
+ ficial\; a tarefa diária confere com a Agenda Tributária do mês.\n\nF
+ onte oficial: Receita Federal · SPED http://sped.rfb.gov.br/estatico/28
+ /40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%C
+ 3%A3o%202.1.2.1.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https
+ ://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C
+ 6BCA/Manual%20da%20EFD-Reinf%20vers%C3%A3o%202.1.2.1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Reinf (competência janeiro/2027): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-efd-contribuicoes-202612@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:📌 EFD-Contribuições (competência dezembro/2026): entrega
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real enviam a escritur
+ ação de PIS/Cofins até o 10º dia útil do segundo mês seguinte. Dat
+ a calculada pela regra oficial\; a tarefa diária confere com a Agenda T
+ ributária do mês.\n\nFonte oficial: Receita Federal / Sped (gov.br) ht
+ tps://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/migracao
+ /efd-contribuicoes/o-que-e-1\n\nMoreira Contabilidade · (94) 99119-8085
+  · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/mig
+ racao/efd-contribuicoes/o-que-e-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Contribuições (competência dezembro/202
+ 6): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-darf-prev-irrf-202701@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:📌 DARF da DCTFWeb: INSS e IRRF da folha (competência janeiro/
+ 2027)
+DESCRIPTION:Pagamento das contribuições previdenciárias e do Imposto d
+ e Renda retido de empregados\, pró-labore e autônomos. Data calculada 
+ pela regra oficial\; a tarefa diária confere com a Agenda Tributária d
+ o mês.\n\nFonte oficial: Receita Federal (gov.br) https://www.gov.br/re
+ ceitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfwe
+ b-guia-rapido.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https:/
+ /moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicac
+ oes/passo-a-passo/dctfweb-guia-rapido.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DARF da DCTFWeb: INSS e IRRF da folha (compet
+ ência janeiro/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-das-202701@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:📌 DAS do Simples Nacional e PGDAS-D (competência janeiro/2027
+ ): vencimento
+DESCRIPTION:Empresas do Simples declaram a receita no PGDAS-D e pagam o D
+ AS até o dia 20\; se não houver expediente bancário\, passa para o di
+ a útil seguinte. Data calculada pela regra oficial\; a tarefa diária c
+ onfere com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Sim
+ ples Nacional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.
+ br/SimplesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS do Simples Nacional e PGDAS-D (competênci
+ a janeiro/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-das-mei-202701@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:📌 DAS-MEI (competência janeiro/2027): vencimento
+DESCRIPTION:O microempreendedor individual paga a guia mensal do MEI até
+  o dia 20. Data calculada pela regra oficial\; a tarefa diária confere 
+ com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Simples Na
+ cional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.br/Simp
+ lesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabilidade ·
+  (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/client
+ e.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS-MEI (competência janeiro/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-pis-cofins-202701@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:📌 PIS/Cofins (competência janeiro/2027): vencimento
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a C
+ ofins do mês\; se o dia 25 não for útil\, antecipa. Data calculada pe
+ la regra oficial\; a tarefa diária confere com a Agenda Tributária do 
+ mês.\n\nFonte oficial: Planalto (Lei nº 10.637/2002) https://www.plana
+ lto.gov.br/ccivil_03/leis/2002/l10637.htm\n\nMoreira Contabilidade · (9
+ 4) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente.h
+ tml
+TRANSP:TRANSPARENT
+URL:https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: PIS/Cofins (competência janeiro/2027): vencim
+ ento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-ipi-202701@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:📌 IPI (competência janeiro/2027): vencimento
+DESCRIPTION:Indústrias e equiparadas pagam o IPI do mês (regra geral)\;
+  se o dia 25 não for útil\, antecipa. Data calculada pela regra oficia
+ l\; a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte 
+ oficial: Presidência da República https://www.presidencia.gov.br/ccivi
+ l_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm\n\nMoreira Contabilida
+ de · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/c
+ liente.html
+TRANSP:TRANSPARENT
+URL:https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-18
+ 9-mf-mpv-447.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IPI (competência janeiro/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-dctfweb-202701@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:📌 DCTFWeb (competência janeiro/2027): entrega
+DESCRIPTION:Empresas com empregados\, pró-labore ou retenções declaram
+  as contribuições previdenciárias e\, no módulo MIT\, os tributos fe
+ derais (IRPJ\, CSLL\, PIS/Cofins\, IPI). Prazo alterado por IN RFB nº 2
+ .248/2025: a entrega vai até o último dia útil do mês seguinte ao do
+ s fatos geradores (não mais dia 15). O vencimento dos DARFs não mudou.
+  Data calculada pela regra oficial\; a tarefa diária confere com a Agen
+ da Tributária do mês.\n\nFonte oficial: Receita Federal (gov.br) https
+ ://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevereiro/cont
+ ribuintes-ganham-mais-tempo-para-entregar-a-dctfweb\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevere
+ iro/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DCTFWeb (competência janeiro/2027): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-irpj-csll-estimativa-202701@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:📌 IRPJ e CSLL por estimativa mensal (competência janeiro/2027)
+DESCRIPTION:Empresas do Lucro Real anual pagam a estimativa mensal até o
+  último dia útil do mês seguinte. Data calculada pela regra oficial\;
+  a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte ofi
+ cial: Receita Federal (gov.br) https://www.gov.br/receitafederal/pt-br/a
+ ssuntos/orientacao-tributaria/tributos/CSLL\n\nMoreira Contabilidade · 
+ (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente
+ .html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/CSLL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL por estimativa mensal (competênci
+ a janeiro/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-carne-leao-202701@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:📌 Carnê-leão (rendimentos de janeiro/2027)
+DESCRIPTION:Pessoas físicas que receberam aluguel\, honorários de pesso
+ a física ou rendimentos do exterior pagam o imposto até o último dia 
+ útil do mês seguinte. Data calculada pela regra oficial\; a tarefa di
+ ária confere com a Agenda Tributária do mês.\n\nFonte oficial: Receit
+ a Federal (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/meu-
+ imposto-de-renda/pagamento/carne-leao\n\nMoreira Contabilidade · (94) 9
+ 9119-8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda
+ /pagamento/carne-leao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Carnê-leão (rendimentos de janeiro/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-dmed@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:📌 Dmed 2027 (ano-base 2026): entrega
+DESCRIPTION:Clínicas\, hospitais\, laboratórios\, planos de saúde e pr
+ ofissionais de saúde equiparados a empresa informam os pagamentos receb
+ idos até o último dia útil de fevereiro. Data calculada pela regra of
+ icial\; a tarefa diária confere com a Agenda Tributária do mês.\n\nFo
+ nte oficial: Receita Federal (gov.br) https://www.gov.br/receitafederal/
+ pt-br/assuntos/noticias/2025/dezembro/programa-gerador-da-dmed-2026-disp
+ onivel-para-download\n\nMoreira Contabilidade · (94) 99119-8085 · http
+ s://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezemb
+ ro/programa-gerador-da-dmed-2026-disponivel-para-download
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Dmed 2027 (ano-base 2026): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-dimob@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:📌 Dimob 2027 (ano-base 2026): entrega
+DESCRIPTION:Imobiliárias\, construtoras\, loteadoras e administradoras d
+ e imóveis informam vendas e aluguéis até o último dia útil de fever
+ eiro. Data calculada pela regra oficial\; a tarefa diária confere com a
+  Agenda Tributária do mês.\n\nFonte oficial: Receita Federal (gov.br) 
+ https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/d
+ eclaracoes-e-demonstrativos/dimob/perguntas-e-respostas\n\nMoreira Conta
+ bilidade · (94) 99119-8085 · https://moreira-contabilidade.github.io/r
+ adar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/declaracoes-e-demonstrativos/dimob/perguntas-e-respostas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Dimob 2027 (ano-base 2026): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-dfe@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:📌 IBS/CBS na nota: Simples Nacional (demais casos)\, plataform
+ as e TI
+DESCRIPTION:IBS/CBS obrigatórios na nota para Simples (demais casos)\, p
+ lataformas digitais e TI.\n\nFonte oficial: Portal da NFS-e https://www.
+ gov.br/nfse/pt-br/noticias/cgnfs-e-informa-ato-conjunto-rfb-cgibs-no-7-2
+ 026-atualiza-o-cronograma-de-obrigatoriedade-de-emissao-da-nfs-e-para-ib
+ s-e-cbs\n\nMoreira Contabilidade · (94) 99119-8085 · https://moreira-c
+ ontabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-ato-conjunto-r
+ fb-cgibs-no-7-2026-atualiza-o-cronograma-de-obrigatoriedade-de-emissao-d
+ a-nfs-e-para-ibs-e-cbs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IBS/CBS na nota: Simples Nacional (demais caso
+ s)\, plataformas e TI
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-inventario-bloco-h@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:📌 Bloco H (inventário de 31/12/2026) na EFD ICMS/IPI de fever
+ eiro\, entregue em março
+DESCRIPTION:Empresas obrigadas à EFD ICMS/IPI informam o inventário de 
+ 31/12 no Bloco H da escrituração de fevereiro\, que é entregue em mar
+ ço. O dia exato de entrega em março é definido pela Sefa do Pará\; a
+  tarefa diária confere na fonte estadual.\n\nFonte oficial: Receita Fed
+ eral / Sped (sped.rfb.gov.br) http://sped.rfb.gov.br/estatico/2A/0527AC1
+ 622CF15194D9A4AB4AFD25A4A84B34A/Perguntas%20Frequentes%20-%207.1.pdf\n\n
+ Moreira Contabilidade · (94) 99119-8085 · https://moreira-contabilidad
+ e.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:http://sped.rfb.gov.br/estatico/2A/0527AC1622CF15194D9A4AB4AFD25A4A84
+ B34A/Perguntas%20Frequentes%20-%207.1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Bloco H (inventário de 31/12/2026) na EFD ICM
+ S/IPI de fevereiro\, entregue em março
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-12-efd-contribuicoes-202701@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:📌 EFD-Contribuições (competência janeiro/2027): entrega
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real enviam a escritur
+ ação de PIS/Cofins até o 10º dia útil do segundo mês seguinte. Dat
+ a calculada pela regra oficial\; a tarefa diária confere com a Agenda T
+ ributária do mês.\n\nFonte oficial: Receita Federal / Sped (gov.br) ht
+ tps://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/migracao
+ /efd-contribuicoes/o-que-e-1\n\nMoreira Contabilidade · (94) 99119-8085
+  · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/mig
+ racao/efd-contribuicoes/o-que-e-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Contribuições (competência janeiro/2027
+ ): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-15-efd-reinf-202702@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:📌 EFD-Reinf (competência fevereiro/2027): entrega
+DESCRIPTION:Empresas que contratam serviços com retenção\, pagam a pes
+ soas físicas sem vínculo ou recolhem CPRB. Data calculada pela regra o
+ ficial\; a tarefa diária confere com a Agenda Tributária do mês.\n\nF
+ onte oficial: Receita Federal · SPED http://sped.rfb.gov.br/estatico/28
+ /40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%C
+ 3%A3o%202.1.2.1.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https
+ ://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C
+ 6BCA/Manual%20da%20EFD-Reinf%20vers%C3%A3o%202.1.2.1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Reinf (competência fevereiro/2027): entre
+ ga
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-19-darf-prev-irrf-202702@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:📌 DARF da DCTFWeb: INSS e IRRF da folha (competência fevereir
+ o/2027)
+DESCRIPTION:Pagamento das contribuições previdenciárias e do Imposto d
+ e Renda retido de empregados\, pró-labore e autônomos. Data calculada 
+ pela regra oficial\; a tarefa diária confere com a Agenda Tributária d
+ o mês.\n\nFonte oficial: Receita Federal (gov.br) https://www.gov.br/re
+ ceitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfwe
+ b-guia-rapido.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https:/
+ /moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicac
+ oes/passo-a-passo/dctfweb-guia-rapido.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DARF da DCTFWeb: INSS e IRRF da folha (compet
+ ência fevereiro/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-22-das-202702@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:📌 DAS do Simples Nacional e PGDAS-D (competência fevereiro/20
+ 27): vencimento
+DESCRIPTION:Empresas do Simples declaram a receita no PGDAS-D e pagam o D
+ AS até o dia 20\; se não houver expediente bancário\, passa para o di
+ a útil seguinte. Data calculada pela regra oficial\; a tarefa diária c
+ onfere com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Sim
+ ples Nacional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.
+ br/SimplesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS do Simples Nacional e PGDAS-D (competênci
+ a fevereiro/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-22-das-mei-202702@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:📌 DAS-MEI (competência fevereiro/2027): vencimento
+DESCRIPTION:O microempreendedor individual paga a guia mensal do MEI até
+  o dia 20. Data calculada pela regra oficial\; a tarefa diária confere 
+ com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Simples Na
+ cional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.br/Simp
+ lesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabilidade ·
+  (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/client
+ e.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS-MEI (competência fevereiro/2027): vencime
+ nto
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-25-pis-cofins-202702@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:📌 PIS/Cofins (competência fevereiro/2027): vencimento
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a C
+ ofins do mês\; se o dia 25 não for útil\, antecipa. Data calculada pe
+ la regra oficial\; a tarefa diária confere com a Agenda Tributária do 
+ mês.\n\nFonte oficial: Planalto (Lei nº 10.637/2002) https://www.plana
+ lto.gov.br/ccivil_03/leis/2002/l10637.htm\n\nMoreira Contabilidade · (9
+ 4) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente.h
+ tml
+TRANSP:TRANSPARENT
+URL:https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: PIS/Cofins (competência fevereiro/2027): venc
+ imento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-25-ipi-202702@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:📌 IPI (competência fevereiro/2027): vencimento
+DESCRIPTION:Indústrias e equiparadas pagam o IPI do mês (regra geral)\;
+  se o dia 25 não for útil\, antecipa. Data calculada pela regra oficia
+ l\; a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte 
+ oficial: Presidência da República https://www.presidencia.gov.br/ccivi
+ l_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm\n\nMoreira Contabilida
+ de · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/c
+ liente.html
+TRANSP:TRANSPARENT
+URL:https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-18
+ 9-mf-mpv-447.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IPI (competência fevereiro/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-15-dctfweb-202702@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:📌 DCTFWeb (competência fevereiro/2027): entrega
+DESCRIPTION:Empresas com empregados\, pró-labore ou retenções declaram
+  as contribuições previdenciárias e\, no módulo MIT\, os tributos fe
+ derais (IRPJ\, CSLL\, PIS/Cofins\, IPI). Prazo alterado por IN RFB nº 2
+ .248/2025: a entrega vai até o último dia útil do mês seguinte ao do
+ s fatos geradores (não mais dia 15). O vencimento dos DARFs não mudou.
+  Data calculada pela regra oficial\; a tarefa diária confere com a Agen
+ da Tributária do mês.\n\nFonte oficial: Receita Federal (gov.br) https
+ ://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevereiro/cont
+ ribuintes-ganham-mais-tempo-para-entregar-a-dctfweb\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevere
+ iro/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DCTFWeb (competência fevereiro/2027): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-31-defis@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:📌 Entrega da Defis 2026 (Simples Nacional)
+DESCRIPTION:Declaração anual do Simples Nacional referente a 2026.\n\nF
+ onte oficial: Secom (gov.br) https://www.gov.br/secom/pt-br/acompanhe-a-
+ secom/noticias/2026/11/simples-nacional-tem-novas-regras-para-adaptacao-
+ a-reforma-tributaria\n\nMoreira Contabilidade · (94) 99119-8085 · http
+ s://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/sim
+ ples-nacional-tem-novas-regras-para-adaptacao-a-reforma-tributaria
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Entrega da Defis 2026 (Simples Nacional)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-31-irpj-csll-estimativa-202702@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:📌 IRPJ e CSLL por estimativa mensal (competência fevereiro/20
+ 27)
+DESCRIPTION:Empresas do Lucro Real anual pagam a estimativa mensal até o
+  último dia útil do mês seguinte. Data calculada pela regra oficial\;
+  a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte ofi
+ cial: Receita Federal (gov.br) https://www.gov.br/receitafederal/pt-br/a
+ ssuntos/orientacao-tributaria/tributos/CSLL\n\nMoreira Contabilidade · 
+ (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente
+ .html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/CSLL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL por estimativa mensal (competênci
+ a fevereiro/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-31-carne-leao-202702@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:📌 Carnê-leão (rendimentos de fevereiro/2027)
+DESCRIPTION:Pessoas físicas que receberam aluguel\, honorários de pesso
+ a física ou rendimentos do exterior pagam o imposto até o último dia 
+ útil do mês seguinte. Data calculada pela regra oficial\; a tarefa di
+ ária confere com a Agenda Tributária do mês.\n\nFonte oficial: Receit
+ a Federal (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/meu-
+ imposto-de-renda/pagamento/carne-leao\n\nMoreira Contabilidade · (94) 9
+ 9119-8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda
+ /pagamento/carne-leao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Carnê-leão (rendimentos de fevereiro/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-14-efd-contribuicoes-202702@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:📌 EFD-Contribuições (competência fevereiro/2027): entrega
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real enviam a escritur
+ ação de PIS/Cofins até o 10º dia útil do segundo mês seguinte. Dat
+ a calculada pela regra oficial\; a tarefa diária confere com a Agenda T
+ ributária do mês.\n\nFonte oficial: Receita Federal / Sped (gov.br) ht
+ tps://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/migracao
+ /efd-contribuicoes/o-que-e-1\n\nMoreira Contabilidade · (94) 99119-8085
+  · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/mig
+ racao/efd-contribuicoes/o-que-e-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Contribuições (competência fevereiro/20
+ 27): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-15-efd-reinf-202703@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:📌 EFD-Reinf (competência março/2027): entrega
+DESCRIPTION:Empresas que contratam serviços com retenção\, pagam a pes
+ soas físicas sem vínculo ou recolhem CPRB. Data calculada pela regra o
+ ficial\; a tarefa diária confere com a Agenda Tributária do mês.\n\nF
+ onte oficial: Receita Federal · SPED http://sped.rfb.gov.br/estatico/28
+ /40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%C
+ 3%A3o%202.1.2.1.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https
+ ://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C
+ 6BCA/Manual%20da%20EFD-Reinf%20vers%C3%A3o%202.1.2.1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Reinf (competência março/2027): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-das-202703@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:📌 DAS do Simples Nacional e PGDAS-D (competência março/2027)
+ : vencimento
+DESCRIPTION:Empresas do Simples declaram a receita no PGDAS-D e pagam o D
+ AS até o dia 20\; se não houver expediente bancário\, passa para o di
+ a útil seguinte. Data calculada pela regra oficial\; a tarefa diária c
+ onfere com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Sim
+ ples Nacional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.
+ br/SimplesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS do Simples Nacional e PGDAS-D (competênci
+ a março/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-das-mei-202703@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:📌 DAS-MEI (competência março/2027): vencimento
+DESCRIPTION:O microempreendedor individual paga a guia mensal do MEI até
+  o dia 20. Data calculada pela regra oficial\; a tarefa diária confere 
+ com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Simples Na
+ cional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.br/Simp
+ lesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabilidade ·
+  (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/client
+ e.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS-MEI (competência março/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-darf-prev-irrf-202703@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:📌 DARF da DCTFWeb: INSS e IRRF da folha (competência março/2
+ 027)
+DESCRIPTION:Pagamento das contribuições previdenciárias e do Imposto d
+ e Renda retido de empregados\, pró-labore e autônomos. Data calculada 
+ pela regra oficial\; a tarefa diária confere com a Agenda Tributária d
+ o mês.\n\nFonte oficial: Receita Federal (gov.br) https://www.gov.br/re
+ ceitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfwe
+ b-guia-rapido.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https:/
+ /moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicac
+ oes/passo-a-passo/dctfweb-guia-rapido.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DARF da DCTFWeb: INSS e IRRF da folha (compet
+ ência março/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-23-pis-cofins-202703@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:📌 PIS/Cofins (competência março/2027): vencimento
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a C
+ ofins do mês\; se o dia 25 não for útil\, antecipa. Data calculada pe
+ la regra oficial\; a tarefa diária confere com a Agenda Tributária do 
+ mês.\n\nFonte oficial: Planalto (Lei nº 10.637/2002) https://www.plana
+ lto.gov.br/ccivil_03/leis/2002/l10637.htm\n\nMoreira Contabilidade · (9
+ 4) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente.h
+ tml
+TRANSP:TRANSPARENT
+URL:https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: PIS/Cofins (competência março/2027): vencime
+ nto
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-23-ipi-202703@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:📌 IPI (competência março/2027): vencimento
+DESCRIPTION:Indústrias e equiparadas pagam o IPI do mês (regra geral)\;
+  se o dia 25 não for útil\, antecipa. Data calculada pela regra oficia
+ l\; a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte 
+ oficial: Presidência da República https://www.presidencia.gov.br/ccivi
+ l_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm\n\nMoreira Contabilida
+ de · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/c
+ liente.html
+TRANSP:TRANSPARENT
+URL:https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-18
+ 9-mf-mpv-447.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IPI (competência março/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-15-dctfweb-202703@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:📌 DCTFWeb (competência março/2027): entrega
+DESCRIPTION:Empresas com empregados\, pró-labore ou retenções declaram
+  as contribuições previdenciárias e\, no módulo MIT\, os tributos fe
+ derais (IRPJ\, CSLL\, PIS/Cofins\, IPI). Prazo alterado por IN RFB nº 2
+ .248/2025: a entrega vai até o último dia útil do mês seguinte ao do
+ s fatos geradores (não mais dia 15). O vencimento dos DARFs não mudou.
+  Data calculada pela regra oficial\; a tarefa diária confere com a Agen
+ da Tributária do mês.\n\nFonte oficial: Receita Federal (gov.br) https
+ ://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevereiro/cont
+ ribuintes-ganham-mais-tempo-para-entregar-a-dctfweb\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevere
+ iro/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DCTFWeb (competência março/2027): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-30-irpj-csll-estimativa-202703@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:📌 IRPJ e CSLL por estimativa mensal (competência março/2027)
+DESCRIPTION:Empresas do Lucro Real anual pagam a estimativa mensal até o
+  último dia útil do mês seguinte. Data calculada pela regra oficial\;
+  a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte ofi
+ cial: Receita Federal (gov.br) https://www.gov.br/receitafederal/pt-br/a
+ ssuntos/orientacao-tributaria/tributos/CSLL\n\nMoreira Contabilidade · 
+ (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente
+ .html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/CSLL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL por estimativa mensal (competênci
+ a março/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-30-carne-leao-202703@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:📌 Carnê-leão (rendimentos de março/2027)
+DESCRIPTION:Pessoas físicas que receberam aluguel\, honorários de pesso
+ a física ou rendimentos do exterior pagam o imposto até o último dia 
+ útil do mês seguinte. Data calculada pela regra oficial\; a tarefa di
+ ária confere com a Agenda Tributária do mês.\n\nFonte oficial: Receit
+ a Federal (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/meu-
+ imposto-de-renda/pagamento/carne-leao\n\nMoreira Contabilidade · (94) 9
+ 9119-8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda
+ /pagamento/carne-leao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Carnê-leão (rendimentos de março/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-30-irpj-csll-trimestral-202704@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:📌 IRPJ e CSLL trimestrais (1º trimestre/2027): quota única o
+ u 1ª quota
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real trimestral pagam 
+ o IRPJ e a CSLL do trimestre até o último dia útil do mês seguinte (
+ ou parcelam em 3 quotas). Data calculada pela regra oficial\; a tarefa d
+ iária confere com a Agenda Tributária do mês.\n\nFonte oficial: Recei
+ ta Federal (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/ori
+ entacao-tributaria/tributos/CSLL\n\nMoreira Contabilidade · (94) 99119-
+ 8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/CSLL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL trimestrais (1º trimestre/2027): 
+ quota única ou 1ª quota
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-14-efd-contribuicoes-202703@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:📌 EFD-Contribuições (competência março/2027): entrega
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real enviam a escritur
+ ação de PIS/Cofins até o 10º dia útil do segundo mês seguinte. Dat
+ a calculada pela regra oficial\; a tarefa diária confere com a Agenda T
+ ributária do mês.\n\nFonte oficial: Receita Federal / Sped (gov.br) ht
+ tps://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/migracao
+ /efd-contribuicoes/o-que-e-1\n\nMoreira Contabilidade · (94) 99119-8085
+  · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/mig
+ racao/efd-contribuicoes/o-que-e-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Contribuições (competência março/2027)
+ : entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-14-efd-reinf-202704@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:📌 EFD-Reinf (competência abril/2027): entrega
+DESCRIPTION:Empresas que contratam serviços com retenção\, pagam a pes
+ soas físicas sem vínculo ou recolhem CPRB. Data calculada pela regra o
+ ficial\; a tarefa diária confere com a Agenda Tributária do mês.\n\nF
+ onte oficial: Receita Federal · SPED http://sped.rfb.gov.br/estatico/28
+ /40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%C
+ 3%A3o%202.1.2.1.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https
+ ://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C
+ 6BCA/Manual%20da%20EFD-Reinf%20vers%C3%A3o%202.1.2.1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Reinf (competência abril/2027): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-20-das-202704@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:📌 DAS do Simples Nacional e PGDAS-D (competência abril/2027):
+  vencimento
+DESCRIPTION:Empresas do Simples declaram a receita no PGDAS-D e pagam o D
+ AS até o dia 20\; se não houver expediente bancário\, passa para o di
+ a útil seguinte. Data calculada pela regra oficial\; a tarefa diária c
+ onfere com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Sim
+ ples Nacional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.
+ br/SimplesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS do Simples Nacional e PGDAS-D (competênci
+ a abril/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-20-das-mei-202704@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:📌 DAS-MEI (competência abril/2027): vencimento
+DESCRIPTION:O microempreendedor individual paga a guia mensal do MEI até
+  o dia 20. Data calculada pela regra oficial\; a tarefa diária confere 
+ com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Simples Na
+ cional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.br/Simp
+ lesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabilidade ·
+  (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/client
+ e.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS-MEI (competência abril/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-20-darf-prev-irrf-202704@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:📌 DARF da DCTFWeb: INSS e IRRF da folha (competência abril/20
+ 27)
+DESCRIPTION:Pagamento das contribuições previdenciárias e do Imposto d
+ e Renda retido de empregados\, pró-labore e autônomos. Data calculada 
+ pela regra oficial\; a tarefa diária confere com a Agenda Tributária d
+ o mês.\n\nFonte oficial: Receita Federal (gov.br) https://www.gov.br/re
+ ceitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfwe
+ b-guia-rapido.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https:/
+ /moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicac
+ oes/passo-a-passo/dctfweb-guia-rapido.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DARF da DCTFWeb: INSS e IRRF da folha (compet
+ ência abril/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-25-pis-cofins-202704@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:📌 PIS/Cofins (competência abril/2027): vencimento
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a C
+ ofins do mês\; se o dia 25 não for útil\, antecipa. Data calculada pe
+ la regra oficial\; a tarefa diária confere com a Agenda Tributária do 
+ mês.\n\nFonte oficial: Planalto (Lei nº 10.637/2002) https://www.plana
+ lto.gov.br/ccivil_03/leis/2002/l10637.htm\n\nMoreira Contabilidade · (9
+ 4) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente.h
+ tml
+TRANSP:TRANSPARENT
+URL:https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: PIS/Cofins (competência abril/2027): vencimen
+ to
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-25-ipi-202704@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:📌 IPI (competência abril/2027): vencimento
+DESCRIPTION:Indústrias e equiparadas pagam o IPI do mês (regra geral)\;
+  se o dia 25 não for útil\, antecipa. Data calculada pela regra oficia
+ l\; a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte 
+ oficial: Presidência da República https://www.presidencia.gov.br/ccivi
+ l_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm\n\nMoreira Contabilida
+ de · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/c
+ liente.html
+TRANSP:TRANSPARENT
+URL:https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-18
+ 9-mf-mpv-447.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IPI (competência abril/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-17-dctfweb-202704@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:📌 DCTFWeb (competência abril/2027): entrega
+DESCRIPTION:Empresas com empregados\, pró-labore ou retenções declaram
+  as contribuições previdenciárias e\, no módulo MIT\, os tributos fe
+ derais (IRPJ\, CSLL\, PIS/Cofins\, IPI). Prazo alterado por IN RFB nº 2
+ .248/2025: a entrega vai até o último dia útil do mês seguinte ao do
+ s fatos geradores (não mais dia 15). O vencimento dos DARFs não mudou.
+  Data calculada pela regra oficial\; a tarefa diária confere com a Agen
+ da Tributária do mês.\n\nFonte oficial: Receita Federal (gov.br) https
+ ://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevereiro/cont
+ ribuintes-ganham-mais-tempo-para-entregar-a-dctfweb\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevere
+ iro/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DCTFWeb (competência abril/2027): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-irpj-csll-estimativa-202704@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:📌 IRPJ e CSLL por estimativa mensal (competência abril/2027)
+DESCRIPTION:Empresas do Lucro Real anual pagam a estimativa mensal até o
+  último dia útil do mês seguinte. Data calculada pela regra oficial\;
+  a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte ofi
+ cial: Receita Federal (gov.br) https://www.gov.br/receitafederal/pt-br/a
+ ssuntos/orientacao-tributaria/tributos/CSLL\n\nMoreira Contabilidade · 
+ (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente
+ .html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/CSLL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL por estimativa mensal (competênci
+ a abril/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-carne-leao-202704@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:📌 Carnê-leão (rendimentos de abril/2027)
+DESCRIPTION:Pessoas físicas que receberam aluguel\, honorários de pesso
+ a física ou rendimentos do exterior pagam o imposto até o último dia 
+ útil do mês seguinte. Data calculada pela regra oficial\; a tarefa di
+ ária confere com a Agenda Tributária do mês.\n\nFonte oficial: Receit
+ a Federal (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/meu-
+ imposto-de-renda/pagamento/carne-leao\n\nMoreira Contabilidade · (94) 9
+ 9119-8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda
+ /pagamento/carne-leao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Carnê-leão (rendimentos de abril/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-dasn-simei@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:📌 DASN-SIMEI 2027 (ano-base 2026): declaração anual do MEI
+DESCRIPTION:Todo MEI\, mesmo sem faturamento\, entrega a declaração anu
+ al até 31 de maio.\n\nFonte oficial: Empresas & Negócios (gov.br) http
+ s://www.gov.br/empresas-e-negocios/pt-br/empreendedor/perguntas-frequent
+ es/dasn-simei-declaracao/qual-e-o-prazo-de\n\nMoreira Contabilidade · (
+ 94) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente.
+ html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/perguntas-f
+ requentes/dasn-simei-declaracao/qual-e-o-prazo-de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DASN-SIMEI 2027 (ano-base 2026): declaração 
+ anual do MEI
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-dirpf@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:📌 Declaração do Imposto de Renda Pessoa Física 2027 (ano-ba
+ se 2026) e 1ª quota
+DESCRIPTION:Prazo previsto: a Receita publica a data oficial por Instruç
+ ão Normativa no início do ano (em 2026 foi 29 de maio\, último dia ú
+ til do mês).\n\nFonte oficial: Receita Federal (gov.br) https://www.gov
+ .br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/prazo/copy_of_pra
+ zo-de-entrega\n\nMoreira Contabilidade · (94) 99119-8085 · https://mor
+ eira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda
+ /prazo/copy_of_prazo-de-entrega
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Declaração do Imposto de Renda Pessoa Físic
+ a 2027 (ano-base 2026) e 1ª quota
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-14-efd-contribuicoes-202704@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:📌 EFD-Contribuições (competência abril/2027): entrega
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real enviam a escritur
+ ação de PIS/Cofins até o 10º dia útil do segundo mês seguinte. Dat
+ a calculada pela regra oficial\; a tarefa diária confere com a Agenda T
+ ributária do mês.\n\nFonte oficial: Receita Federal / Sped (gov.br) ht
+ tps://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/migracao
+ /efd-contribuicoes/o-que-e-1\n\nMoreira Contabilidade · (94) 99119-8085
+  · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/mig
+ racao/efd-contribuicoes/o-que-e-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Contribuições (competência abril/2027):
+  entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-15-efd-reinf-202705@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:📌 EFD-Reinf (competência maio/2027): entrega
+DESCRIPTION:Empresas que contratam serviços com retenção\, pagam a pes
+ soas físicas sem vínculo ou recolhem CPRB. Data calculada pela regra o
+ ficial\; a tarefa diária confere com a Agenda Tributária do mês.\n\nF
+ onte oficial: Receita Federal · SPED http://sped.rfb.gov.br/estatico/28
+ /40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%C
+ 3%A3o%202.1.2.1.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https
+ ://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C
+ 6BCA/Manual%20da%20EFD-Reinf%20vers%C3%A3o%202.1.2.1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Reinf (competência maio/2027): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-18-darf-prev-irrf-202705@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:📌 DARF da DCTFWeb: INSS e IRRF da folha (competência maio/202
+ 7)
+DESCRIPTION:Pagamento das contribuições previdenciárias e do Imposto d
+ e Renda retido de empregados\, pró-labore e autônomos. Data calculada 
+ pela regra oficial\; a tarefa diária confere com a Agenda Tributária d
+ o mês.\n\nFonte oficial: Receita Federal (gov.br) https://www.gov.br/re
+ ceitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfwe
+ b-guia-rapido.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https:/
+ /moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicac
+ oes/passo-a-passo/dctfweb-guia-rapido.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DARF da DCTFWeb: INSS e IRRF da folha (compet
+ ência maio/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-21-das-202705@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:📌 DAS do Simples Nacional e PGDAS-D (competência maio/2027): 
+ vencimento
+DESCRIPTION:Empresas do Simples declaram a receita no PGDAS-D e pagam o D
+ AS até o dia 20\; se não houver expediente bancário\, passa para o di
+ a útil seguinte. Data calculada pela regra oficial\; a tarefa diária c
+ onfere com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Sim
+ ples Nacional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.
+ br/SimplesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS do Simples Nacional e PGDAS-D (competênci
+ a maio/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-21-das-mei-202705@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:📌 DAS-MEI (competência maio/2027): vencimento
+DESCRIPTION:O microempreendedor individual paga a guia mensal do MEI até
+  o dia 20. Data calculada pela regra oficial\; a tarefa diária confere 
+ com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Simples Na
+ cional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.br/Simp
+ lesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabilidade ·
+  (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/client
+ e.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS-MEI (competência maio/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-25-pis-cofins-202705@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:📌 PIS/Cofins (competência maio/2027): vencimento
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a C
+ ofins do mês\; se o dia 25 não for útil\, antecipa. Data calculada pe
+ la regra oficial\; a tarefa diária confere com a Agenda Tributária do 
+ mês.\n\nFonte oficial: Planalto (Lei nº 10.637/2002) https://www.plana
+ lto.gov.br/ccivil_03/leis/2002/l10637.htm\n\nMoreira Contabilidade · (9
+ 4) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente.h
+ tml
+TRANSP:TRANSPARENT
+URL:https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: PIS/Cofins (competência maio/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-25-ipi-202705@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:📌 IPI (competência maio/2027): vencimento
+DESCRIPTION:Indústrias e equiparadas pagam o IPI do mês (regra geral)\;
+  se o dia 25 não for útil\, antecipa. Data calculada pela regra oficia
+ l\; a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte 
+ oficial: Presidência da República https://www.presidencia.gov.br/ccivi
+ l_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm\n\nMoreira Contabilida
+ de · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/c
+ liente.html
+TRANSP:TRANSPARENT
+URL:https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-18
+ 9-mf-mpv-447.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IPI (competência maio/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-15-dctfweb-202705@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:📌 DCTFWeb (competência maio/2027): entrega
+DESCRIPTION:Empresas com empregados\, pró-labore ou retenções declaram
+  as contribuições previdenciárias e\, no módulo MIT\, os tributos fe
+ derais (IRPJ\, CSLL\, PIS/Cofins\, IPI). Prazo alterado por IN RFB nº 2
+ .248/2025: a entrega vai até o último dia útil do mês seguinte ao do
+ s fatos geradores (não mais dia 15). O vencimento dos DARFs não mudou.
+  Data calculada pela regra oficial\; a tarefa diária confere com a Agen
+ da Tributária do mês.\n\nFonte oficial: Receita Federal (gov.br) https
+ ://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevereiro/cont
+ ribuintes-ganham-mais-tempo-para-entregar-a-dctfweb\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevere
+ iro/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DCTFWeb (competência maio/2027): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-30-irpj-csll-estimativa-202705@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:📌 IRPJ e CSLL por estimativa mensal (competência maio/2027)
+DESCRIPTION:Empresas do Lucro Real anual pagam a estimativa mensal até o
+  último dia útil do mês seguinte. Data calculada pela regra oficial\;
+  a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte ofi
+ cial: Receita Federal (gov.br) https://www.gov.br/receitafederal/pt-br/a
+ ssuntos/orientacao-tributaria/tributos/CSLL\n\nMoreira Contabilidade · 
+ (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente
+ .html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/CSLL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL por estimativa mensal (competênci
+ a maio/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-30-carne-leao-202705@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:📌 Carnê-leão (rendimentos de maio/2027)
+DESCRIPTION:Pessoas físicas que receberam aluguel\, honorários de pesso
+ a física ou rendimentos do exterior pagam o imposto até o último dia 
+ útil do mês seguinte. Data calculada pela regra oficial\; a tarefa di
+ ária confere com a Agenda Tributária do mês.\n\nFonte oficial: Receit
+ a Federal (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/meu-
+ imposto-de-renda/pagamento/carne-leao\n\nMoreira Contabilidade · (94) 9
+ 9119-8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda
+ /pagamento/carne-leao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Carnê-leão (rendimentos de maio/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-30-ecd@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:📌 ECD 2027 (ano-base 2026): Escrituração Contábil Digital
+DESCRIPTION:Empresas do Lucro Real\, do Lucro Presumido que distribuem lu
+ cro acima do presumido sem livro caixa\, e demais obrigadas enviam a con
+ tabilidade digital até o último dia útil de junho. Data calculada pel
+ a regra oficial\; a tarefa diária confere com a Agenda Tributária do m
+ ês.\n\nFonte oficial: Receita Federal (gov.br) https://www.gov.br/recei
+ tafederal/pt-br/acesso-a-informacao/perguntas-frequentes/sped/ecd/ecd\n\
+ nMoreira Contabilidade · (94) 99119-8085 · https://moreira-contabilida
+ de.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas
+ -frequentes/sped/ecd/ecd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: ECD 2027 (ano-base 2026): Escrituração Cont
+ ábil Digital
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-14-efd-contribuicoes-202705@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:📌 EFD-Contribuições (competência maio/2027): entrega
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real enviam a escritur
+ ação de PIS/Cofins até o 10º dia útil do segundo mês seguinte. Dat
+ a calculada pela regra oficial\; a tarefa diária confere com a Agenda T
+ ributária do mês.\n\nFonte oficial: Receita Federal / Sped (gov.br) ht
+ tps://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/migracao
+ /efd-contribuicoes/o-que-e-1\n\nMoreira Contabilidade · (94) 99119-8085
+  · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/mig
+ racao/efd-contribuicoes/o-que-e-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Contribuições (competência maio/2027): 
+ entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-15-efd-reinf-202706@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:📌 EFD-Reinf (competência junho/2027): entrega
+DESCRIPTION:Empresas que contratam serviços com retenção\, pagam a pes
+ soas físicas sem vínculo ou recolhem CPRB. Data calculada pela regra o
+ ficial\; a tarefa diária confere com a Agenda Tributária do mês.\n\nF
+ onte oficial: Receita Federal · SPED http://sped.rfb.gov.br/estatico/28
+ /40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%C
+ 3%A3o%202.1.2.1.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https
+ ://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C
+ 6BCA/Manual%20da%20EFD-Reinf%20vers%C3%A3o%202.1.2.1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: EFD-Reinf (competência junho/2027): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-das-202706@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:📌 DAS do Simples Nacional e PGDAS-D (competência junho/2027):
+  vencimento
+DESCRIPTION:Empresas do Simples declaram a receita no PGDAS-D e pagam o D
+ AS até o dia 20\; se não houver expediente bancário\, passa para o di
+ a útil seguinte. Data calculada pela regra oficial\; a tarefa diária c
+ onfere com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Sim
+ ples Nacional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.
+ br/SimplesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS do Simples Nacional e PGDAS-D (competênci
+ a junho/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-das-mei-202706@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:📌 DAS-MEI (competência junho/2027): vencimento
+DESCRIPTION:O microempreendedor individual paga a guia mensal do MEI até
+  o dia 20. Data calculada pela regra oficial\; a tarefa diária confere 
+ com a Agenda Tributária do mês.\n\nFonte oficial: Portal do Simples Na
+ cional (receita.fazenda.gov.br) https://www8.receita.fazenda.gov.br/Simp
+ lesNacional/ConteudoApoio/agenda/agenda.aspx\n\nMoreira Contabilidade ·
+  (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/client
+ e.html
+TRANSP:TRANSPARENT
+URL:https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/age
+ nda/agenda.aspx
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DAS-MEI (competência junho/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-darf-prev-irrf-202706@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:📌 DARF da DCTFWeb: INSS e IRRF da folha (competência junho/20
+ 27)
+DESCRIPTION:Pagamento das contribuições previdenciárias e do Imposto d
+ e Renda retido de empregados\, pró-labore e autônomos. Data calculada 
+ pela regra oficial\; a tarefa diária confere com a Agenda Tributária d
+ o mês.\n\nFonte oficial: Receita Federal (gov.br) https://www.gov.br/re
+ ceitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfwe
+ b-guia-rapido.pdf\n\nMoreira Contabilidade · (94) 99119-8085 · https:/
+ /moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicac
+ oes/passo-a-passo/dctfweb-guia-rapido.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DARF da DCTFWeb: INSS e IRRF da folha (compet
+ ência junho/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-23-pis-cofins-202706@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:📌 PIS/Cofins (competência junho/2027): vencimento
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a C
+ ofins do mês\; se o dia 25 não for útil\, antecipa. Data calculada pe
+ la regra oficial\; a tarefa diária confere com a Agenda Tributária do 
+ mês.\n\nFonte oficial: Planalto (Lei nº 10.637/2002) https://www.plana
+ lto.gov.br/ccivil_03/leis/2002/l10637.htm\n\nMoreira Contabilidade · (9
+ 4) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente.h
+ tml
+TRANSP:TRANSPARENT
+URL:https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: PIS/Cofins (competência junho/2027): vencimen
+ to
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-23-ipi-202706@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:📌 IPI (competência junho/2027): vencimento
+DESCRIPTION:Indústrias e equiparadas pagam o IPI do mês (regra geral)\;
+  se o dia 25 não for útil\, antecipa. Data calculada pela regra oficia
+ l\; a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte 
+ oficial: Presidência da República https://www.presidencia.gov.br/ccivi
+ l_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm\n\nMoreira Contabilida
+ de · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/c
+ liente.html
+TRANSP:TRANSPARENT
+URL:https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-18
+ 9-mf-mpv-447.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IPI (competência junho/2027): vencimento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-15-dctfweb-202706@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:📌 DCTFWeb (competência junho/2027): entrega
+DESCRIPTION:Empresas com empregados\, pró-labore ou retenções declaram
+  as contribuições previdenciárias e\, no módulo MIT\, os tributos fe
+ derais (IRPJ\, CSLL\, PIS/Cofins\, IPI). Prazo alterado por IN RFB nº 2
+ .248/2025: a entrega vai até o último dia útil do mês seguinte ao do
+ s fatos geradores (não mais dia 15). O vencimento dos DARFs não mudou.
+  Data calculada pela regra oficial\; a tarefa diária confere com a Agen
+ da Tributária do mês.\n\nFonte oficial: Receita Federal (gov.br) https
+ ://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevereiro/cont
+ ribuintes-ganham-mais-tempo-para-entregar-a-dctfweb\n\nMoreira Contabili
+ dade · (94) 99119-8085 · https://moreira-contabilidade.github.io/radar
+ /cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/fevere
+ iro/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: DCTFWeb (competência junho/2027): entrega
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-30-irpj-csll-estimativa-202706@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:📌 IRPJ e CSLL por estimativa mensal (competência junho/2027)
+DESCRIPTION:Empresas do Lucro Real anual pagam a estimativa mensal até o
+  último dia útil do mês seguinte. Data calculada pela regra oficial\;
+  a tarefa diária confere com a Agenda Tributária do mês.\n\nFonte ofi
+ cial: Receita Federal (gov.br) https://www.gov.br/receitafederal/pt-br/a
+ ssuntos/orientacao-tributaria/tributos/CSLL\n\nMoreira Contabilidade · 
+ (94) 99119-8085 · https://moreira-contabilidade.github.io/radar/cliente
+ .html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/CSLL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL por estimativa mensal (competênci
+ a junho/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-30-carne-leao-202706@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:📌 Carnê-leão (rendimentos de junho/2027)
+DESCRIPTION:Pessoas físicas que receberam aluguel\, honorários de pesso
+ a física ou rendimentos do exterior pagam o imposto até o último dia 
+ útil do mês seguinte. Data calculada pela regra oficial\; a tarefa di
+ ária confere com a Agenda Tributária do mês.\n\nFonte oficial: Receit
+ a Federal (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/meu-
+ imposto-de-renda/pagamento/carne-leao\n\nMoreira Contabilidade · (94) 9
+ 9119-8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda
+ /pagamento/carne-leao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: Carnê-leão (rendimentos de junho/2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-30-irpj-csll-trimestral-202707@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:📌 IRPJ e CSLL trimestrais (2º trimestre/2027): quota única o
+ u 1ª quota
+DESCRIPTION:Empresas do Lucro Presumido e do Lucro Real trimestral pagam 
+ o IRPJ e a CSLL do trimestre até o último dia útil do mês seguinte (
+ ou parcelam em 3 quotas). Data calculada pela regra oficial\; a tarefa d
+ iária confere com a Agenda Tributária do mês.\n\nFonte oficial: Recei
+ ta Federal (gov.br) https://www.gov.br/receitafederal/pt-br/assuntos/ori
+ entacao-tributaria/tributos/CSLL\n\nMoreira Contabilidade · (94) 99119-
+ 8085 · https://moreira-contabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributari
+ a/tributos/CSLL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: IRPJ e CSLL trimestrais (2º trimestre/2027): 
+ quota única ou 1ª quota
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-30-ecf@radar.moreiracontabilidade
+DTSTAMP:20261128T204632Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:📌 ECF 2027 (ano-base 2026): Escrituração Contábil Fiscal
+DESCRIPTION:Todas as empresas do Lucro Real\, Presumido e Arbitrado (e im
+ unes/isentas) entregam a ECF até o último dia útil de julho. Data cal
+ culada pela regra oficial\; a tarefa diária confere com a Agenda Tribut
+ ária do mês.\n\nFonte oficial: Receita Federal (gov.br) https://www.go
+ v.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/sped/
+ ecf/ecf\n\nMoreira Contabilidade · (94) 99119-8085 · https://moreira-c
+ ontabilidade.github.io/radar/cliente.html
+TRANSP:TRANSPARENT
+URL:https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas
+ -frequentes/sped/ecf/ecf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence amanhã: ECF 2027 (ano-base 2026): Escrituração Cont
+ ábil Fiscal
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

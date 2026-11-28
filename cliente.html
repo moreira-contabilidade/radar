@@ -274,6 +274,12 @@ body.compacto .item h3{font-size:16px;margin:2px 0 0}body.compacto .item .vis{ma
 .pvbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;background:#1D2E46;color:#fff}.pvbar button,.pvbar a{border:0;border-radius:8px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer;background:#355380;color:#fff;text-decoration:none}.pvbar button.on{background:#D9B54A;color:#1D2E46;font-weight:700}
 .pvarea{flex:1;display:flex;justify-content:center;align-items:stretch;padding:14px;overflow:auto}.pvarea iframe{border:0;background:#fff;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.25);height:100%}
 .pvarea iframe.cel{width:390px;border:10px solid #1D2E46}.pvarea iframe.pc{width:100%;border-radius:10px}.pvbox>small{padding:6px 14px 10px;color:#41516A}
+.gl{border-bottom:2px dotted #A6841F;cursor:help;color:inherit}.gl:focus{outline:2px solid #D9B54A;border-radius:3px}
+.glpop{position:absolute;z-index:80;background:#1D2E46;color:#fff;border-radius:12px;padding:12px 14px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:14px;line-height:1.45}.glpop b{color:#D9B54A;display:block;margin-bottom:4px}.glpop p{margin:0 0 8px}.glpop button{border:0;background:#D9B54A;color:#1D2E46;font-weight:700;border-radius:8px;padding:6px 12px;cursor:pointer}
+.glist{display:grid;gap:8px;margin:0}.glist div{background:#fff;border:1px solid #E1E7EF;border-radius:12px;padding:10px 14px}.glist dt{font-weight:800;color:#1D2E46}.glist dd{margin:3px 0 0;color:#41516A;line-height:1.45}
+.cview .vsig{margin-left:auto}
+.agbox{display:flex;flex-direction:column;gap:10px;background:#fff;border:2px solid #355380;border-radius:14px;padding:14px 16px;margin:10px 0 16px}.agbox b{color:#1D2E46;font-size:16px;display:block}.agbox small{color:#41516A;line-height:1.4}
+.agbtn{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:10px;background:#1D2E46;color:#fff!important;font-weight:700;text-decoration:none;font-size:14.5px}.agbtn.g{background:#1F8F55}.agcopy{min-height:42px}
 .vischk{display:flex;align-items:center;gap:10px;font-weight:700;color:#1D2E46;cursor:pointer;font-size:15px}.vischk input{width:22px;height:22px;accent-color:#1F8F55;cursor:pointer}.visst{font-weight:700;color:#1D2E46}.visbtn{cursor:pointer}.visbtn:hover{filter:brightness(.96);box-shadow:0 0 0 3px rgba(31,143,85,.15)}.vis small a{color:var(--azul);font-weight:600}
 .vis small{color:var(--mute);font-size:13px}
 .eye{font-size:16px}
@@ -408,7 +414,7 @@ button.gold2{background:var(--ouroL);border-color:var(--ouroL);color:var(--navy)
       <button role="tab" data-a="fiscal" aria-selected="true"><span class="cico">F</span><span><b>Fiscal</b><small>Impostos, notas fiscais e declarações</small></span><em class="cnt" data-cnt="fiscal"></em></button>
       <button role="tab" data-a="dp" aria-selected="false"><span class="cico dp">DP</span><span><b>Departamento Pessoal</b><small>Funcionários, folha, FGTS, escalas e feriados</small></span><em class="cnt" data-cnt="dp"></em></button>
     </div>
-    <div class="cview" role="tablist" aria-label="O que ver"><button role="tab" data-v="nov" aria-selected="true">Novidades</button><button role="tab" data-v="cal" aria-selected="false">Calendário e prazos</button></div>
+    <div class="cview" role="tablist" aria-label="O que ver"><button role="tab" data-v="nov" aria-selected="true">Novidades</button><button role="tab" data-v="cal" aria-selected="false">Calendário e prazos</button><button role="tab" data-v="siglas" aria-selected="false" class="vsig">📖 Siglas</button></div>
     <div id="cappBox"></div>
     <div id="cbody"></div>
   </div>
@@ -675,12 +681,70 @@ function renderSemana(){const t=hoje();const DS=['domingo','segunda','terça','q
     return `<li class="${feito?'ok':''}${k<=1?' urg':''}"><span class="sqdia"><b>${esc(p.data.slice(8))}/${esc(p.data.slice(5,7))}</b><small>${k===0?'hoje':k===1?'amanhã':DS[dt.getDay()]}</small></span><span class="sqtxt"><b>${esc(p.tipo==='feriado'?p.titulo:amigo(p))}</b><small>${esc(oQueFazer(p))}</small></span><label class="sqok"><input type="checkbox" data-feito="${esc(id)}" ${feito?'checked':''}><span>Feito</span></label></li>`}).join('');
   if(!lis&&!extra.length)return `<section class="sqbox vazio"><b>O que fazer esta semana</b><p>Nada vence nos próximos 7 dias em ${cArea==='dp'?'Departamento Pessoal':'Fiscal'}.</p></section>`;
   return `<section class="sqbox"><div class="sqhead"><b>O que fazer esta semana</b><small>${cArea==='dp'?'Departamento Pessoal':'Fiscal'} · próximos 7 dias${cArea==='dp'&&cCidade?' · '+esc(cCidade):''}</small></div><ul>${extra.join('')}${lis}</ul><small class="sqnota">Marque "Feito" para se organizar. A marcação fica só neste aparelho.</small></section>`}
+const GLOSS={
+'DCTFWeb':'Declaração mensal enviada à Receita Federal com os impostos e contribuições da empresa (INSS dos funcionários, impostos retidos e outros). A Moreira faz a entrega.',
+'FGTS Digital':'Sistema do governo onde é gerada a guia do FGTS dos funcionários (e, agora, também do consignado). O pagamento vence no dia 20.',
+'FGTS':'Fundo de Garantia do Tempo de Serviço: depósito mensal de 8% do salário que a empresa faz em nome de cada funcionário.',
+'eSocial':'Sistema do governo onde a empresa informa tudo sobre os funcionários: admissão, salário, férias, afastamentos e demissão.',
+'INSS':'Contribuição para a Previdência Social, descontada do funcionário e paga também pela empresa.',
+'IRRF':'Imposto de Renda Retido na Fonte: imposto descontado direto do salário ou de um pagamento e repassado ao governo.',
+'IRPJ':'Imposto de Renda da Pessoa Jurídica: imposto federal sobre o lucro da empresa.',
+'CSLL':'Contribuição Social sobre o Lucro Líquido: outro tributo federal sobre o lucro da empresa, cobrado junto com o IRPJ.',
+'PIS':'Contribuição federal sobre o faturamento da empresa. A partir de 2027 começa a ser substituída pela CBS.',
+'Cofins':'Contribuição federal sobre o faturamento da empresa. A partir de 2027 começa a ser substituída pela CBS.',
+'CBS':'Contribuição sobre Bens e Serviços: novo tributo federal da Reforma Tributária que substitui o PIS e a Cofins.',
+'IBS':'Imposto sobre Bens e Serviços: novo imposto da Reforma Tributária que vai substituir o ICMS (estadual) e o ISS (municipal).',
+'Imposto Seletivo':'Novo imposto federal sobre produtos que fazem mal à saúde ou ao meio ambiente, como cigarros, bebidas e veículos.',
+'Simples Nacional':'Regime de impostos simplificado para micro e pequenas empresas: vários impostos são pagos numa guia só, o DAS.',
+'PGDAS-D':'Sistema da Receita onde é feito o cálculo mensal do imposto do Simples Nacional e gerado o DAS.',
+'DAS':'Documento de Arrecadação do Simples Nacional: a guia única de impostos do Simples ou do MEI.',
+'MEI':'Microempreendedor Individual: empresa de uma pessoa só, com faturamento de até R$ 81 mil por ano e imposto fixo mensal.',
+'NFS-e':'Nota Fiscal de Serviço eletrônica: a nota emitida por quem presta serviços.',
+'NFC-e':'Nota Fiscal de Consumidor eletrônica: o "cupom fiscal" eletrônico das vendas no balcão para o consumidor final.',
+'NF-e':'Nota Fiscal eletrônica: a nota usada na venda e no transporte de mercadorias.',
+'ICMS':'Imposto estadual sobre a venda de mercadorias e alguns serviços (transporte e comunicação). No Pará, é cobrado pela Sefa.',
+'ISS':'Imposto municipal sobre a prestação de serviços, cobrado pela prefeitura.',
+'IPVA':'Imposto estadual anual sobre a propriedade de veículos.',
+'ITCD':'Imposto estadual cobrado em heranças e doações.',
+'EFD':'Escrituração Fiscal Digital: arquivo mensal enviado ao governo com todas as notas de compra e venda e os impostos da empresa.',
+'Bloco H':'Parte da EFD onde a empresa informa o estoque (inventário) do fim do ano.',
+'Defis':'Declaração anual do Simples Nacional, com informações da empresa e dos sócios. Entregue até 31 de março.',
+'DASN-SIMEI':'Declaração anual do MEI, com o faturamento do ano anterior. Entregue até 31 de maio.',
+'Selic':'Taxa básica de juros do país. É usada para calcular os juros de impostos pagos com atraso.',
+'CLT':'Consolidação das Leis do Trabalho: a principal lei com os direitos e deveres de empregados e empregadores.',
+'Prorefis':'Programa do Governo do Pará para quitar dívidas de impostos estaduais com desconto em multas e juros.',
+'Sefa':'Secretaria de Estado da Fazenda do Pará: órgão que cobra o ICMS, o IPVA e o ITCD.',
+'PGFN':'Procuradoria-Geral da Fazenda Nacional: órgão que cobra as dívidas com a União já inscritas em dívida ativa.',
+'DeRE':'Nova declaração da Reforma Tributária para bancos, planos de saúde e loterias.',
+'convenção coletiva':'Acordo entre o sindicato dos trabalhadores e o sindicato das empresas de uma categoria, com regras como piso salarial, feriados e escalas.',
+'banco de horas':'Acordo em que as horas extras viram folgas em outro dia, em vez de serem pagas em dinheiro.',
+'Crédito do Trabalhador':'Empréstimo consignado do funcionário, com a parcela descontada direto no salário pela empresa.'};
+const GLK=Object.keys(GLOSS).sort((a,b)=>b.length-a.length);
+const GLRE=new RegExp('(^|[^\\wÀ-ú])('+GLK.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![\\wÀ-ú])','gi');
+function glossar(root){if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;if(!p||p.closest('button,a,.gl,script,style,h3.cmes,select,label,.glist'))return NodeFilter.FILTER_REJECT;return GLRE.test(n.nodeValue)?(GLRE.lastIndex=0,NodeFilter.FILTER_ACCEPT):NodeFilter.FILTER_REJECT}});
+  const ns=[];while(w.nextNode())ns.push(w.currentNode);
+  const usado=new Set();
+  ns.forEach(n=>{const t=n.nodeValue;GLRE.lastIndex=0;let m,last=0,frag=document.createDocumentFragment(),ok=false;const card=n.parentElement.closest('.ccard,.cprazo,.sqbox,.mbox,.gtop,details,section,div')||root;
+    while((m=GLRE.exec(t))){const termo=m[2];const k=GLK.find(x=>x.toLowerCase()===termo.toLowerCase());const chave=k+'|'+(card.dataset.glid||(card.dataset.glid=Math.random().toString(36).slice(2)));if(usado.has(chave))continue;usado.add(chave);
+      const ini=m.index+m[1].length;frag.append(t.slice(last,ini));const b=document.createElement('span');b.className='gl';b.tabIndex=0;b.setAttribute('role','button');b.dataset.g=k;b.textContent=termo;frag.append(b);last=ini+termo.length;ok=true}
+    if(ok){frag.append(t.slice(last));n.replaceWith(frag)}})}
+function glPop(el){document.querySelectorAll('.glpop').forEach(x=>x.remove());const k=el.dataset.g;const d=document.createElement('div');d.className='glpop';d.innerHTML='<b></b><p></p><button type="button">Entendi</button>';d.querySelector('b').textContent=k;d.querySelector('p').textContent=GLOSS[k]||'';document.body.appendChild(d);
+  const r=el.getBoundingClientRect();const W=Math.min(320,window.innerWidth-20);d.style.width=W+'px';let x=r.left+window.scrollX;if(x+W>window.scrollX+window.innerWidth-10)x=window.scrollX+window.innerWidth-W-10;d.style.left=Math.max(10,x)+'px';d.style.top=(r.bottom+window.scrollY+8)+'px';
+  d.querySelector('button').onclick=()=>d.remove()}
+document.addEventListener('click',e=>{const g=e.target.closest('.gl');if(g){e.preventDefault();e.stopPropagation();glPop(g);return}if(!e.target.closest('.glpop'))document.querySelectorAll('.glpop').forEach(x=>x.remove())},true);
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('gl'))glPop(e.target);if(e.key==='Escape')document.querySelectorAll('.glpop').forEach(x=>x.remove())});
+function renderSiglas(){return `<div class="gtop"><button class="sm" data-v2="nov">‹ Voltar</button><div><h2>O que significa cada sigla</h2><p>Os termos que aparecem nas novidades e nos prazos, explicados de forma simples. Nas notícias, toque em uma palavra sublinhada para ver o significado.</p></div></div><dl class="glist">${Object.keys(GLOSS).sort((a,b)=>a.localeCompare(b,'pt')).map(k=>`<div><dt>${esc(k)}</dt><dd>${esc(GLOSS[k])}</dd></div>`).join('')}</dl>`}
+function agendaBox(){const B='moreira-contabilidade.github.io/radar/';const arq=cArea==='fiscal'?'agenda-fiscal.ics':(cCidade?'agenda-dp-'+cCidade.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()+'.ics':'agenda-dp.ics');
+  const webcal='webcal://'+B+arq,https='https://'+B+arq,g='https://calendar.google.com/calendar/render?cid='+encodeURIComponent(webcal);
+  return `<div class="agbox"><div><b>📅 Receba estes prazos na agenda do seu celular</b><small>Adicione uma vez e pronto: os prazos novos e as datas corrigidas pela Moreira aparecem sozinhos na sua agenda${cArea==='dp'?(cCidade?', com os feriados de '+esc(cCidade):'. Escolha sua cidade acima para incluir os feriados municipais'):''}.</small></div>
+  <div class="row"><a class="agbtn g" href="${esc(g)}" target="_blank" rel="noopener">Google Agenda (Android)</a><a class="agbtn" href="${esc(webcal)}">iPhone / Outlook</a><button class="agcopy" data-agcopy="${esc(https)}">Copiar link da agenda</button></div></div>`}
 function renderCliente(){if(!CLIENTE)return;$('#capp').hidden=false;
   const vis=items.filter(visivel);
   document.querySelectorAll('.cnav button').forEach(b=>{const a=b.dataset.a;b.setAttribute('aria-selected',a===cArea);const n=vis.filter(i=>(i.setor||'fiscal')===a&&isNovo(i)).length;const c=b.querySelector('.cnt');c.textContent=n?n+(n>1?' novas':' nova'):'';c.hidden=!n});
-  document.querySelectorAll('.cview button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===cView||(cView==='guia'&&b.dataset.v==='nov')));
+  document.querySelectorAll('.cview button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===cView||((cView==='guia'||cView==='siglas')&&b.dataset.v==='nov')));
   const nomeA=cArea==='dp'?'Departamento Pessoal':'Fiscal';
-  if(cView==='guia'){$('#cbody').innerHTML=renderGuia();return}
+  if(cView==='guia'){$('#cbody').innerHTML=renderGuia();glossar($('#cbody'));return}
+  if(cView==='siglas'){$('#cbody').innerHTML=renderSiglas();return}
   if(cView==='nov'){const f=vis.filter(i=>(i.setor||'fiscal')===cArea).sort((a,b)=>String(b.data).localeCompare(String(a.data)));
     $('#cbody').innerHTML=renderSemana()+(cArea==='dp'?renderMultas():'')+(cArea==='fiscal'?`<button class="gbanner" data-v2="guia"><span class="gbico">RT</span><span><b>Entenda a Reforma Tributária</b><small>O que muda, quais impostos, alíquotas, Simples, nota fiscal, multas e juros. Toque aqui.</small></span><span class="garr">›</span></button>`:'')+`<p class="vendo">Você está vendo <b>${f.length} ${f.length===1?'novidade':'novidades'}</b> de <b>${nomeA}</b>, da mais recente para a mais antiga.</p>`+(f.map(cCard).join('')||'<p class="empty">Nenhuma novidade nesta área por enquanto.</p>');}
   else{const t=hoje();const lim=new Date();lim.setDate(lim.getDate()+120);const L=lim.toISOString().slice(0,10);
@@ -690,15 +754,18 @@ function renderCliente(){if(!CLIENTE)return;$('#capp').hidden=false;
     ${sem.length?`<div class="csemana"><b>Esta semana</b>${sem.map(p=>{const k=ddiff(p.data);return `<span class="achip${k<=3?' urg':''}${p.tipo==='feriado'?' fer':''}"><b>${esc(p.data.slice(8))}/${esc(p.data.slice(5,7))}</b> ${esc(p.tipo==='feriado'?p.titulo:amigo(p))}</span>`}).join('')}</div>`:''}
     ${cArea==='dp'?`<label class="ccid">Sua cidade (para os feriados municipais): <select id="cCid"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===cCidade?' selected':''}>${c}</option>`).join('')}</select></label>`:''}
     <div class="row" style="margin:6px 0 4px"><button class="gold2" data-icsarea="1">Adicionar estes prazos à minha agenda</button><a class="btnpdf" href="https://moreira-contabilidade.github.io/radar/resumo.html${cCidade?'?cidade='+encodeURIComponent(cCidade):''}" target="_blank" rel="noopener">Baixar o resumo do mês (PDF)</a></div>
+    ${agendaBox()}
     ${meses.map(mk=>{const [y,m]=mk.split('-');let nome=new Date(+y,+m-1,1).toLocaleDateString('pt-BR',{month:'long',year:'numeric'});nome=nome.charAt(0).toUpperCase()+nome.slice(1);
       return `<h3 class="cmes">${esc(nome)}</h3>`+ps.filter(p=>p.data.startsWith(mk)).map(p=>{const dt=new Date(p.data+'T12:00:00');const k=ddiff(p.data);
         return `<div class="cprazo${p.tipo==='feriado'?' fer':''}"><div class="cdia"><b>${esc(p.data.slice(8))}</b><small>${DSEM[dt.getDay()]}</small></div><div><div class="ctit">${p.tipo==='feriado'?'<span class="tfer">'+(p.cidade?'Feriado · '+esc(p.cidade):'Feriado')+'</span> ':''}${esc(p.tipo==='feriado'?p.titulo:amigo(p))}${k<=3?' <span class="cimp">'+(k===0?'hoje':k===1?'amanhã':'em '+k+' dias')+'</span>':''}${cArea==='dp'&&p.tipo!=='feriado'?' <span class="cmulta">Atraso gera multa</span>':''}</div>${p.detalhe?`<p>${esc(p.detalhe.replace(/ Data calculada pela regra oficial;.*$/,''))}</p>`:''}</div></div>`}).join('')}).join('')||'<p class="empty">Nenhum prazo cadastrado para os próximos meses.</p>'}`}
+  try{if(cView!=='siglas')glossar($('#cbody'))}catch(e){}
   if(!vistosSalvo&&items.length){vistosSalvo=true;try{localStorage.setItem('radar_vistos_c',JSON.stringify(items.map(i=>i.id)))}catch(e){}}
   renderPost()}
 if(CLIENTE){
   $('#capp').addEventListener('change',e=>{if(e.target.id==='cCid'){cCidade=e.target.value;try{localStorage.setItem('radar_cidade',cCidade)}catch(x){}renderCliente()}});
   $('#capp').addEventListener('change',e=>{const f=e.target.closest('input[data-feito]');if(!f)return;const id=f.dataset.feito;const i=FEITOS.indexOf(id);if(f.checked&&i<0)FEITOS.push(id);if(!f.checked&&i>=0)FEITOS.splice(i,1);try{localStorage.setItem('radar_feitos',JSON.stringify(FEITOS.slice(-300)))}catch(x){}f.closest('li').classList.toggle('ok',f.checked)});
   $('#capp').addEventListener('click',e=>{const a=e.target.closest('.cnav button');if(a){cArea=a.dataset.a;if(cView==='guia')cView='nov';try{localStorage.setItem('radar_area',cArea)}catch(x){}renderCliente();return}
+    const ac=e.target.closest('[data-agcopy]');if(ac){const u=ac.dataset.agcopy;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast('Link da agenda copiado.')).catch(()=>prompt('Copie o link:',u));return}
     const v=e.target.closest('.cview button');if(v){cView=v.dataset.v;renderCliente();return}
     const v2=e.target.closest('[data-v2]');if(v2){cView=v2.dataset.v2;renderCliente();window.scrollTo({top:$('#capp').offsetTop-10,behavior:'smooth'});return}
     const im=e.target.closest('button[data-verimg]');if(im){const box=im.closest('.ccard').querySelector('.cimg');box.hidden=!box.hidden;im.textContent=box.hidden?'Ver imagem':'Esconder imagem';return}
