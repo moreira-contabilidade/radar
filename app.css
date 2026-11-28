@@ -10,3 +10,11 @@ button.lnk2{border:0;background:none;color:var(--mute);font-weight:500;text-deco
 @media(max-width:600px){.appbox{flex-direction:column}}
 
 .appbox.apptopo{margin:14px auto 18px;border:2px solid #A6841F;box-shadow:0 8px 24px rgba(29,46,70,.12)}
+
+.apptopobtn{margin-left:auto;display:inline-flex;align-items:center;gap:6px;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.08);color:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+.apptopobtn:hover{background:rgba(255,255,255,.18)}.apptopobtn.pisca{border-color:#D9B54A;box-shadow:0 0 0 4px rgba(217,181,74,.35)}
+.appbox.destaque{box-shadow:0 0 0 4px #D9B54A!important;transition:box-shadow .3s}
+.hero .topbar{display:flex;align-items:center;gap:12px}
+
+.appbox[hidden]{display:none!important}
+.appdepois{display:block;width:100%;color:#6B7A90;font-size:12.5px;margin-top:4px}
