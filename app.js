@@ -8,7 +8,7 @@ if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch
 const box=document.createElement('section');box.className='appbox';box.id='appbox';
 box.innerHTML=`<div class="appico"><img src="app/icon-192.png" alt=""></div>
 <div class="apptxt"><b>Quer receber as novidades no celular?</b><p>É opcional. Você pode continuar acessando por este link normalmente. Se preferir, instale o aplicativo da Moreira e ative os avisos para saber quando sair uma novidade ou estiver chegando um prazo.</p>
-<div class="row appbtns"><button class="pri" id="appInstall">Instalar o aplicativo</button><button id="appNotif">Ativar avisos no celular</button><button class="lnk2" id="appClose">Agora não</button><small class="appdepois">Se preferir, instale depois pelo botão “Instalar o app” no topo.</small></div>
+<div class="row appbtns"><button class="pri" id="appInstall">Instalar o aplicativo</button><button id="appNotif">Ativar avisos no celular</button><button class="lnk2" id="appClose">Agora não</button><small class="appdepois">Se preferir, instale depois pelo botão “Baixar o app” no topo.</small></div>
 <p class="appios" id="appIos" hidden>No iPhone: toque em <b>Compartilhar</b> (o quadrado com a seta) e depois em <b>Adicionar à Tela de Início</b>. Depois abra o app pela tela inicial e toque em “Ativar avisos”.</p>
 <p class="appmsg" id="appMsg"></p></div>`;
 function montar(){const ref=document.getElementById('capp')||document.getElementById('areaTabs');if(!ref){setTimeout(montar,300);return}ref.parentNode.insertBefore(box,ref);box.classList.add('apptopo');atualizar()}
@@ -36,10 +36,11 @@ Promise.all([fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json(
   LS.set('radar_vistos',JSON.stringify(ids));if(navigator.clearAppBadge)navigator.clearAppBadge().catch(()=>{})}).catch(()=>{});
 montar();
 (function(){if(instalado)return;function por(){const tb=document.querySelector('.hero .topbar');if(!tb){setTimeout(por,300);return}if(document.getElementById('appTopo'))return;
-  const b=document.createElement('button');b.type='button';b.id='appTopo';b.className='apptopobtn';b.innerHTML='<span aria-hidden="true">📲</span> Instalar o app';
+  const b=document.createElement('button');b.type='button';b.id='appTopo';b.className='apptopobtn';b.innerHTML='<span aria-hidden="true">📲</span> Baixar o app';
   b.addEventListener('click',()=>{LS.set('radar_app_fechado','0');atualizar();abrirFolha()});
   tb.appendChild(b)}por()})();
 
+window.radarApp={instalado:instalado,abrir:()=>abrirFolha()};
 /* Janela "Baixe o aplicativo" ao abrir o link no navegador */
 function abrirFolha(){if(instalado||document.getElementById('folhaApp'))return;
   const o=document.createElement('div');o.id='folhaApp';o.className='folha';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-labelledby','folhaTit');
