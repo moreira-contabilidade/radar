@@ -67,6 +67,16 @@
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
+  "id": "2026-12-20-simples-hibrido-desistencia",
+  "data": "2026-12-20",
+  "area": "fiscal",
+  "tipo": "declaracao",
+  "titulo": "Simples híbrido: último dia para desistir da opção (1º semestre/2027)",
+  "detalhe": "Empresas do Simples que optaram por pagar IBS e CBS pelo regime regular (fora do DAS) podem cancelar a opção de 03/11 a 20/12/2026, no Portal do Simples Nacional. O cancelamento é definitivo para o período. 20/12 cai num domingo: faça até sexta, 18/12.",
+  "fonte_nome": "Receita Federal (gov.br)",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade"
+ },
+ {
   "id": "2026-12-21-das-mei-202611",
   "data": "2026-12-21",
   "titulo": "DAS-MEI (competência novembro/2026): vencimento",
@@ -583,6 +593,16 @@
   "detalhe": "Pessoas físicas que receberam aluguel, honorários de pessoa física ou rendimentos do exterior pagam o imposto até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/carne-leao",
   "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
+  "id": "2027-03-31-simples-hibrido-janela-marco",
+  "data": "2027-03-31",
+  "area": "fiscal",
+  "tipo": "declaracao",
+  "titulo": "Simples híbrido: janela de março para optar pelo 2º semestre/2027",
+  "detalhe": "A opção pelo regime regular do IBS e da CBS no Simples fica disponível em setembro e em março de cada ano. Quem optar em março de 2027 paga IBS e CBS fora do DAS a partir de julho de 2027. As datas exatas da janela serão confirmadas pelo Comitê Gestor do Simples Nacional.",
+  "fonte_nome": "Manual do Portal do Simples Nacional (receita.fazenda.gov.br)",
+  "fonte_url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Manual%20op%C3%A7%C3%A3o%20regime%20regular%20IBS%20e%20CBS%20no%20Simples%20Nacional.pdf"
  },
  {
   "id": "2027-04-05-feriado-maraba",
