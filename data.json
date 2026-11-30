@@ -2201,6 +2201,37 @@
    "card_acao": "Confirme com o fornecedor do seu sistema se ele aceita CNPJ com letras.",
    "fonte_card": "Receita Federal · Serpro",
    "card_quando": "Em vigor desde 31/07/2026"
+  },
+  {
+   "id": "2026-11-30-cnpj-tecnico-pessoa-fisica",
+   "setor": "fiscal",
+   "data": "2026-11-30",
+   "impacto": "alto",
+   "multa": false,
+   "cliente": false,
+   "aguardando": true,
+   "titulo": "CNPJ técnico: pessoa física que vende ou presta serviço vai precisar de CNPJ a partir de 1º/01/2027",
+   "orgao": "Receita Federal · Comitê Gestor do IBS",
+   "quem": "Autônomos, profissionais liberais e outras pessoas físicas que vendem ou prestam serviços com frequência e são contribuintes do IBS e da CBS",
+   "resumo": "Com a Reforma Tributária, a pessoa física que exerce atividade econômica e precisa emitir nota fiscal no IBS e na CBS terá que se inscrever no CNPJ. O mercado chama isso de \"CNPJ técnico\". A obrigação, que começaria em julho de 2026, foi adiada para 1º de janeiro de 2027; até lá continuam valendo as formas atuais de identificação pelo CPF. A inscrição não transforma a pessoa física em empresa: é só um cadastro para os novos tributos. Nem todo mundo precisa: quem fatura até R$ 40,5 mil por ano (nanoempreendedor) está dispensado até 31/12/2028 (Ato Conjunto RFB/CGIBS nº 6/2026). Produtor rural pessoa física e transportador autônomo de carga que não são contribuintes do IBS e da CBS também ficam dispensados de 1º/01/2027 a 31/12/2028 (Ato Conjunto RFB/CGIBS nº 8/2026). Quem já é MEI continua com o mesmo CNPJ. A Receita prepara uma inscrição simplificada, digital, parecida com a do MEI.",
+   "acao": "Se você trabalha como autônomo ou presta serviço pelo CPF (por exemplo, médico, dentista, advogado, engenheiro, consultor) e fatura mais de R$ 40,5 mil por ano, fale com a Moreira até dezembro para avaliar se precisa do CNPJ técnico ou se compensa abrir uma empresa. Assalariados, aposentados sem atividade própria e quem já é MEI não precisam fazer nada.",
+   "fonte_nome": "Agência Brasil, Receita Federal e Comitê Gestor do IBS (gov.br)",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-06/cnpj-de-autonomos-prestadores-e-produtores-rurais-e-adiado-para-2027/",
+   "comunicado": "Prezado(a) cliente,\n\nCom a Reforma Tributária, a partir de 1º de janeiro de 2027 a pessoa física que vende ou presta serviço com frequência e precisa emitir nota fiscal vai precisar de um CNPJ, chamado de \"CNPJ técnico\".\n\n• Ele NÃO transforma você em empresa: é só um cadastro para os novos tributos (IBS e CBS).\n• Quem fatura até R$ 40,5 mil por ano está dispensado até o fim de 2028.\n• Produtor rural pessoa física e caminhoneiro autônomo que não são contribuintes do IBS e da CBS também estão dispensados até 31/12/2028.\n• Quem já é MEI continua com o mesmo CNPJ.\n\nSe você trabalha pelo CPF como autônomo ou profissional liberal, fale com a gente ainda em dezembro: vamos verificar se você precisa do CNPJ técnico ou se vale mais a pena abrir uma empresa.\n\nAtenciosamente,",
+   "card_tema": "Reforma Tributária",
+   "card_titulo": "CNPJ técnico",
+   "card_destaque": "a partir de 1º/01/2027",
+   "card_sub": "Pessoa física que vende ou presta serviço com frequência vai precisar de CNPJ para emitir nota no IBS e na CBS.",
+   "card_pontos": [
+    "**Não vira empresa**: é só um cadastro para os novos tributos",
+    "Até R$ 40,5 mil por ano: **dispensado até 31/12/2028**",
+    "Produtor rural e caminhoneiro autônomo não contribuintes: **dispensados até 31/12/2028**",
+    "Quem já é **MEI** continua com o mesmo CNPJ",
+    "Inscrição **simplificada e digital**, parecida com a do MEI"
+   ],
+   "card_acao": "Trabalha pelo CPF? Fale com a Moreira em dezembro.",
+   "fonte_card": "Receita Federal · CGIBS",
+   "card_quando": "Obrigatório a partir de 01/01/2027"
   }
  ]
 }

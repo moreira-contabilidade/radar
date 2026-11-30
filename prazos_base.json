@@ -169,6 +169,16 @@
   "fonte_nome": "Ministério da Gestão (gov.br)"
  },
  {
+  "id": "2027-01-01-cnpj-tecnico",
+  "data": "2027-01-01",
+  "area": "fiscal",
+  "tipo": "declaracao",
+  "titulo": "CNPJ técnico: pessoa física contribuinte do IBS e da CBS precisa de CNPJ para emitir nota",
+  "detalhe": "A partir de 1º/01/2027, a pessoa física que exerce atividade econômica e precisa emitir documento fiscal no IBS e na CBS deve estar inscrita no CNPJ. Dispensados até 31/12/2028: nanoempreendedor (até R$ 40,5 mil/ano), produtor rural PF e transportador autônomo de carga não contribuintes.",
+  "fonte_nome": "Comitê Gestor do IBS · Ato Conjunto RFB/CGIBS nº 8/2026",
+  "fonte_url": "https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf"
+ },
+ {
   "id": "2027-01-07-salario-5-dia-util",
   "data": "2027-01-07",
   "titulo": "Pagamento dos salários de dezembro/2026: até o 5º dia útil",
