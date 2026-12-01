@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-11-30-carne-leao-202610",
+  "data": "2026-11-30",
+  "titulo": "Carnê-leão (rendimentos de outubro/2026)",
+  "tipo": "imposto",
+  "area": "fiscal",
+  "detalhe": "Pessoas físicas que receberam aluguel, honorários de pessoa física ou rendimentos do exterior pagam o imposto até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/carne-leao",
+  "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
   "id": "2026-11-30-irpj-csll-estimativa-202610",
   "data": "2026-11-30",
   "titulo": "IRPJ e CSLL por estimativa mensal (competência outubro/2026)",
@@ -17,16 +27,6 @@
   "area": "fiscal",
   "detalhe": "Empresas do Lucro Presumido ou Real trimestral que dividiram o imposto do 3º trimestre em quotas pagam a 2ª quota até o último dia útil de novembro, com juros (Selic). Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/IRPJ",
-  "fonte_nome": "Receita Federal (gov.br)"
- },
- {
-  "id": "2026-11-30-carne-leao-202610",
-  "data": "2026-11-30",
-  "titulo": "Carnê-leão (rendimentos de outubro/2026)",
-  "tipo": "imposto",
-  "area": "fiscal",
-  "detalhe": "Pessoas físicas que receberam aluguel, honorários de pessoa física ou rendimentos do exterior pagam o imposto até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/carne-leao",
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
@@ -95,15 +95,6 @@
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
-  "id": "2026-12-24-pis-cofins-202611",
-  "data": "2026-12-24",
-  "titulo": "PIS/Cofins (competência novembro/2026): vencimento",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
-  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
- },
- {
   "id": "2026-12-24-ipi-202611",
   "data": "2026-12-24",
   "titulo": "IPI (competência novembro/2026): vencimento",
@@ -111,6 +102,15 @@
   "detalhe": "Indústrias e equiparadas pagam o IPI do mês (regra geral); se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm",
   "fonte_nome": "Presidência da República"
+ },
+ {
+  "id": "2026-12-24-pis-cofins-202611",
+  "data": "2026-12-24",
+  "titulo": "PIS/Cofins (competência novembro/2026): vencimento",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
+  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
  },
  {
   "id": "2026-12-25-feriado-natal",
@@ -123,21 +123,21 @@
   "fonte_nome": "Ministério da Gestão (gov.br)"
  },
  {
-  "id": "2026-12-30-irpj-csll-estimativa-202611",
-  "data": "2026-12-30",
-  "titulo": "IRPJ e CSLL por estimativa mensal (competência novembro/2026)",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
-  "fonte_nome": "Receita Federal (gov.br)"
- },
- {
   "id": "2026-12-30-carne-leao-202611",
   "data": "2026-12-30",
   "titulo": "Carnê-leão (rendimentos de novembro/2026)",
   "tipo": "imposto",
   "detalhe": "Pessoas físicas que receberam aluguel, honorários de pessoa física ou rendimentos do exterior pagam o imposto até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/carne-leao",
+  "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
+  "id": "2026-12-30-irpj-csll-estimativa-202611",
+  "data": "2026-12-30",
+  "titulo": "IRPJ e CSLL por estimativa mensal (competência novembro/2026)",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
@@ -159,16 +159,6 @@
   "fonte_nome": "Resolução CGSN nº 140/2018 (normas.receita.fazenda.gov.br)"
  },
  {
-  "id": "2027-01-01-feriado-ano-novo",
-  "data": "2027-01-01",
-  "titulo": "Confraternização Universal – Ano-Novo (feriado nacional)",
-  "tipo": "feriado",
-  "area": "dp",
-  "detalhe": "Feriado nacional. Se a empresa abrir, quem trabalhar tem direito a folga em outro dia ou pagamento em dobro, conforme a lei e a convenção coletiva da categoria.",
-  "fonte_url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
-  "fonte_nome": "Ministério da Gestão (gov.br)"
- },
- {
   "id": "2027-01-01-cnpj-tecnico",
   "data": "2027-01-01",
   "area": "fiscal",
@@ -177,6 +167,16 @@
   "detalhe": "A partir de 1º/01/2027, a pessoa física que exerce atividade econômica e precisa emitir documento fiscal no IBS e na CBS deve estar inscrita no CNPJ. Dispensados até 31/12/2028: nanoempreendedor (até R$ 40,5 mil/ano), produtor rural PF e transportador autônomo de carga não contribuintes.",
   "fonte_nome": "Comitê Gestor do IBS · Ato Conjunto RFB/CGIBS nº 8/2026",
   "fonte_url": "https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf"
+ },
+ {
+  "id": "2027-01-01-feriado-ano-novo",
+  "data": "2027-01-01",
+  "titulo": "Confraternização Universal – Ano-Novo (feriado nacional)",
+  "tipo": "feriado",
+  "area": "dp",
+  "detalhe": "Feriado nacional. Se a empresa abrir, quem trabalhar tem direito a folga em outro dia ou pagamento em dobro, conforme a lei e a convenção coletiva da categoria.",
+  "fonte_url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
+  "fonte_nome": "Ministério da Gestão (gov.br)"
  },
  {
   "id": "2027-01-07-salario-5-dia-util",
@@ -207,13 +207,14 @@
   "fonte_nome": "eSocial (gov.br)"
  },
  {
-  "id": "2027-01-20-das-mei-202612",
-  "data": "2027-01-20",
-  "titulo": "DAS-MEI (competência dezembro/2026): vencimento",
-  "tipo": "imposto",
-  "detalhe": "O microempreendedor individual paga a guia mensal do MEI até o dia 20. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/agenda/agenda.aspx",
-  "fonte_nome": "Portal do Simples Nacional (receita.fazenda.gov.br)"
+  "id": "2027-01-15-esocial-jornada-6x1",
+  "data": "2027-01-15",
+  "titulo": "eSocial: prazo para informar a nova jornada (fim da escala 6x1) de todos os empregados ativos",
+  "tipo": "trabalhista",
+  "area": "dp",
+  "detalhe": "Enviar o evento S-2206 (alteração de contrato) com a jornada atualizada e os novos códigos de jornada para todos os empregados com vínculo ativo, inclusive quem já cumpre até 42h e duas folgas. As regras de jornada valem desde 16/12/2026; o prazo é só para o envio ao eSocial.",
+  "fonte_url": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
+  "fonte_nome": "eSocial (gov.br)"
  },
  {
   "id": "2027-01-20-darf-prev-irrf-202612",
@@ -223,6 +224,15 @@
   "detalhe": "Pagamento das contribuições previdenciárias e do Imposto de Renda retido de empregados, pró-labore e autônomos. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfweb-guia-rapido.pdf",
   "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
+  "id": "2027-01-20-das-mei-202612",
+  "data": "2027-01-20",
+  "titulo": "DAS-MEI (competência dezembro/2026): vencimento",
+  "tipo": "imposto",
+  "detalhe": "O microempreendedor individual paga a guia mensal do MEI até o dia 20. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/agenda/agenda.aspx",
+  "fonte_nome": "Portal do Simples Nacional (receita.fazenda.gov.br)"
  },
  {
   "id": "2027-01-20-feriado-parauapebas-são-sebastião,-padroeiro-de-pa",
@@ -236,15 +246,6 @@
   "fonte_nome": "Prefeitura de Parauapebas (pa.gov.br)"
  },
  {
-  "id": "2027-01-25-pis-cofins-202612",
-  "data": "2027-01-25",
-  "titulo": "PIS/Cofins (competência dezembro/2026): vencimento",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
-  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
- },
- {
   "id": "2027-01-25-ipi-202612",
   "data": "2027-01-25",
   "titulo": "IPI (competência dezembro/2026): vencimento",
@@ -252,6 +253,15 @@
   "detalhe": "Indústrias e equiparadas pagam o IPI do mês (regra geral); se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm",
   "fonte_nome": "Presidência da República"
+ },
+ {
+  "id": "2027-01-25-pis-cofins-202612",
+  "data": "2027-01-25",
+  "titulo": "PIS/Cofins (competência dezembro/2026): vencimento",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
+  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
  },
  {
   "id": "2027-01-15-dctfweb-202612",
@@ -263,21 +273,21 @@
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
-  "id": "2027-01-29-irpj-csll-estimativa-202612",
-  "data": "2027-01-29",
-  "titulo": "IRPJ e CSLL por estimativa mensal (competência dezembro/2026)",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
-  "fonte_nome": "Receita Federal (gov.br)"
- },
- {
   "id": "2027-01-29-carne-leao-202612",
   "data": "2027-01-29",
   "titulo": "Carnê-leão (rendimentos de dezembro/2026)",
   "tipo": "imposto",
   "detalhe": "Pessoas físicas que receberam aluguel, honorários de pessoa física ou rendimentos do exterior pagam o imposto até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/carne-leao",
+  "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
+  "id": "2027-01-29-irpj-csll-estimativa-202612",
+  "data": "2027-01-29",
+  "titulo": "IRPJ e CSLL por estimativa mensal (competência dezembro/2026)",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
@@ -320,15 +330,6 @@
   "fonte_nome": "Ministério da Gestão (gov.br)"
  },
  {
-  "id": "2027-02-15-esocial-202701",
-  "data": "2027-02-15",
-  "titulo": "eSocial: fechamento da folha (competência janeiro/2027)",
-  "tipo": "trabalhista",
-  "detalhe": "Envio da folha de pagamento e dos eventos periódicos de todas as empresas com empregados ou pró-labore. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-08-2026-com-marcacoes.pdf",
-  "fonte_nome": "eSocial (gov.br)"
- },
- {
   "id": "2027-02-15-efd-reinf-202701",
   "data": "2027-02-15",
   "titulo": "EFD-Reinf (competência janeiro/2027): entrega",
@@ -336,6 +337,15 @@
   "detalhe": "Empresas que contratam serviços com retenção, pagam a pessoas físicas sem vínculo ou recolhem CPRB. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%C3%A3o%202.1.2.1.pdf",
   "fonte_nome": "Receita Federal · SPED"
+ },
+ {
+  "id": "2027-02-15-esocial-202701",
+  "data": "2027-02-15",
+  "titulo": "eSocial: fechamento da folha (competência janeiro/2027)",
+  "tipo": "trabalhista",
+  "detalhe": "Envio da folha de pagamento e dos eventos periódicos de todas as empresas com empregados ou pró-labore. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-08-2026-com-marcacoes.pdf",
+  "fonte_nome": "eSocial (gov.br)"
  },
  {
   "id": "2027-02-16-efd-contribuicoes-202612",
@@ -347,15 +357,6 @@
   "fonte_nome": "Receita Federal / Sped (gov.br)"
  },
  {
-  "id": "2027-02-19-fgts-202701",
-  "data": "2027-02-19",
-  "titulo": "FGTS mensal (competência janeiro/2027): vencimento da guia",
-  "tipo": "imposto",
-  "detalhe": "Todos os empregadores pagam a guia do FGTS Digital até o dia 20; se não houver expediente bancário, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
-  "fonte_nome": "FGTS Digital (gov.br)"
- },
- {
   "id": "2027-02-19-darf-prev-irrf-202701",
   "data": "2027-02-19",
   "titulo": "DARF da DCTFWeb: INSS e IRRF da folha (competência janeiro/2027)",
@@ -363,6 +364,15 @@
   "detalhe": "Pagamento das contribuições previdenciárias e do Imposto de Renda retido de empregados, pró-labore e autônomos. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfweb-guia-rapido.pdf",
   "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
+  "id": "2027-02-19-fgts-202701",
+  "data": "2027-02-19",
+  "titulo": "FGTS mensal (competência janeiro/2027): vencimento da guia",
+  "tipo": "imposto",
+  "detalhe": "Todos os empregadores pagam a guia do FGTS Digital até o dia 20; se não houver expediente bancário, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
+  "fonte_nome": "FGTS Digital (gov.br)"
  },
  {
   "id": "2027-02-22-das-202701",
@@ -383,15 +393,6 @@
   "fonte_nome": "Portal do Simples Nacional (receita.fazenda.gov.br)"
  },
  {
-  "id": "2027-02-25-pis-cofins-202701",
-  "data": "2027-02-25",
-  "titulo": "PIS/Cofins (competência janeiro/2027): vencimento",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
-  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
- },
- {
   "id": "2027-02-25-ipi-202701",
   "data": "2027-02-25",
   "titulo": "IPI (competência janeiro/2027): vencimento",
@@ -401,21 +402,21 @@
   "fonte_nome": "Presidência da República"
  },
  {
+  "id": "2027-02-25-pis-cofins-202701",
+  "data": "2027-02-25",
+  "titulo": "PIS/Cofins (competência janeiro/2027): vencimento",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
+  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
+ },
+ {
   "id": "2027-02-15-dctfweb-202701",
   "data": "2027-02-26",
   "titulo": "DCTFWeb (competência janeiro/2027): entrega",
   "tipo": "declaracao",
   "detalhe": "Empresas com empregados, pró-labore ou retenções declaram as contribuições previdenciárias e, no módulo MIT, os tributos federais (IRPJ, CSLL, PIS/Cofins, IPI). Prazo alterado por IN RFB nº 2.248/2025: a entrega vai até o último dia útil do mês seguinte ao dos fatos geradores (não mais dia 15). O vencimento dos DARFs não mudou. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2023/outubro/postergado-prazo-de-entrega-da-dctfweb",
-  "fonte_nome": "Receita Federal (gov.br)"
- },
- {
-  "id": "2027-02-26-irpj-csll-estimativa-202701",
-  "data": "2027-02-26",
-  "titulo": "IRPJ e CSLL por estimativa mensal (competência janeiro/2027)",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
@@ -428,6 +429,15 @@
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
+  "id": "2027-02-26-dimob",
+  "data": "2027-02-26",
+  "titulo": "Dimob 2027 (ano-base 2026): entrega",
+  "tipo": "declaracao",
+  "detalhe": "Imobiliárias, construtoras, loteadoras e administradoras de imóveis informam vendas e aluguéis até o último dia útil de fevereiro. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/dimob/perguntas-e-respostas",
+  "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
   "id": "2027-02-26-dmed",
   "data": "2027-02-26",
   "titulo": "Dmed 2027 (ano-base 2026): entrega",
@@ -437,12 +447,12 @@
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
-  "id": "2027-02-26-dimob",
+  "id": "2027-02-26-irpj-csll-estimativa-202701",
   "data": "2027-02-26",
-  "titulo": "Dimob 2027 (ano-base 2026): entrega",
-  "tipo": "declaracao",
-  "detalhe": "Imobiliárias, construtoras, loteadoras e administradoras de imóveis informam vendas e aluguéis até o último dia útil de fevereiro. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/dimob/perguntas-e-respostas",
+  "titulo": "IRPJ e CSLL por estimativa mensal (competência janeiro/2027)",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
@@ -474,15 +484,6 @@
   "fonte_nome": "Receita Federal / Sped (gov.br)"
  },
  {
-  "id": "2027-03-15-esocial-202702",
-  "data": "2027-03-15",
-  "titulo": "eSocial: fechamento da folha (competência fevereiro/2027)",
-  "tipo": "trabalhista",
-  "detalhe": "Envio da folha de pagamento e dos eventos periódicos de todas as empresas com empregados ou pró-labore. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-08-2026-com-marcacoes.pdf",
-  "fonte_nome": "eSocial (gov.br)"
- },
- {
   "id": "2027-03-15-efd-reinf-202702",
   "data": "2027-03-15",
   "titulo": "EFD-Reinf (competência fevereiro/2027): entrega",
@@ -492,13 +493,13 @@
   "fonte_nome": "Receita Federal · SPED"
  },
  {
-  "id": "2027-03-19-fgts-202702",
-  "data": "2027-03-19",
-  "titulo": "FGTS mensal (competência fevereiro/2027): vencimento da guia",
-  "tipo": "imposto",
-  "detalhe": "Todos os empregadores pagam a guia do FGTS Digital até o dia 20; se não houver expediente bancário, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
-  "fonte_nome": "FGTS Digital (gov.br)"
+  "id": "2027-03-15-esocial-202702",
+  "data": "2027-03-15",
+  "titulo": "eSocial: fechamento da folha (competência fevereiro/2027)",
+  "tipo": "trabalhista",
+  "detalhe": "Envio da folha de pagamento e dos eventos periódicos de todas as empresas com empregados ou pró-labore. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-08-2026-com-marcacoes.pdf",
+  "fonte_nome": "eSocial (gov.br)"
  },
  {
   "id": "2027-03-19-darf-prev-irrf-202702",
@@ -521,6 +522,15 @@
   "fonte_nome": "Prefeitura de Castanhal · Lei Municipal nº 17/1949 (pa.gov.br)"
  },
  {
+  "id": "2027-03-19-fgts-202702",
+  "data": "2027-03-19",
+  "titulo": "FGTS mensal (competência fevereiro/2027): vencimento da guia",
+  "tipo": "imposto",
+  "detalhe": "Todos os empregadores pagam a guia do FGTS Digital até o dia 20; se não houver expediente bancário, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
+  "fonte_nome": "FGTS Digital (gov.br)"
+ },
+ {
   "id": "2027-03-22-das-202702",
   "data": "2027-03-22",
   "titulo": "DAS do Simples Nacional e PGDAS-D (competência fevereiro/2027): vencimento",
@@ -539,15 +549,6 @@
   "fonte_nome": "Portal do Simples Nacional (receita.fazenda.gov.br)"
  },
  {
-  "id": "2027-03-25-pis-cofins-202702",
-  "data": "2027-03-25",
-  "titulo": "PIS/Cofins (competência fevereiro/2027): vencimento",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
-  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
- },
- {
   "id": "2027-03-25-ipi-202702",
   "data": "2027-03-25",
   "titulo": "IPI (competência fevereiro/2027): vencimento",
@@ -555,6 +556,15 @@
   "detalhe": "Indústrias e equiparadas pagam o IPI do mês (regra geral); se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm",
   "fonte_nome": "Presidência da República"
+ },
+ {
+  "id": "2027-03-25-pis-cofins-202702",
+  "data": "2027-03-25",
+  "titulo": "PIS/Cofins (competência fevereiro/2027): vencimento",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
+  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
  },
  {
   "id": "2027-03-26-feriado-paixao",
@@ -587,21 +597,21 @@
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
-  "id": "2027-03-31-irpj-csll-estimativa-202702",
-  "data": "2027-03-31",
-  "titulo": "IRPJ e CSLL por estimativa mensal (competência fevereiro/2027)",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
-  "fonte_nome": "Receita Federal (gov.br)"
- },
- {
   "id": "2027-03-31-carne-leao-202702",
   "data": "2027-03-31",
   "titulo": "Carnê-leão (rendimentos de fevereiro/2027)",
   "tipo": "imposto",
   "detalhe": "Pessoas físicas que receberam aluguel, honorários de pessoa física ou rendimentos do exterior pagam o imposto até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/carne-leao",
+  "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
+  "id": "2027-03-31-irpj-csll-estimativa-202702",
+  "data": "2027-03-31",
+  "titulo": "IRPJ e CSLL por estimativa mensal (competência fevereiro/2027)",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
@@ -645,15 +655,6 @@
   "fonte_nome": "Receita Federal / Sped (gov.br)"
  },
  {
-  "id": "2027-04-15-esocial-202703",
-  "data": "2027-04-15",
-  "titulo": "eSocial: fechamento da folha (competência março/2027)",
-  "tipo": "trabalhista",
-  "detalhe": "Envio da folha de pagamento e dos eventos periódicos de todas as empresas com empregados ou pró-labore. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-08-2026-com-marcacoes.pdf",
-  "fonte_nome": "eSocial (gov.br)"
- },
- {
   "id": "2027-04-15-efd-reinf-202703",
   "data": "2027-04-15",
   "titulo": "EFD-Reinf (competência março/2027): entrega",
@@ -663,13 +664,22 @@
   "fonte_nome": "Receita Federal · SPED"
  },
  {
-  "id": "2027-04-20-fgts-202703",
+  "id": "2027-04-15-esocial-202703",
+  "data": "2027-04-15",
+  "titulo": "eSocial: fechamento da folha (competência março/2027)",
+  "tipo": "trabalhista",
+  "detalhe": "Envio da folha de pagamento e dos eventos periódicos de todas as empresas com empregados ou pró-labore. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-08-2026-com-marcacoes.pdf",
+  "fonte_nome": "eSocial (gov.br)"
+ },
+ {
+  "id": "2027-04-20-darf-prev-irrf-202703",
   "data": "2027-04-20",
-  "titulo": "FGTS mensal (competência março/2027): vencimento da guia",
+  "titulo": "DARF da DCTFWeb: INSS e IRRF da folha (competência março/2027)",
   "tipo": "imposto",
-  "detalhe": "Todos os empregadores pagam a guia do FGTS Digital até o dia 20; se não houver expediente bancário, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
-  "fonte_nome": "FGTS Digital (gov.br)"
+  "detalhe": "Pagamento das contribuições previdenciárias e do Imposto de Renda retido de empregados, pró-labore e autônomos. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfweb-guia-rapido.pdf",
+  "fonte_nome": "Receita Federal (gov.br)"
  },
  {
   "id": "2027-04-20-das-202703",
@@ -690,13 +700,13 @@
   "fonte_nome": "Portal do Simples Nacional (receita.fazenda.gov.br)"
  },
  {
-  "id": "2027-04-20-darf-prev-irrf-202703",
+  "id": "2027-04-20-fgts-202703",
   "data": "2027-04-20",
-  "titulo": "DARF da DCTFWeb: INSS e IRRF da folha (competência março/2027)",
+  "titulo": "FGTS mensal (competência março/2027): vencimento da guia",
   "tipo": "imposto",
-  "detalhe": "Pagamento das contribuições previdenciárias e do Imposto de Renda retido de empregados, pró-labore e autônomos. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfweb-guia-rapido.pdf",
-  "fonte_nome": "Receita Federal (gov.br)"
+  "detalhe": "Todos os empregadores pagam a guia do FGTS Digital até o dia 20; se não houver expediente bancário, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
+  "fonte_nome": "FGTS Digital (gov.br)"
  },
  {
   "id": "2027-04-21-feriado-tiradentes",
@@ -709,15 +719,6 @@
   "fonte_nome": "Ministério da Gestão (gov.br)"
  },
  {
-  "id": "2027-04-23-pis-cofins-202703",
-  "data": "2027-04-23",
-  "titulo": "PIS/Cofins (competência março/2027): vencimento",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
-  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
- },
- {
   "id": "2027-04-23-ipi-202703",
   "data": "2027-04-23",
   "titulo": "IPI (competência março/2027): vencimento",
@@ -725,6 +726,15 @@
   "detalhe": "Indústrias e equiparadas pagam o IPI do mês (regra geral); se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm",
   "fonte_nome": "Presidência da República"
+ },
+ {
+  "id": "2027-04-23-pis-cofins-202703",
+  "data": "2027-04-23",
+  "titulo": "PIS/Cofins (competência março/2027): vencimento",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
+  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
  },
  {
   "id": "2027-04-15-dctfweb-202703",
@@ -736,21 +746,21 @@
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
-  "id": "2027-04-30-irpj-csll-estimativa-202703",
-  "data": "2027-04-30",
-  "titulo": "IRPJ e CSLL por estimativa mensal (competência março/2027)",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
-  "fonte_nome": "Receita Federal (gov.br)"
- },
- {
   "id": "2027-04-30-carne-leao-202703",
   "data": "2027-04-30",
   "titulo": "Carnê-leão (rendimentos de março/2027)",
   "tipo": "imposto",
   "detalhe": "Pessoas físicas que receberam aluguel, honorários de pessoa física ou rendimentos do exterior pagam o imposto até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/carne-leao",
+  "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
+  "id": "2027-04-30-irpj-csll-estimativa-202703",
+  "data": "2027-04-30",
+  "titulo": "IRPJ e CSLL por estimativa mensal (competência março/2027)",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
@@ -832,13 +842,13 @@
   "fonte_nome": "eSocial (gov.br)"
  },
  {
-  "id": "2027-05-20-fgts-202704",
+  "id": "2027-05-20-darf-prev-irrf-202704",
   "data": "2027-05-20",
-  "titulo": "FGTS mensal (competência abril/2027): vencimento da guia",
+  "titulo": "DARF da DCTFWeb: INSS e IRRF da folha (competência abril/2027)",
   "tipo": "imposto",
-  "detalhe": "Todos os empregadores pagam a guia do FGTS Digital até o dia 20; se não houver expediente bancário, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
-  "fonte_nome": "FGTS Digital (gov.br)"
+  "detalhe": "Pagamento das contribuições previdenciárias e do Imposto de Renda retido de empregados, pró-labore e autônomos. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfweb-guia-rapido.pdf",
+  "fonte_nome": "Receita Federal (gov.br)"
  },
  {
   "id": "2027-05-20-das-202704",
@@ -859,22 +869,13 @@
   "fonte_nome": "Portal do Simples Nacional (receita.fazenda.gov.br)"
  },
  {
-  "id": "2027-05-20-darf-prev-irrf-202704",
+  "id": "2027-05-20-fgts-202704",
   "data": "2027-05-20",
-  "titulo": "DARF da DCTFWeb: INSS e IRRF da folha (competência abril/2027)",
+  "titulo": "FGTS mensal (competência abril/2027): vencimento da guia",
   "tipo": "imposto",
-  "detalhe": "Pagamento das contribuições previdenciárias e do Imposto de Renda retido de empregados, pró-labore e autônomos. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfweb-guia-rapido.pdf",
-  "fonte_nome": "Receita Federal (gov.br)"
- },
- {
-  "id": "2027-05-25-pis-cofins-202704",
-  "data": "2027-05-25",
-  "titulo": "PIS/Cofins (competência abril/2027): vencimento",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
-  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
+  "detalhe": "Todos os empregadores pagam a guia do FGTS Digital até o dia 20; se não houver expediente bancário, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
+  "fonte_nome": "FGTS Digital (gov.br)"
  },
  {
   "id": "2027-05-25-ipi-202704",
@@ -884,6 +885,15 @@
   "detalhe": "Indústrias e equiparadas pagam o IPI do mês (regra geral); se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.presidencia.gov.br/ccivil_03/_ato2007-2010/2008/exm/em-189-mf-mpv-447.htm",
   "fonte_nome": "Presidência da República"
+ },
+ {
+  "id": "2027-05-25-pis-cofins-202704",
+  "data": "2027-05-25",
+  "titulo": "PIS/Cofins (competência abril/2027): vencimento",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
+  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
  },
  {
   "id": "2027-05-27-feriado-corpus",
@@ -902,15 +912,6 @@
   "tipo": "declaracao",
   "detalhe": "Empresas com empregados, pró-labore ou retenções declaram as contribuições previdenciárias e, no módulo MIT, os tributos federais (IRPJ, CSLL, PIS/Cofins, IPI). Prazo alterado por IN RFB nº 2.248/2025: a entrega vai até o último dia útil do mês seguinte ao dos fatos geradores (não mais dia 15). O vencimento dos DARFs não mudou. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2023/outubro/postergado-prazo-de-entrega-da-dctfweb",
-  "fonte_nome": "Receita Federal (gov.br)"
- },
- {
-  "id": "2027-05-31-irpj-csll-estimativa-202704",
-  "data": "2027-05-31",
-  "titulo": "IRPJ e CSLL por estimativa mensal (competência abril/2027)",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
@@ -941,6 +942,15 @@
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
+  "id": "2027-05-31-irpj-csll-estimativa-202704",
+  "data": "2027-05-31",
+  "titulo": "IRPJ e CSLL por estimativa mensal (competência abril/2027)",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
+  "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
   "id": "2027-06-05-salario-5-dia-util",
   "data": "2027-06-05",
   "titulo": "Pagamento dos salários de maio/2027: até o 5º dia útil",
@@ -960,15 +970,6 @@
   "fonte_nome": "Receita Federal / Sped (gov.br)"
  },
  {
-  "id": "2027-06-15-esocial-202705",
-  "data": "2027-06-15",
-  "titulo": "eSocial: fechamento da folha (competência maio/2027)",
-  "tipo": "trabalhista",
-  "detalhe": "Envio da folha de pagamento e dos eventos periódicos de todas as empresas com empregados ou pró-labore. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-08-2026-com-marcacoes.pdf",
-  "fonte_nome": "eSocial (gov.br)"
- },
- {
   "id": "2027-06-15-efd-reinf-202705",
   "data": "2027-06-15",
   "titulo": "EFD-Reinf (competência maio/2027): entrega",
@@ -978,13 +979,13 @@
   "fonte_nome": "Receita Federal · SPED"
  },
  {
-  "id": "2027-06-18-fgts-202705",
-  "data": "2027-06-18",
-  "titulo": "FGTS mensal (competência maio/2027): vencimento da guia",
-  "tipo": "imposto",
-  "detalhe": "Todos os empregadores pagam a guia do FGTS Digital até o dia 20; se não houver expediente bancário, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
-  "fonte_nome": "FGTS Digital (gov.br)"
+  "id": "2027-06-15-esocial-202705",
+  "data": "2027-06-15",
+  "titulo": "eSocial: fechamento da folha (competência maio/2027)",
+  "tipo": "trabalhista",
+  "detalhe": "Envio da folha de pagamento e dos eventos periódicos de todas as empresas com empregados ou pró-labore. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-08-2026-com-marcacoes.pdf",
+  "fonte_nome": "eSocial (gov.br)"
  },
  {
   "id": "2027-06-18-darf-prev-irrf-202705",
@@ -994,6 +995,15 @@
   "detalhe": "Pagamento das contribuições previdenciárias e do Imposto de Renda retido de empregados, pró-labore e autônomos. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfweb-guia-rapido.pdf",
   "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
+  "id": "2027-06-18-fgts-202705",
+  "data": "2027-06-18",
+  "titulo": "FGTS mensal (competência maio/2027): vencimento da guia",
+  "tipo": "imposto",
+  "detalhe": "Todos os empregadores pagam a guia do FGTS Digital até o dia 20; se não houver expediente bancário, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
+  "fonte_nome": "FGTS Digital (gov.br)"
  },
  {
   "id": "2027-06-21-das-202705",
@@ -1014,15 +1024,6 @@
   "fonte_nome": "Portal do Simples Nacional (receita.fazenda.gov.br)"
  },
  {
-  "id": "2027-06-25-pis-cofins-202705",
-  "data": "2027-06-25",
-  "titulo": "PIS/Cofins (competência maio/2027): vencimento",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
-  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
- },
- {
   "id": "2027-06-25-ipi-202705",
   "data": "2027-06-25",
   "titulo": "IPI (competência maio/2027): vencimento",
@@ -1032,21 +1033,21 @@
   "fonte_nome": "Presidência da República"
  },
  {
+  "id": "2027-06-25-pis-cofins-202705",
+  "data": "2027-06-25",
+  "titulo": "PIS/Cofins (competência maio/2027): vencimento",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
+  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
+ },
+ {
   "id": "2027-06-15-dctfweb-202705",
   "data": "2027-06-30",
   "titulo": "DCTFWeb (competência maio/2027): entrega",
   "tipo": "declaracao",
   "detalhe": "Empresas com empregados, pró-labore ou retenções declaram as contribuições previdenciárias e, no módulo MIT, os tributos federais (IRPJ, CSLL, PIS/Cofins, IPI). Prazo alterado por IN RFB nº 2.248/2025: a entrega vai até o último dia útil do mês seguinte ao dos fatos geradores (não mais dia 15). O vencimento dos DARFs não mudou. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2023/outubro/postergado-prazo-de-entrega-da-dctfweb",
-  "fonte_nome": "Receita Federal (gov.br)"
- },
- {
-  "id": "2027-06-30-irpj-csll-estimativa-202705",
-  "data": "2027-06-30",
-  "titulo": "IRPJ e CSLL por estimativa mensal (competência maio/2027)",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
@@ -1065,6 +1066,15 @@
   "tipo": "declaracao",
   "detalhe": "Empresas do Lucro Real, do Lucro Presumido que distribuem lucro acima do presumido sem livro caixa, e demais obrigadas enviam a contabilidade digital até o último dia útil de junho. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/sped/ecd/ecd",
+  "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
+  "id": "2027-06-30-irpj-csll-estimativa-202705",
+  "data": "2027-06-30",
+  "titulo": "IRPJ e CSLL por estimativa mensal (competência maio/2027)",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
@@ -1098,15 +1108,6 @@
   "fonte_nome": "Prefeitura de Itupiranga · Decreto nº 072/2017 (pa.gov.br)"
  },
  {
-  "id": "2027-07-15-esocial-202706",
-  "data": "2027-07-15",
-  "titulo": "eSocial: fechamento da folha (competência junho/2027)",
-  "tipo": "trabalhista",
-  "detalhe": "Envio da folha de pagamento e dos eventos periódicos de todas as empresas com empregados ou pró-labore. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-08-2026-com-marcacoes.pdf",
-  "fonte_nome": "eSocial (gov.br)"
- },
- {
   "id": "2027-07-15-efd-reinf-202706",
   "data": "2027-07-15",
   "titulo": "EFD-Reinf (competência junho/2027): entrega",
@@ -1116,13 +1117,22 @@
   "fonte_nome": "Receita Federal · SPED"
  },
  {
-  "id": "2027-07-20-fgts-202706",
+  "id": "2027-07-15-esocial-202706",
+  "data": "2027-07-15",
+  "titulo": "eSocial: fechamento da folha (competência junho/2027)",
+  "tipo": "trabalhista",
+  "detalhe": "Envio da folha de pagamento e dos eventos periódicos de todas as empresas com empregados ou pró-labore. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-08-2026-com-marcacoes.pdf",
+  "fonte_nome": "eSocial (gov.br)"
+ },
+ {
+  "id": "2027-07-20-darf-prev-irrf-202706",
   "data": "2027-07-20",
-  "titulo": "FGTS mensal (competência junho/2027): vencimento da guia",
+  "titulo": "DARF da DCTFWeb: INSS e IRRF da folha (competência junho/2027)",
   "tipo": "imposto",
-  "detalhe": "Todos os empregadores pagam a guia do FGTS Digital até o dia 20; se não houver expediente bancário, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
-  "fonte_nome": "FGTS Digital (gov.br)"
+  "detalhe": "Pagamento das contribuições previdenciárias e do Imposto de Renda retido de empregados, pró-labore e autônomos. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfweb-guia-rapido.pdf",
+  "fonte_nome": "Receita Federal (gov.br)"
  },
  {
   "id": "2027-07-20-das-202706",
@@ -1143,22 +1153,13 @@
   "fonte_nome": "Portal do Simples Nacional (receita.fazenda.gov.br)"
  },
  {
-  "id": "2027-07-20-darf-prev-irrf-202706",
+  "id": "2027-07-20-fgts-202706",
   "data": "2027-07-20",
-  "titulo": "DARF da DCTFWeb: INSS e IRRF da folha (competência junho/2027)",
+  "titulo": "FGTS mensal (competência junho/2027): vencimento da guia",
   "tipo": "imposto",
-  "detalhe": "Pagamento das contribuições previdenciárias e do Imposto de Renda retido de empregados, pró-labore e autônomos. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/passo-a-passo/dctfweb-guia-rapido.pdf",
-  "fonte_nome": "Receita Federal (gov.br)"
- },
- {
-  "id": "2027-07-23-pis-cofins-202706",
-  "data": "2027-07-23",
-  "titulo": "PIS/Cofins (competência junho/2027): vencimento",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
-  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
+  "detalhe": "Todos os empregadores pagam a guia do FGTS Digital até o dia 20; se não houver expediente bancário, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
+  "fonte_nome": "FGTS Digital (gov.br)"
  },
  {
   "id": "2027-07-23-ipi-202706",
@@ -1170,21 +1171,21 @@
   "fonte_nome": "Presidência da República"
  },
  {
+  "id": "2027-07-23-pis-cofins-202706",
+  "data": "2027-07-23",
+  "titulo": "PIS/Cofins (competência junho/2027): vencimento",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Presumido e do Lucro Real pagam o PIS e a Cofins do mês; se o dia 25 não for útil, antecipa. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
+  "fonte_nome": "Planalto (Lei nº 10.637/2002)"
+ },
+ {
   "id": "2027-07-15-dctfweb-202706",
   "data": "2027-07-30",
   "titulo": "DCTFWeb (competência junho/2027): entrega",
   "tipo": "declaracao",
   "detalhe": "Empresas com empregados, pró-labore ou retenções declaram as contribuições previdenciárias e, no módulo MIT, os tributos federais (IRPJ, CSLL, PIS/Cofins, IPI). Prazo alterado por IN RFB nº 2.248/2025: a entrega vai até o último dia útil do mês seguinte ao dos fatos geradores (não mais dia 15). O vencimento dos DARFs não mudou. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2023/outubro/postergado-prazo-de-entrega-da-dctfweb",
-  "fonte_nome": "Receita Federal (gov.br)"
- },
- {
-  "id": "2027-07-30-irpj-csll-estimativa-202706",
-  "data": "2027-07-30",
-  "titulo": "IRPJ e CSLL por estimativa mensal (competência junho/2027)",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
@@ -1197,21 +1198,30 @@
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
-  "id": "2027-07-30-irpj-csll-trimestral-202707",
-  "data": "2027-07-30",
-  "titulo": "IRPJ e CSLL trimestrais (2º trimestre/2027): quota única ou 1ª quota",
-  "tipo": "imposto",
-  "detalhe": "Empresas do Lucro Presumido e do Lucro Real trimestral pagam o IRPJ e a CSLL do trimestre até o último dia útil do mês seguinte (ou parcelam em 3 quotas). Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
-  "fonte_nome": "Receita Federal (gov.br)"
- },
- {
   "id": "2027-07-30-ecf",
   "data": "2027-07-30",
   "titulo": "ECF 2027 (ano-base 2026): Escrituração Contábil Fiscal",
   "tipo": "declaracao",
   "detalhe": "Todas as empresas do Lucro Real, Presumido e Arbitrado (e imunes/isentas) entregam a ECF até o último dia útil de julho. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/sped/ecf/ecf",
+  "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
+  "id": "2027-07-30-irpj-csll-estimativa-202706",
+  "data": "2027-07-30",
+  "titulo": "IRPJ e CSLL por estimativa mensal (competência junho/2027)",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
+  "fonte_nome": "Receita Federal (gov.br)"
+ },
+ {
+  "id": "2027-07-30-irpj-csll-trimestral-202707",
+  "data": "2027-07-30",
+  "titulo": "IRPJ e CSLL trimestrais (2º trimestre/2027): quota única ou 1ª quota",
+  "tipo": "imposto",
+  "detalhe": "Empresas do Lucro Presumido e do Lucro Real trimestral pagam o IRPJ e a CSLL do trimestre até o último dia útil do mês seguinte (ou parcelam em 3 quotas). Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
