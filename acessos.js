@@ -163,7 +163,7 @@ html.trancado body>*:not(.acgate):not(.acovl){visibility:hidden}
     const chave = () => LS.get(K_ADM) || '';
 
     function telaChave(msg) {
-      corpo.innerHTML = `<div class="accard" style="max-width:520px">${msg ? `<p class="acerr">${esc(msg)}</p>` : ''}<h3>Chave da equipe</h3><p class="acexp">Digite uma vez neste aparelho a chave da equipe (ela aparece no Apps Script ao executar "configurar").</p><form class="acchave"><label><span class="acpw"><input name="k" type="password" required aria-label="Chave da equipe"><button type="button" class="acver" aria-label="Mostrar chave">${OLHO}</button></span></label><button class="p" type="submit">Entrar</button></form></div>`;
+      corpo.innerHTML = `<div class="accard" style="max-width:520px">${msg ? `<p class="acerr">${esc(msg)}</p>` : ''}<h3>Senha da equipe</h3><p class="acexp">Digite a senha da equipe. Ela fica guardada neste aparelho. <b>Primeira vez?</b> Crie agora uma senha com pelo menos 6 caracteres: ela vira a senha da equipe para todos.</p><form class="acchave"><label><span class="acpw"><input name="k" type="password" required aria-label="Senha da equipe"><button type="button" class="acver" aria-label="Mostrar senha">${OLHO}</button></span></label><button class="p" type="submit">Entrar</button></form></div>`;
       olho(corpo);
       const f = corpo.querySelector('form');
       f.onsubmit = e => { e.preventDefault(); LS.set(K_ADM, f.k.value.trim()); carregar() };
@@ -171,7 +171,7 @@ html.trancado body>*:not(.acgate):not(.acovl){visibility:hidden}
 
     async function carregar() {
       await cfg;
-      if (!URL_API) { corpo.innerHTML = '<div class="accard" style="max-width:640px"><h3>Falta ligar o servidor de acessos</h3><p class="acexp">É uma configuração de uma vez só: criar a planilha "Acessos Radar Moreira" no Google, colar o código do arquivo <b>apps-script/acessos.gs</b> no Apps Script e mandar o endereço que termina em /exec para ser colocado no site. Depois disso esta aba passa a mostrar o cadastro.</p></div>'; return }
+      if (!URL_API) { corpo.innerHTML = '<div class="accard" style="max-width:640px"><h3>Quase pronto: falta ligar o cadastro</h3><p class="acexp">Esta aba começa a funcionar depois de uma configuração feita <b>uma vez só</b> no Google. O passo a passo está no Claude. Quando terminar, mande o endereço para o Claude e esta tela vira o cadastro de acessos.</p></div>'; return }
       if (!chave()) { telaChave(); return }
       corpo.innerHTML = '<p class="acexp">Carregando o cadastro...</p>';
       let r; try { r = await api({ acao: 'admin_listar', chave: chave() }) } catch (e) { corpo.innerHTML = '<p class="acerr">Sem conexão com o servidor de acessos. Atualize a página.</p>'; return }

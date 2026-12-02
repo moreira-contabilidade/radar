@@ -1,22 +1,16 @@
 /**
  * Radar Moreira · Acessos dos clientes
- * ------------------------------------------------------------
- * Este código fica numa planilha Google da Moreira (Extensões > Apps Script).
- * Ele guarda quem pode entrar na página do cliente (empresa + nome + senha),
- * gera a senha temporária e deixa o cliente criar a própria senha no 1º acesso.
+ * Guarda quem pode entrar na página do cliente (empresa + nome + senha).
  * As senhas NUNCA ficam em texto aberto: só um "resumo" embaralhado (hash).
  *
- * Como instalar (uma vez só):
- *  1. Crie uma planilha Google chamada "Acessos Radar Moreira".
- *  2. Menu Extensões > Apps Script. Apague o que estiver lá e cole este arquivo inteiro.
- *  3. Selecione a função "configurar" no alto e clique em Executar. Autorize.
- *     Veja em "Registro de execução" a CHAVE DA EQUIPE gerada e guarde.
- *  4. Implantar > Nova implantação > tipo "App da Web":
- *       Executar como: Eu  ·  Quem pode acessar: Qualquer pessoa
- *     Copie o endereço que termina em /exec.
- *  5. No GitHub, abra o arquivo acessos-config.json e cole o endereço em "script".
- *     (ou mande o endereço para o Claude cadastrar).
- *  Para trocar a chave da equipe depois: execute "novaChaveEquipe".
+ * Como instalar (uma vez só, uns 3 minutos):
+ *  1. Abra sheets.new (cria uma planilha nova no Google).
+ *  2. Menu Extensões > Apps Script. Apague o que estiver lá e cole este arquivo inteiro. Clique no disquete (Salvar).
+ *  3. Botão azul Implantar > Nova implantação > engrenagem > App da Web.
+ *     Executar como: Eu · Quem pode acessar: Qualquer pessoa · Implantar · Autorizar acesso.
+ *     Copie o endereço que termina em /exec e mande para o Claude.
+ *  Pronto. Na primeira vez que abrir a aba Acessos no site da equipe, a senha que você criar vira a senha da equipe.
+ *  (Para trocar a senha da equipe depois: aqui no Apps Script, execute a função "novaChaveEquipe".)
  */
 
 const ABA = 'acessos';
@@ -129,8 +123,11 @@ function sair_(b) {
 
 /* ---------- equipe ---------- */
 function adm_(b) {
-  const k = PropertiesService.getScriptProperties().getProperty('ADMIN_KEY');
-  if (!k || String(b.chave || '') !== k) { const e = new Error('Chave da equipe inválida.'); e.publico = true; throw e; }
+  const props = PropertiesService.getScriptProperties();
+  let k = props.getProperty('ADMIN_KEY');
+  // primeira vez: a senha que a equipe digitar no site vira a senha da equipe
+  if (!k && String(b.chave || '').length >= 6) { props.setProperty('ADMIN_KEY', String(b.chave)); k = String(b.chave); }
+  if (!k || String(b.chave || '') !== k) { const e = new Error('Senha da equipe errada.'); e.publico = true; throw e; }
 }
 
 function pub_(r) {
