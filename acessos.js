@@ -182,7 +182,42 @@ html.trancado body>*:not(.acgate){visibility:hidden}
   async function decifrar(K, h) { try { const b = unhex(h); const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, K, b.slice(12)); return JSON.parse(new TextDecoder().decode(pt)) } catch (e) { return null } }
 
   function msgCliente(it, senha) {
-    return `Olá, ${it.nome.split(' ')[0]}! Seu acesso à área do cliente da Moreira Contabilidade está pronto.\n\nLink: ${LINK}\nEmpresa: ${it.empresa}\nUsuário: ${it.nome}\nSenha temporária: ${senha}\n\nNo primeiro acesso, você vai criar a sua própria senha.\nDúvidas? (94) 99119-8085`;
+    const p = it.nome.split(' ')[0];
+    return [
+      `Olá, ${p}! Tudo bem? 😊`,
+      ``,
+      `Aqui é da *Moreira Contabilidade*. Criamos o seu acesso ao *Radar Moreira*, a nossa área do cliente.`,
+      ``,
+      `No Radar você acompanha, em linguagem simples, as novidades de impostos e de Departamento Pessoal que afetam a sua empresa, os prazos de pagamento e de entrega de declarações, o dia do pagamento dos salários e os feriados da sua cidade.`,
+      ``,
+      `*Seus dados de acesso*`,
+      `🔗 Link: ${LINK}`,
+      `🏢 Empresa: ${it.empresa}`,
+      `👤 Usuário: ${it.nome}`,
+      `🔑 Senha temporária: ${senha}`,
+      ``,
+      `*Como funciona o primeiro acesso*`,
+      `1. Abra o link acima no celular ou no computador.`,
+      `2. Digite a empresa, o usuário e a senha temporária exatamente como estão aqui.`,
+      `3. Em seguida, o sistema pede para você criar a sua própria senha, com pelo menos 6 letras ou números. Anote em um lugar seguro.`,
+      `4. Pronto! Nas próximas vezes, o aparelho já lembra o seu acesso. Você só vai digitar a senha de novo se clicar em "Sair" ou trocar de celular.`,
+      ``,
+      `*Receba os avisos do Radar no celular*`,
+      `Com esse acesso você também pode receber uma notificação sempre que sair uma novidade importante ou um prazo estiver chegando:`,
+      `📱 *Android:* ao abrir o link, toque em "Baixar o aplicativo". O Radar Moreira vira um ícone na tela do celular. Depois toque em "Ativar avisos no celular" e permita as notificações.`,
+      `🍎 *iPhone:* abra o link no Safari, toque em Compartilhar (o quadrado com a seta) e depois em "Adicionar à Tela de Início". Abra o Radar pelo novo ícone e toque em "Ativar avisos no celular".`,
+      `💻 *Computador:* abra o link no navegador e, quando aparecer o pedido, clique em "Permitir" notificações.`,
+      ``,
+      `*Importante*`,
+      `• Este acesso é pessoal: não compartilhe a sua senha.`,
+      `• Outras pessoas da sua empresa só recebem acesso com a autorização do responsável pela empresa. Basta o responsável nos pedir pelo WhatsApp, informando o nome e o telefone de quem vai usar.`,
+      `• A senha temporária serve só para o primeiro acesso. Se esquecer a sua senha, é só nos chamar que geramos uma nova.`,
+      ``,
+      `Qualquer dúvida, fale com a nossa equipe no WhatsApp (94) 99119-8085.`,
+      ``,
+      `Atenciosamente,`,
+      `Equipe Moreira Contabilidade`
+    ].join('\n');
   }
   const dt = iso => { if (!iso) return ''; try { return new Date(iso).toLocaleDateString('pt-BR') } catch (e) { return '' } };
 
@@ -211,7 +246,7 @@ html.trancado body>*:not(.acgate){visibility:hidden}
       const n = { todos: L.length, at: L.filter(i => i.st === 'at').length, ag: L.filter(i => i.st === 'ag').length, bl: L.filter(i => i.st === 'bl').length };
       const q = norm(busca), lista = L.filter(i => (filtro === 'todos' || i.st === filtro) && (!q || norm(i.empresa + ' ' + i.nome).includes(q)));
       corpo.innerHTML = `<div class="acgrade"><div class="accard"><h3>Novo acesso</h3>
-        <p class="acexp">O sistema gera uma senha temporária. Passe para o cliente; ele cria a senha dele no primeiro acesso.</p>
+        <p class="acexp">O sistema gera uma senha temporária. Passe para o cliente; ele cria a senha dele no primeiro acesso. <b>Outros usuários da mesma empresa: só com autorização do responsável pela empresa.</b></p>
         <form class="acform" autocomplete="off">
           <label>Nome da empresa<input name="empresa" required maxlength="80" placeholder="Ex.: Mercadinho Bom Preço"></label>
           <label>Usuário (nome de quem vai acessar)<input name="nome" required maxlength="80" placeholder="Ex.: Maria Souza"></label>
