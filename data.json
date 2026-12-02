@@ -2300,6 +2300,37 @@
    "fonte_card": "eSocial · EC nº 141/2026",
    "cliente": false,
    "aguardando": true
+  },
+  {
+   "id": "2026-12-02-decreto-13194-cbs",
+   "setor": "fiscal",
+   "data": "2026-12-02",
+   "impacto": "alto",
+   "multa": false,
+   "cliente": false,
+   "aguardando": true,
+   "titulo": "Regulamento da CBS muda: novo prazo para nota de pagamento antecipado, brindes, doações e mais (Decreto nº 13.194/2026)",
+   "orgao": "Presidência da República · Ministério da Fazenda",
+   "quem": "Empresas que vão pagar a CBS a partir de 2027, inclusive as do Simples que optaram pelo regime regular (Simples híbrido)",
+   "resumo": "O Decreto nº 13.194, de 2 de dezembro de 2026, altera o regulamento da CBS (Decreto nº 12.955/2026). Principais mudanças: (1) Pagamento antecipado: a nota fiscal deve ser emitida em até 5 dias do recebimento, limitado ao 3º dia do período seguinte; fica dispensada se a entrega ocorrer em até 5 dias do pagamento; a data prevista de entrega na nota fica limitada a 90 dias. (2) Brindes: são bens ou serviços fora da atividade da empresa, dados de graça ao consumidor final com finalidade promocional, publicitária ou de estratégia comercial. (3) Doações: destacar a CBS na nota de doação não gera crédito para quem recebe. (4) Pagamento dos débitos: abatidos pela ordem de recepção no sistema, primeiro os mais antigos, dividindo o valor proporcionalmente entre principal e acréscimos. (5) Simples híbrido: quem recebeu ressarcimento de crédito de CBS ou de IBS no ano atual ou no anterior não pode sair do regime regular. (6) Nota com erro: passa a existir regra para substituir a nota depois da entrega, a ser detalhada pela Receita e pelo Comitê Gestor. (7) Assinatura eletrônica qualificada vira a regra, com exceções, como pessoa física e MEI. (8) Crédito presumido sobre estoque: exige memória de cálculo por item, guardada por pelo menos 5 anos. A maior parte vale desde 2/12/2026; as mudanças da Zona Franca de Manaus valem a partir de 1º/01/2027.",
+   "acao": "Revisar com o fornecedor do sistema a emissão de nota em pagamentos antecipados (sinal, adiantamento, pré-venda) para o prazo de 5 dias a partir de 2027. Quem distribui brindes ou faz doações deve conferir o enquadramento. Clientes no Simples híbrido: antes de pedir ressarcimento de crédito, falar com a Moreira, porque isso impede a volta ao Simples tradicional.",
+   "fonte_nome": "Planalto · Decreto nº 13.194/2026",
+   "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13194.htm",
+   "comunicado": "Prezado(a) cliente,\n\nSaiu hoje (2/12/2026) o Decreto nº 13.194, que ajusta as regras da CBS, o novo tributo federal que começa a ser cobrado em 2027. Os pontos que mais afetam o dia a dia:\n\n• Recebeu adiantamento ou sinal? A nota fiscal deverá ser emitida em até 5 dias. Se a entrega acontecer em até 5 dias do pagamento, basta a nota da entrega.\n• Brindes e doações ganharam regras mais claras.\n• Nota emitida com erro poderá ser substituída depois da entrega, conforme regras que a Receita ainda vai publicar.\n• Quem está no Simples híbrido e pedir ressarcimento de crédito não poderá voltar ao Simples tradicional naquele ano nem no seguinte.\n\nSe a sua empresa trabalha com adiantamentos, brindes ou doações, fale com a nossa equipe para ajustarmos os procedimentos antes de janeiro.\n\nAtenciosamente,",
+   "card_tema": "Reforma Tributária",
+   "card_titulo": "CBS: regulamento ajustado",
+   "card_destaque": "Decreto 13.194/2026",
+   "card_sub": "O governo ajustou as regras da CBS, que começa a ser cobrada em 2027.",
+   "card_pontos": [
+    "Adiantamento: nota em **até 5 dias** do recebimento",
+    "Entrega em até 5 dias do pagamento: **dispensa a nota do adiantamento**",
+    "**Brindes** e **doações** com regras mais claras",
+    "Nota com erro poderá ser **substituída** depois da entrega",
+    "Simples híbrido com ressarcimento: **não pode voltar** ao tradicional no ano"
+   ],
+   "card_acao": "Trabalha com sinal ou adiantamento? Ajuste a emissão de notas antes de janeiro.",
+   "fonte_card": "Planalto · Decreto nº 13.194/2026",
+   "card_quando": "Em vigor desde 02/12/2026"
   }
  ]
 }
