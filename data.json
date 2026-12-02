@@ -2330,7 +2330,92 @@
    ],
    "card_acao": "Trabalha com sinal ou adiantamento? Ajuste a emissão de notas antes de janeiro.",
    "fonte_card": "Planalto · Decreto nº 13.194/2026",
-   "card_quando": "Em vigor desde 02/12/2026"
+   "card_quando": "Em vigor desde 02/12/2026",
+   "secoes": [
+    {
+     "t": "1. Pagamento antecipado: nota em até 5 dias",
+     "p": [
+      "Quando a empresa recebe antes de entregar o produto ou o serviço (sinal, adiantamento, pré-venda, assinatura paga antes), a CBS já é devida no recebimento. O decreto agora diz **quando a nota desse recebimento deve ser emitida**."
+     ],
+     "lista": [
+      "A nota deve sair em **até 5 dias** depois do recebimento, e nunca depois do **3º dia do mês seguinte**",
+      "Se a entrega acontecer **em até 5 dias** depois do pagamento, **não precisa** emitir a nota do adiantamento: basta a nota da entrega",
+      "A data prevista de entrega informada na nota vale como data do fornecimento e pode ser de, no máximo, **90 dias** depois da emissão",
+      "Passa a ser permitido emitir a nota **antes** de receber o pagamento"
+     ],
+     "ex": "uma loja de móveis recebe um sinal no dia 10 e entrega o sofá no dia 30. A nota do sinal deve ser emitida até o dia 15. Se a entrega fosse no dia 13, bastaria a nota da entrega.",
+     "art": "Decreto nº 12.955/2026, art. 11, com a redação do Decreto nº 13.194/2026"
+    },
+    {
+     "t": "2. Brindes: o que conta como brinde",
+     "p": [
+      "Brinde é um bem ou serviço que **não faz parte da atividade da empresa** e é dado **de graça ao consumidor final**, com finalidade **promocional, publicitária ou de estratégia comercial**. A novidade é a menção expressa a essa finalidade."
+     ],
+     "ex": "uma oficina mecânica que dá canetas ou bonés com a sua marca aos clientes está dando brindes. Já um mercado que dá um pacote de arroz, que é produto que ele vende, não se enquadra na definição de brinde.",
+     "art": "Art. 5º"
+    },
+    {
+     "t": "3. Doações: destaque da CBS não gera crédito",
+     "p": [
+      "Se a empresa doar um bem e a nota trouxer a CBS destacada, isso **não muda** a situação de quem doou, que continua sendo tratado como consumidor final, e **não dá direito a crédito** para quem recebeu a doação."
+     ],
+     "ex": "uma padaria doa pães a uma instituição. Mesmo que a nota mostre a CBS, a instituição não pode usar esse valor como crédito.",
+     "art": "Art. 6º, § 6º"
+    },
+    {
+     "t": "4. Como os pagamentos abatem os débitos",
+     "p": [
+      "Os valores pagos abatem os débitos de CBS pela **ordem em que chegaram ao sistema** (horário de Brasília), começando pelos **mais antigos**. Se o pagamento quitar só parte de um débito vencido, o valor é dividido **proporcionalmente entre o imposto e os acréscimos** (multa e juros)."
+     ],
+     "ex": "se a empresa deve um valor vencido de 1.000 reais mais 100 de acréscimos e paga 550, o abatimento é proporcional: 500 no imposto e 50 nos acréscimos.",
+     "art": "Art. 26"
+    },
+    {
+     "t": "5. Ressarcimento de crédito",
+     "p": [
+      "Quem pediu a devolução em dinheiro de crédito de CBS (ressarcimento) pode **cancelar o pedido**. O saldo que sobrar pode ser usado, quando cabível, para pagar outros débitos (compensação)."
+     ],
+     "art": "Art. 39, § 2º"
+    },
+    {
+     "t": "6. Simples híbrido: atenção antes de pedir ressarcimento",
+     "p": [
+      "A empresa do Simples que paga CBS e IBS por fora (regime regular, o \"Simples híbrido\") **não pode voltar ao Simples tradicional** se recebeu ressarcimento de crédito de **CBS ou de IBS** no ano atual ou no ano anterior. Antes, a regra falava só da CBS."
+     ],
+     "ex": "uma empresa no Simples híbrido que receber ressarcimento de IBS em 2027 só poderá voltar ao Simples tradicional a partir de 2029.",
+     "art": "Art. 41, § 5º"
+    },
+    {
+     "t": "7. Nota com erro poderá ser substituída",
+     "p": [
+      "Foi criada uma regra para **substituir a nota fiscal emitida com erro, mesmo depois da entrega**. As situações em que isso será possível ainda vão ser definidas pela Receita Federal e pelo Comitê Gestor do IBS.",
+      "Se a nota corrigida **diminuir o imposto** e o cliente já tiver usado o crédito, a correção depende do **aceite do cliente**."
+     ],
+     "art": "Art. 61-A (novo)"
+    },
+    {
+     "t": "8. Assinatura eletrônica qualificada",
+     "p": [
+      "Para os documentos e declarações da CBS, a regra passa a ser a **assinatura eletrônica qualificada** (certificado digital ICP-Brasil). A assinatura **avançada** (por exemplo, a da conta gov.br nível prata ou ouro) continua aceita em alguns casos, como nas emissões feitas por **pessoa física e MEI** e em algumas interações com as prefeituras e os estados, como a declaração da nota de serviço."
+     ],
+     "art": "Art. 118"
+    },
+    {
+     "t": "9. Crédito presumido sobre o estoque de abertura",
+     "p": [
+      "Quem vai aproveitar o crédito presumido sobre o estoque existente na virada do sistema deve guardar uma **memória de cálculo item por item**, com os documentos que comprovam os valores, por **pelo menos 5 anos**. O prazo começa a contar do **primeiro mês em que o crédito for usado**."
+     ],
+     "ex": "inventário de dezembro de 2026 com a lista dos produtos, quantidades, valores e notas de compra de cada item.",
+     "art": "Art. 606, §§ 3º e 4º"
+    },
+    {
+     "t": "Quando passa a valer",
+     "p": [
+      "A maior parte das mudanças vale **desde 2 de dezembro de 2026**, data da publicação. As mudanças sobre a **Zona Franca de Manaus e as Áreas de Livre Comércio** valem a partir de **1º de janeiro de 2027**. Como a cobrança efetiva da CBS começa em 2027, é na virada do ano que as empresas vão sentir as mudanças."
+     ],
+     "art": "Decreto nº 13.194/2026, art. 3º"
+    }
+   ]
   }
  ]
 }

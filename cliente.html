@@ -548,6 +548,10 @@ html:not(.cliente) .hero{padding-bottom:22px}
 .cveq .cv-alerta{cursor:default}
 .cveq .capa-mapa{margin-top:4px}
 @media(min-width:760px){.cveq .capa-mapa{grid-template-columns:repeat(4,1fr)}}
+html.cliente .msec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+html.cliente .msec h3{margin:0 0 6px;font-size:17.5px;color:var(--navy)}html.cliente .msec p{margin:6px 0}html.cliente .msec ul{margin:6px 0;padding-left:20px}
+html.cliente .mex{background:#FFF8E6;border-left:4px solid #D9B54A;border-radius:8px;padding:9px 12px;margin:8px 0;font-size:15px}
+html.cliente .mart{font-size:13px;color:#5B6B80;margin:6px 0 0}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1D2E46">
@@ -1038,7 +1042,8 @@ function materia(i){const u=safeUrl(i.fonte_url);const fale='https://wa.me/'+WA+
   <div class="cacao2"><span>O que você precisa fazer</span>${esc(P(i.card_acao||i.acao))}</div>
   ${(i.card_pontos||[]).length?`<h2>O que muda para você</h2><ul class="cpts">${i.card_pontos.map(x=>`<li>${MoreiraHL(x)}</li>`).join('')}</ul>`:''}
   ${i.card_quando?`<h2>Quando</h2><p>${esc(P(i.card_quando))}</p>`:''}
-  ${i.comunicado?`<h2>Explicação completa</h2><div class="mtexto">${esc(i.comunicado).replace(/\n\n/g,'</p><p>').replace(/^/,'<p>').replace(/$/,'</p>').replace(/\n/g,'<br>')}</div>`:''}
+  ${(i.secoes||[]).length?`<h2>Entenda ponto a ponto</h2>${i.secoes.map(x=>`<section class="msec"><h3>${esc(x.t)}</h3>${(x.p||[]).map(t=>`<p>${MoreiraHL(t)}</p>`).join('')}${(x.lista||[]).length?`<ul>${x.lista.map(t=>`<li>${MoreiraHL(t)}</li>`).join('')}</ul>`:''}${x.ex?`<div class="mex"><b>Exemplo:</b> ${MoreiraHL(x.ex)}</div>`:''}${x.art?`<p class="mart">${esc(x.art)}</p>`:''}</section>`).join('')}`:''}
+  ${i.comunicado?`<h2>${(i.secoes||[]).length?'Mensagem para enviar ao cliente':'Explicação completa'}</h2><div class="mtexto">${esc(i.comunicado).replace(/\n\n/g,'</p><p>').replace(/^/,'<p>').replace(/$/,'</p>').replace(/\n/g,'<br>')}</div>`:''}
   <figure class="matimg"><img data-post="${esc(i.id)}" alt="Imagem da notícia para compartilhar"><button class="sm" data-dlpost="${esc(i.id)}">Baixar imagem</button></figure>
   <div class="cacts"><a class="btn cfale" href="${esc(fale)}" target="_blank" rel="noopener">Tirar dúvida com a Moreira</a><a class="btn cshare" href="${esc(waLink(waText(i)))}" target="_blank" rel="noopener">Compartilhar</a></div></article>`}
 function renderCapa(vis){const t=hoje();const MS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
