@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T10:51:52Z",
+ "gerado_em": "2026-12-02T19:51:54Z",
  "prazos": [
   {
    "data": "2026-11-30",
@@ -1540,7 +1540,7 @@
    "impacto": "medio",
    "titulo": "Programa de Conformidade da Reforma: proteção contra multas em dúvidas fundamentadas",
    "orgao": "Receita Federal, Ministério da Fazenda e CGIBS",
-   "resumo": "Receita e Comitê Gestor anunciaram o Programa Nacional de Conformidade Tributária para CBS e IBS. Contribuintes que não omitirem informações e seguirem boas práticas contábeis não serão penalizados em situações de dúvida fundamentada. Também foram anunciados o regulamento revisado (Regulamento 2.0) e normas conjuntas até o início de dezembro.",
+   "resumo": "Atualizado em 02/12/2026: o programa para 2027 foi regulamentado pelo Ato Conjunto RFB/CGIBS nº 9, de 1º/12/2026 (veja a notícia própria). Receita e Comitê Gestor anunciaram o Programa Nacional de Conformidade Tributária para CBS e IBS. Contribuintes que não omitirem informações e seguirem boas práticas contábeis não serão penalizados em situações de dúvida fundamentada. Também foram anunciados o regulamento revisado (Regulamento 2.0) e normas conjuntas até o início de dezembro.",
    "quem": "Todos os contribuintes de CBS e IBS",
    "acao": "Documentar as interpretações adotadas em cada cliente para se beneficiar da proteção.",
    "fonte_nome": "Ministério da Fazenda (gov.br)",
@@ -2649,6 +2649,140 @@
       "art": "art. 606",
       "antes": "**Não havia** exigência específica de guarda do cálculo.",
       "agora": "Cálculo **produto por produto**, guardado por **5 anos** desde o primeiro uso."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-02-ato-conjunto-9-conformidade",
+   "setor": "fiscal",
+   "data": "2026-12-02",
+   "impacto": "medio",
+   "multa": true,
+   "cliente": false,
+   "aguardando": true,
+   "titulo": "Programa de Conformidade 2027: sem multa por dúvida de interpretação na CBS e no IBS para quem agir de boa-fé (Ato Conjunto RFB/CGIBS nº 9/2026)",
+   "orgao": "Receita Federal · Comitê Gestor do IBS (CGIBS)",
+   "quem": "Todas as empresas que vão pagar CBS e IBS em 2027, inclusive as do Simples que optaram pelo regime regular (Simples híbrido)",
+   "resumo": "O Ato Conjunto RFB/CGIBS nº 9, de 1º de dezembro de 2026, publicado em 2/12/2026, regulamenta o Programa Nacional de Conformidade Tributária para 2027. Toda empresa sujeita à CBS e ao IBS entra no programa automaticamente, sem pedido, e só fica de fora quem declarar que não quer participar. Quem errar nas declarações e notas da CBS e do IBS por causa de uma dúvida real de interpretação, sem regra ou orientação oficial na época, não leva multa, desde que tenha agido de boa-fé, com interpretação fundamentada, sem esconder informações nem tentar pagar menos (art. 6º). Avisos do Fisco por cruzamento de dados não são fiscalização e a empresa ainda pode se corrigir sozinha, sem multa de ofício (art. 7º). Para continuar no programa é preciso responder aos avisos no prazo e corrigir as falhas apontadas (art. 4º). Vale até 31/12/2027 (art. 12).",
+   "acao": "Manter a contabilidade em dia e responder rápido a qualquer aviso da Receita ou do Comitê Gestor. Não ignorar comunicações no e-CAC/DTE. Se surgir dúvida sobre como tributar uma operação na CBS/IBS, registrar por escrito o critério adotado com a Moreira. Avaliar indicar a Moreira como contador responsável pela assistência técnica no programa.",
+   "fonte_nome": "CGIBS · Ato Conjunto RFB/CGIBS nº 9/2026",
+   "fonte_url": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+   "comunicado": "Prezado(a) cliente,\n\nA Receita Federal e o Comitê Gestor do IBS publicaram em 2 de dezembro de 2026 o Ato Conjunto nº 9. Ele cria regras de proteção para 2027, o primeiro ano em que a CBS (o novo imposto federal que substitui o PIS e a Cofins) e o IBS (o novo imposto que vai substituir o ICMS e o ISS) passam a ser cobrados. A ideia é simples: quem age com honestidade e erra porque a regra ainda não estava clara não deve ser multado.\n\n1) Sua empresa já está dentro, sem pedir nada\nToda empresa que paga CBS e IBS entra automaticamente no programa. Não é preciso fazer cadastro. Só fica de fora quem disser que não quer participar.\n\n2) Dúvida real não gera multa\nSe a lei não explicava como fazer e não havia orientação oficial, e a sua empresa escolheu um caminho bem fundamentado, ela não leva multa nas declarações e notas da CBS e do IBS. Mas é preciso cumprir tudo: não esconder vendas ou informações, não tentar pagar menos de propósito e não atrapalhar o Fisco a enxergar a operação.\nExemplo: a sua oficina vende peça e serviço no mesmo orçamento e não existe regra clara sobre como separar na nota. Se a Moreira adotar um critério técnico e registrar por escrito, e depois o governo decidir de outro jeito, a empresa não é multada pelo que fez antes.\n\n3) Aviso da Receita não é fiscalização\nSe a Receita ou o Comitê Gestor mandar um aviso porque cruzou dados e achou diferença, isso não é o começo de uma fiscalização. A empresa ainda pode corrigir por conta própria.\n\n4) Para continuar protegido, responda no prazo\nA proteção vale para quem age de boa-fé, responde aos avisos dentro do prazo e corrige as falhas apontadas. Quem ignora os avisos pode perder a proteção e ficar sujeito às multas normais.\n\n5) O contador pode acompanhar junto\nA empresa pode indicar o seu contador para receber os avisos e ajudar nas correções. Isso não passa para o contador a responsabilidade pelo imposto.\n\nO que fazer agora\n• Fique atento às mensagens da Receita (e-CAC) e nos repasse qualquer aviso no mesmo dia.\n• Mantenha as notas e o movimento em dia com a nossa equipe.\n• Se tiver uma operação diferente do comum, fale com a gente antes de emitir a nota.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+   "card_tema": "Reforma Tributária",
+   "card_titulo": "Conformidade 2027",
+   "card_destaque": "Ato Conjunto nº 9/2026",
+   "card_sub": "Em 2027, quem errar na CBS ou no IBS por dúvida real de interpretação e agir de boa-fé não leva multa. A empresa entra no programa automaticamente, mas precisa responder aos avisos do Fisco.",
+   "card_pontos": [
+    "Entrada automática no programa, sem pedido",
+    "Dúvida real e bem fundamentada: sem multa nas declarações",
+    "Aviso por cruzamento de dados não é fiscalização",
+    "É preciso responder aos avisos e corrigir no prazo",
+    "Proteção vale até **31/12/2027**"
+   ],
+   "card_quando": "Em vigor desde 02/12/2026, com efeitos até 31/12/2027",
+   "card_acao": "Repasse à Moreira, no mesmo dia, qualquer aviso da Receita ou do Comitê Gestor.",
+   "fonte_card": "CGIBS · Ato Conjunto RFB/CGIBS nº 9/2026",
+   "secoes": [
+    {
+     "t": "1. Entrada automática no programa",
+     "p": [
+      "Toda empresa que paga **CBS** e **IBS** entra no Programa Nacional de Conformidade Tributária **sem precisar pedir**. Só fica de fora quem declarar que não quer participar."
+     ],
+     "art": "art. 3º do Ato Conjunto RFB/CGIBS nº 9/2026"
+    },
+    {
+     "t": "2. Dúvida real de interpretação: sem multa",
+     "p": [
+      "Não há multa nas declarações e notas da CBS e do IBS quando a empresa erra por uma dúvida real e escolheu uma interpretação razoável e bem fundamentada.",
+      "Todas as condições abaixo precisam estar presentes ao mesmo tempo."
+     ],
+     "lista": [
+      "Não havia regra nem orientação oficial sobre o tema na época",
+      "A interpretação tem **fundamento técnico**",
+      "Não houve intenção de esconder informação ou pagar menos",
+      "Não houve omissão de vendas, operações ou dados importantes",
+      "A conduta não impediu o Fisco de enxergar a operação"
+     ],
+     "ex": "Uma loja vende produto com montagem incluída e a lei não diz como separar os valores. A Moreira adota um critério técnico e registra. Se depois o governo decidir de outro jeito, o que foi feito antes continua valendo, sem multa.",
+     "art": "art. 6º e §§ 1º e 2º"
+    },
+    {
+     "t": "3. Aviso por cruzamento de dados não é fiscalização",
+     "p": [
+      "Avisos de monitoramento ou cruzamento de dados **não são início de fiscalização** e não tiram da empresa o direito de se corrigir sozinha."
+     ],
+     "art": "art. 7º"
+    },
+    {
+     "t": "4. Como continuar protegido",
+     "p": [
+      "Para continuar no programa, a empresa precisa agir com transparência, **responder aos avisos no prazo** e **corrigir as falhas** dentro do prazo que o Fisco informar."
+     ],
+     "art": "art. 4º"
+    },
+    {
+     "t": "5. Pedido formal sobre a dúvida (manifestação técnica)",
+     "p": [
+      "A dúvida pode ser levada ao Fisco por entidades do setor, pelo Conselho Federal de Contabilidade ou pela própria empresa, descrevendo a operação, a regra em dúvida e a interpretação adotada. Pedidos com dados errados, incompletos ou só para ganhar tempo são recusados."
+     ],
+     "art": "art. 8º"
+    },
+    {
+     "t": "6. Contador acompanhando",
+     "p": [
+      "A empresa pode indicar um contador registrado no CRC, com a concordância dele, para receber avisos e ajudar na correção. A responsabilidade pelo imposto **continua sendo da empresa**."
+     ],
+     "art": "arts. 10 e 11"
+    },
+    {
+     "t": "7. Quando passa a valer",
+     "p": [
+      "Em vigor desde a publicação, em **02/12/2026**, com efeitos até **31/12/2027**, inclusive para pedidos de manifestação técnica feitos até essa data."
+     ],
+     "art": "arts. 12 e 13"
+    }
+   ],
+   "quadro": {
+    "titulo": "Ato Conjunto nº 9/2026",
+    "sub": "Programa de Conformidade: 2026 x 2027",
+    "por_parte": 5,
+    "linhas": [
+     {
+      "tema": "Período",
+      "art": "art. 12",
+      "antes": "Ato Conjunto nº 5/2026 cobria o **ano de 2026**",
+      "agora": "Novo programa vale **até 31/12/2027**"
+     },
+     {
+      "tema": "Quem entra",
+      "art": "art. 3º",
+      "antes": "Quem cumprisse as obrigações de CBS/IBS ou fosse melhorando a emissão das notas",
+      "agora": "Todas as empresas da CBS/IBS, **automaticamente**, salvo quem recusar"
+     },
+     {
+      "tema": "Dúvida de interpretação",
+      "art": "art. 6º",
+      "antes": "Não havia regra sobre isso",
+      "agora": "**Sem multa** nas declarações se a dúvida for real e a interpretação fundamentada"
+     },
+     {
+      "tema": "Prazo para corrigir",
+      "art": "art. 4º",
+      "antes": "Corrigir falhas avisadas até **31/12/2026**",
+      "agora": "Corrigir no **prazo indicado** em cada aviso"
+     },
+     {
+      "tema": "Pedido formal de dúvida",
+      "art": "art. 8º",
+      "antes": "Não havia regra sobre isso",
+      "agora": "**Manifestação técnica** por entidades, CFC ou a própria empresa"
+     },
+     {
+      "tema": "Contador",
+      "art": "arts. 10-11",
+      "antes": "Indicar contador era exigido para quem não cumpria tudo",
+      "agora": "Indicação **opcional**, com concordância do contador"
      }
     ]
    }
