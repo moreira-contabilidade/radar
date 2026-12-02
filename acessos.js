@@ -167,14 +167,25 @@ html.trancado body>*:not(.acgate){visibility:hidden}
     };
   }
 
+  // prévia aberta pela equipe dentro do site da equipe (iframe do mesmo endereço): não pede senha
+  function previaEquipe() {
+    if (!/[?&]previa=1/.test(location.search) || window.parent === window) return false;
+    try { return window.parent.location.origin === location.origin && !/cliente/.test(window.parent.location.pathname) } catch (e) { return false }
+  }
+
   async function iniciarCliente() {
+    if (previaEquipe()) return;
     H.classList.add('trancado');
+    const s = sess();
     let C;
-    try { C = contas(await ler()).C } catch (e) { await pronto(); const s = sess(); abrir(); if (s && s.id) botaoSair(s); return } // sem internet: não tranca
+    try { C = contas(await ler()).C }
+    catch (e) {                                              // sem internet: só entra quem já criou a senha neste aparelho
+      await pronto();
+      if (s && s.id) { abrir(); botaoSair(s); return }
+      return telaLogin('Sem conexão com a internet. Conecte-se e tente de novo.');
+    }
     await pronto();
     const ativos = Object.values(C).filter(c => c.atual && c.info && c.info.on);
-    if (!ativos.length) { abrir(); return }                  // nenhum acesso criado ainda: página aberta
-    const s = sess();
     if (s && s.id && ativos.some(c => c.atual.id === s.id && c.atual.tipo === 'd')) { abrir(); botaoSair(s); return }
     telaLogin(s && s.id ? 'Sua senha mudou ou o acesso foi bloqueado. Entre de novo ou fale com a Moreira.' : '');
   }
