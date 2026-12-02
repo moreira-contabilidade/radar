@@ -22,7 +22,7 @@
 const ABA = 'acessos';
 const COLS = ['id', 'empresa', 'nome', 'empresa_n', 'nome_n', 'whatsapp', 'hash', 'sal', 'trocar', 'ativo',
   'criado_em', 'ultimo_acesso', 'token_hash', 'token_exp', 'falhas', 'bloqueio_ate'];
-const SESSAO_DIAS = 60;
+const SESSAO_DIAS = 0;   // 0 = o cliente continua conectado até clicar em Sair (ou a equipe bloquear / gerar nova senha)
 const MAX_FALHAS = 5;
 const BLOQUEIO_MIN = 15;
 
@@ -89,7 +89,7 @@ function login_(b) {
     return erroPadrao;
   }
   const token = aleatorio_(40);
-  salvar_(t, r, { falhas: 0, bloqueio_ate: '', token_hash: hash_(token, 'tk'), token_exp: agora + SESSAO_DIAS * 864e5, ultimo_acesso: new Date().toISOString() });
+  salvar_(t, r, { falhas: 0, bloqueio_ate: '', token_hash: hash_(token, 'tk'), token_exp: SESSAO_DIAS ? agora + SESSAO_DIAS * 864e5 : '', ultimo_acesso: new Date().toISOString() });
   return { ok: true, token: token, trocar: sim_(r.trocar), empresa: r.empresa, nome: r.nome };
 }
 
@@ -97,7 +97,7 @@ function porToken_(t, token) {
   if (!token) return null;
   const h = hash_(String(token), 'tk');
   const r = t.linhas.find(x => x.token_hash === h);
-  if (!r || Number(r.token_exp) < Date.now() || !sim_(r.ativo)) return null;
+  if (!r || (r.token_exp && Number(r.token_exp) < Date.now()) || !sim_(r.ativo)) return null;
   return r;
 }
 
