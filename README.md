@@ -4,8 +4,8 @@ Site: https://moreira-contabilidade.github.io/radar
 
 Atualizações da Reforma Tributária e do setor fiscal, somente de fontes oficiais, com comunicados e posts no padrão Moreira. Os dados ficam em `data.json` e são atualizados diariamente.
 
-## Acessos dos clientes (senha na página do cliente)
+## Acessos dos clientes (senha só na página do cliente)
 
-- O cadastro é feito pela equipe na página **Acessos dos Clientes** do Claude (https://claude.ai/artifact/Jg7FU9u5sKCyZNRibk4eFw): empresa, usuário e senha gerada na hora.
-- A tarefa agendada "Radar · liberar acessos dos clientes" roda a cada hora: lê o cadastro e roda `scripts/sincronizar_acessos.py`, que grava `acessos.json` (só códigos embaralhados: SHA-256 de empresa+usuário e PBKDF2 da senha).
-- `acessos.js` mostra a tela de entrada da página do cliente. Enquanto `acessos.json` não tiver nenhum usuário, a página continua aberta.
+- No site da equipe, aba **🔑 Acessos**: cadastro com empresa, usuário e WhatsApp. O sistema gera uma senha temporária e o cliente cria a própria senha no primeiro acesso.
+- Os registros ficam no mesmo armazenamento do quadradinho "Cliente vê esta notícia" (endereço em `vis-config.json`), sem senhas em texto aberto (PBKDF2) e com os dados do cliente cifrados.
+- `acessos.js` faz a tela de entrada da página do cliente. Enquanto não houver nenhum acesso, a página continua aberta. O site da equipe não pede senha.
