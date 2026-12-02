@@ -1,7 +1,7 @@
 /* Radar Moreira · acessos dos clientes (empresa, usuário e senha)
    Usa o mesmo armazenamento do quadradinho "Cliente vê esta notícia" (endereço em vis-config.json).
    Registros (nada em texto aberto):
-     ai-<conta>-<dados cifrados>          empresa, usuário e WhatsApp (cifrados, para não ficarem legíveis)
+     ai-<conta>-<parte>-<dados cifrados>  empresa, usuário e WhatsApp (cifrados, em partes curtas)
      ac-<conta>-<t|d>-<chave>-<sal>-<h>   credencial: t = senha temporária, d = senha definitiva do cliente
    cliente:true = ativo; cliente:false = desativado. Vale o registro mais recente de cada conta. */
 (function () {
@@ -40,7 +40,11 @@
   function gravar(id, val) {
     const p = fila.then(async () => {
       await cfg; const r = await fetch(URL_API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ id, cliente: val }) });
-      if (!r.ok) throw new Error('rede'); const j = await r.json(); if (!j || !j.itens || !j.itens[id] || j.itens[id].cliente !== val) throw new Error('rede'); return j.itens;
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const txt = await r.text(); let j = null; try { j = JSON.parse(txt) } catch (e) { throw new Error('resposta: ' + txt.slice(0, 120)) }
+      if (!j || !j.itens) throw new Error('resposta: ' + txt.slice(0, 120));
+      if (!j.itens[id] || j.itens[id].cliente !== val) throw new Error('não gravou (' + id.length + ' car.) ' + (j.erro || j.error || '') + ' ' + txt.slice(0, 80));
+      return j.itens;
     });
     fila = p.catch(() => {}); return p;
   }
@@ -50,10 +54,12 @@
     for (const [id, v] of Object.entries(itens)) {
       const em = (v && v.em) || '', on = !!(v && v.cliente);
       let m;
-      if ((m = id.match(/^ai-([0-9a-f]{6})-([0-9a-f]+)$/))) { const c = C[m[1]] ||= { aid: m[1], cred: [] }; if (!c.info || em > c.info.em) c.info = { id, dado: m[2], on, em } }
+      if ((m = id.match(/^ai-([0-9a-f]{6})-([0-9]{2})-([0-9a-f]+)$/))) { const c = C[m[1]] ||= { aid: m[1], cred: [] }; (c.partes ||= []).push({ id, n: +m[2], dado: m[3], on, em }) }
       else if ((m = id.match(/^ac-([0-9a-f]{6})-([td])-([0-9a-f]{16})-([0-9a-f]{8})-([0-9a-f]{24})$/))) { const c = C[m[1]] ||= { aid: m[1], cred: [] }; c.cred.push({ id, tipo: m[2], k: m[3], s: m[4], h: m[5], on, em }) }
     }
-    for (const c of Object.values(C)) { const at = c.cred.filter(x => x.on).sort((a, b) => b.em.localeCompare(a.em)); c.atual = at[0] || null; c.velhas = at.slice(1) }
+    for (const c of Object.values(C)) {
+      if (c.partes) { const p = c.partes.sort((a, b) => a.n - b.n); c.info = { ids: p.map(x => x.id), dado: p.map(x => x.dado).join(''), on: p.every(x => x.on), em: p[0].em } }
+      const at = c.cred.filter(x => x.on).sort((a, b) => b.em.localeCompare(a.em)); c.atual = at[0] || null; c.velhas = at.slice(1) }
     return { C };
   }
 
@@ -275,10 +281,11 @@ html.trancado body>*:not(.acgate){visibility:hidden}
         const b = f.querySelector('button'); b.disabled = true; b.textContent = 'Criando...';
         try {
           const aid = rnd(3), senha = gerarSenha(), k = await chaveDe(empresa, nome);
-          await gravar(`ai-${aid}-${await cifrar(K, [empresa, nome, whats])}`, true);
+          const dado = await cifrar(K, [empresa, nome, whats]); const partes = dado.match(/.{1,40}/g);
+          for (let i = 0; i < partes.length; i++) await gravar(`ai-${aid}-${String(i).padStart(2, '0')}-${partes[i]}`, true);
           await gravar(await credencial(aid, 't', k, senha), true);
           ultimo = { empresa, nome, whats, senha }; await carregar();
-        } catch (x) { erro = 'Não foi possível salvar agora. Tente de novo.'; desenhar() }
+        } catch (x) { erro = 'Não foi possível salvar agora. Tente de novo. (detalhe: ' + (x && x.message || x) + ')'; desenhar() }
       };
       corpo.querySelectorAll('.ackpi').forEach(x => x.onclick = () => { filtro = x.dataset.f; desenhar() });
       const bu = corpo.querySelector('.acbusca'); bu.oninput = () => { busca = bu.value; const p = bu.selectionStart; desenhar(); const y = corpo.querySelector('.acbusca'); y.focus(); y.setSelectionRange(p, p) };
@@ -291,7 +298,7 @@ html.trancado body>*:not(.acgate){visibility:hidden}
         b.disabled = true;
         try {
           const vivas = it.c.cred.filter(x => x.on);
-          if (a === 'del') { for (const x of vivas) await gravar(x.id, false); await gravar(it.c.info.id, false) }
+          if (a === 'del') { for (const x of vivas) await gravar(x.id, false); for (const x of it.c.info.ids) await gravar(x, false) }
           else if (a === 'ativo') {
             if (it.st === 'bl') { const ult = it.c.cred.sort((p, q) => q.em.localeCompare(p.em))[0]; if (ult) await gravar(ult.id, true) }
             else for (const x of vivas) await gravar(x.id, false);
@@ -302,7 +309,7 @@ html.trancado body>*:not(.acgate){visibility:hidden}
             ultimo = { empresa: it.empresa, nome: it.nome, whats: it.whats, senha };
           }
           await carregar();
-        } catch (x) { erro = 'Não foi possível salvar agora. Tente de novo.'; desenhar() }
+        } catch (x) { erro = 'Não foi possível salvar agora. Tente de novo. (detalhe: ' + (x && x.message || x) + ')'; desenhar() }
       });
     }
     carregar();
