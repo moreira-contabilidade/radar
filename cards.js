@@ -92,12 +92,12 @@ function quadro(cv,i,part){
   x.font=`500 30px ${F}`;x.fillStyle='rgba(255,255,255,.88)';text(x,q.sub||'O que mudou, explicado de forma simples',M,248,tw-230,36,1);
   if(tot>1){const lab=`Parte ${part} de ${tot}`;x.font=`800 26px ${F}`;const lw=x.measureText(lab).width+48;x.fillStyle=C.ouro;rr(x,W-M-lw,222,lw,48,24);x.fill();x.fillStyle=C.a950;x.fillText(lab,W-M-lw+24,255)}
   const c1=212,c2=Math.round((tw-c1)*.46),c3=tw-c1-c2,X1=M,X2=M+c1,X3=M+c1+c2,top=hh+34,bottom=H-128-34,hy=60;
-  const hdr=[[X1,c1,C.a700,'Tema'],[X2,c2,C.c500,'Como era'],[X3,c3,C.ouro,'Como fica agora']];
+  const hdr=[[X1,c1,C.a700,q.col_tema||'Tema'],[X2,c2,C.c500,q.col_antes||'Como era'],[X3,c3,C.ouro,q.col_agora||'Como fica agora']];
   hdr.forEach(([X,w,col,t],n)=>{x.fillStyle=col;rr(x,X+(n?4:0),top,w-(n?4:0),hy,n===0?[16,0,0,16]:n===2?[0,16,16,0]:0);x.fill();x.fillStyle=n===2?C.a950:C.branco;x.font=`800 25px ${F}`;x.textAlign='center';x.fillText(t,X+w/2+(n?2:0),top+39);x.textAlign='left'});
   const pad=18,gap=12;
   const lay=s=>{const fs=Math.round(23*s),lh=Math.round(fs*1.3),tfs=Math.round(24*s);const fN=`400 ${fs}px ${F}`,fB=`700 ${fs}px ${F}`;
-    return rows.map(r=>{x.font=`800 ${tfs}px ${F}`;const tl=lines(x,r.tema,c1-2*pad);const a=rlines(x,r.antes,c2-2*pad-4,fN,fB),b=rlines(x,r.agora,c3-2*pad-4,fN,`800 ${fs}px ${F}`);
-      const h=Math.max(tl.length*tfs*1.18+(r.art?28*s:0),a.length*lh,b.length*lh)+2*pad;return {r,tl,a,b,h,fs,lh,tfs,fN,fB}})};
+    return rows.map(r=>{let tf=tfs;x.font=`800 ${tf}px ${F}`;while(tf>16&&plain(r.tema).split(/\s+/).some(w=>x.measureText(w).width>c1-2*pad)){tf--;x.font=`800 ${tf}px ${F}`}const tl=lines(x,r.tema,c1-2*pad);const a=rlines(x,r.antes,c2-2*pad-4,fN,fB),b=rlines(x,r.agora,c3-2*pad-4,fN,`800 ${fs}px ${F}`);
+      const h=Math.max(tl.length*tf*1.18+(r.art?28*s:0),a.length*lh,b.length*lh)+2*pad;return {r,tl,a,b,h,fs,lh,tfs:tf,fN,fB}})};
   let s=1.12,R=lay(s);const avail=bottom-(top+hy+gap);while(s>.72&&R.reduce((t,o)=>t+o.h+gap,0)>avail){s-=.02;R=lay(s)}
   let y=top+hy+gap;R.forEach((o,n)=>{
     x.save();x.shadowColor='rgba(10,16,26,.08)';x.shadowBlur=12;x.shadowOffsetY=4;x.fillStyle='#fff';rr(x,X1,y,tw,o.h,16);x.fill();x.restore();

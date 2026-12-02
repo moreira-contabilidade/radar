@@ -2136,7 +2136,7 @@
    "acao": "Conferir no Portal do Simples quais clientes optaram pelo regime regular do IBS e da CBS. Para quem não quiser manter o híbrido, registrar a desistência até 18/12/2026 (20/12 cai num domingo). Quem não optou continua no Simples tradicional, sem precisar fazer nada.",
    "fonte_nome": "Receita Federal (gov.br) e Manual do Portal do Simples Nacional",
    "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade",
-   "comunicado": "Prezado(a) cliente,\n\nCom a Reforma Tributária, a partir de 2027 a empresa do Simples Nacional pode pagar os novos tributos IBS e CBS de duas formas:\n\n• Simples tradicional: tudo continua na mesma guia (DAS), como hoje.\n• Simples híbrido: a empresa continua no Simples, mas paga IBS e CBS em separado, fora do DAS. Isso pode interessar a quem vende para outras empresas, porque o comprador aproveita mais crédito, mas aumenta o controle e as obrigações.\n\nO prazo para aderir ao híbrido no 1º semestre de 2027 terminou em 30/10/2026. Quem aderiu e quer desistir pode cancelar até 20/12/2026. Recomendamos decidir até sexta-feira, 18/12. O cancelamento é definitivo para o período.\n\nSe você não fez a opção, continua no Simples tradicional e não precisa fazer nada. Uma nova janela abre em março de 2027, para valer no 2º semestre.\n\nEm caso de dúvida, fale com a nossa equipe.\n\nAtenciosamente,",
+   "comunicado": "Prezado(a) cliente,\n\nA partir de 2027 começam a ser cobrados os novos impostos da Reforma Tributária: a CBS (federal, que substitui o PIS e a Cofins) e o IBS (de estado e município). A empresa do Simples Nacional pode escolher entre duas formas de pagá-los. Explicamos abaixo, de forma simples.\n\n1) Simples tradicional: tudo na mesma guia\nÉ o Simples como você já conhece. A CBS e o IBS entram na mesma guia mensal (DAS), junto com os outros impostos. Quem não fez nenhuma opção já está aqui e não precisa fazer nada.\n\n2) Simples híbrido: a empresa continua no Simples, mas paga a CBS e o IBS por fora\nOs demais impostos continuam no DAS. A CBS e o IBS passam a ser calculados e pagos separadamente, como nas empresas maiores.\n\n3) Quando o híbrido pode valer a pena\nPara quem vende para outras empresas. O seu cliente aproveita mais crédito de imposto ao comprar de você, e a sua empresa pode descontar o imposto pago nas compras.\nExemplo: uma distribuidora que vende para mercados pode ficar mais competitiva no híbrido.\n\n4) O que pesa contra\nDá mais trabalho: exige controle das notas, dos créditos e um cálculo separado todo mês.\n\n5) Prazos\n• A adesão para janeiro a junho de 2027 terminou em 30/10/2026.\n• Quem aderiu e quer voltar ao tradicional pode desistir até 20/12/2026. Como cai num domingo, recomendamos decidir até sexta, 18/12. A desistência não tem volta para esse período.\n• Uma nova chance de escolha abre em março de 2027, para valer a partir de julho.\n\nO que fazer agora\n• Se você não fez a opção, não precisa fazer nada: continua no Simples tradicional.\n• Se você optou pelo híbrido e está em dúvida, fale com a gente até 18/12 para analisarmos os números.\n• Se pensa em mudar em 2027, converse com a Moreira antes de março.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
    "card_tema": "Simples Nacional",
    "card_titulo": "Simples híbrido",
    "card_destaque": "desistência até 20/12",
@@ -2150,7 +2150,99 @@
    ],
    "card_acao": "Optou pelo híbrido e quer voltar ao tradicional? Fale com a Moreira até 18/12.",
    "fonte_card": "Receita Federal · Resolução CGSN nº 194/2026",
-   "card_quando": "Desistência até 20/12/2026"
+   "card_quando": "Desistência até 20/12/2026",
+   "quadro": {
+    "titulo": "Simples tradicional × híbrido",
+    "sub": "Como pagar IBS e CBS a partir de 2027",
+    "por_parte": 7,
+    "col_antes": "Simples tradicional",
+    "col_agora": "Simples híbrido",
+    "linhas": [
+     {
+      "tema": "IBS e CBS",
+      "antes": "Pagos **na guia única** do Simples (DAS), junto com os outros impostos.",
+      "agora": "Pagos **fora do DAS**, em cálculo separado."
+     },
+     {
+      "tema": "Demais impostos",
+      "antes": "Continuam no DAS, **como hoje**.",
+      "agora": "Também continuam no DAS. A empresa **segue no Simples**."
+     },
+     {
+      "tema": "Crédito para quem compra",
+      "antes": "Quem compra de você aproveita **crédito menor**.",
+      "agora": "Quem compra de você aproveita **crédito maior**."
+     },
+     {
+      "tema": "Crédito nas suas compras",
+      "antes": "A empresa **não desconta** o imposto das compras.",
+      "agora": "A empresa **pode descontar** o imposto pago nas compras."
+     },
+     {
+      "tema": "Controle e obrigações",
+      "antes": "Rotina **parecida com a atual**.",
+      "agora": "**Mais controle**: notas, créditos e cálculo mensal."
+     },
+     {
+      "tema": "Como entrar",
+      "antes": "**Automático.** Quem não fez nada está aqui.",
+      "agora": "Opção em **setembro ou março**, no Portal do Simples."
+     },
+     {
+      "tema": "Desistir (1º sem./2027)",
+      "antes": "Não se aplica.",
+      "agora": "De **03/11 a 20/12/2026**, sem volta no período."
+     }
+    ]
+   },
+   "secoes": [
+    {
+     "t": "1. O que é o Simples tradicional",
+     "p": [
+      "É o Simples como você conhece: **uma guia só (DAS)** por mês. A partir de 2027, os novos impostos da Reforma (a **CBS**, federal, e o **IBS**, de estado e município) também entram nessa mesma guia.",
+      "Quem não fez nenhuma opção já está no Simples tradicional e **não precisa fazer nada**."
+     ]
+    },
+    {
+     "t": "2. O que é o Simples híbrido",
+     "p": [
+      "A empresa **continua no Simples** para os outros impostos, mas a CBS e o IBS passam a ser calculados e pagos **fora do DAS**, como fazem as empresas maiores. O nome oficial é \"regime regular do IBS e da CBS\"."
+     ]
+    },
+    {
+     "t": "3. Por que alguém escolheria o híbrido",
+     "p": [
+      "Quem vende para **outras empresas** pode ganhar com isso: o cliente que compra de você aproveita **mais crédito** de imposto, o que deixa o seu preço mais competitivo. Além disso, a sua empresa pode **descontar** o imposto pago nas compras."
+     ],
+     "lista": [
+      "Costuma interessar a quem vende para empresas e tem muitas compras com nota",
+      "Para quem vende ao consumidor final, o tradicional costuma ser mais simples"
+     ],
+     "ex": "uma distribuidora que vende para mercados pode ganhar clientes no híbrido, porque o mercado aproveita mais crédito ao comprar dela."
+    },
+    {
+     "t": "4. O que pesa contra",
+     "p": [
+      "O híbrido dá **mais trabalho**: exige controle das notas de compra e de venda, dos créditos e um cálculo separado todo mês. Por isso, a escolha deve ser feita com a contabilidade, olhando os números da empresa."
+     ]
+    },
+    {
+     "t": "5. Os prazos",
+     "lista": [
+      "**Adesão** para janeiro a junho de 2027: de 01/09 a **30/10/2026** (já encerrada)",
+      "**Desistência**: de 03/11 a **20/12/2026**, no Portal do Simples Nacional. Como 20/12 cai num domingo, faça até **sexta, 18/12**",
+      "O cancelamento é **definitivo** para o período: não dá para voltar atrás",
+      "**Nova janela**: março de 2027, para valer a partir de julho"
+     ],
+     "art": "Receita Federal · Resolução CGSN nº 194/2026 · Manual do Portal do Simples Nacional"
+    },
+    {
+     "t": "Quem não pode",
+     "p": [
+      "O **MEI** não tem essa opção."
+     ]
+    }
+   ]
   },
   {
    "id": "2026-11-09-decreto-13159-combustiveis",
@@ -2227,7 +2319,7 @@
    "acao": "Se você trabalha como autônomo ou presta serviço pelo CPF (por exemplo, médico, dentista, advogado, engenheiro, consultor) e fatura mais de R$ 40,5 mil por ano, fale com a Moreira até dezembro para avaliar se precisa do CNPJ técnico ou se compensa abrir uma empresa. Assalariados, aposentados sem atividade própria e quem já é MEI não precisam fazer nada.",
    "fonte_nome": "Agência Brasil, Receita Federal e Comitê Gestor do IBS (gov.br)",
    "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-06/cnpj-de-autonomos-prestadores-e-produtores-rurais-e-adiado-para-2027/",
-   "comunicado": "Prezado(a) cliente,\n\nCom a Reforma Tributária, a partir de 1º de janeiro de 2027 a pessoa física que vende ou presta serviço com frequência e precisa emitir nota fiscal vai precisar de um CNPJ, chamado de \"CNPJ técnico\".\n\n• Ele NÃO transforma você em empresa: é só um cadastro para os novos tributos (IBS e CBS).\n• Quem fatura até R$ 40,5 mil por ano está dispensado até o fim de 2028.\n• Produtor rural pessoa física e caminhoneiro autônomo que não são contribuintes do IBS e da CBS também estão dispensados até 31/12/2028.\n• Quem já é MEI continua com o mesmo CNPJ.\n\nSe você trabalha pelo CPF como autônomo ou profissional liberal, fale com a gente ainda em dezembro: vamos verificar se você precisa do CNPJ técnico ou se vale mais a pena abrir uma empresa.\n\nAtenciosamente,",
+   "comunicado": "Prezado(a) cliente,\n\nCom a Reforma Tributária, a partir de 1º de janeiro de 2027 a pessoa física que vende ou presta serviço com frequência passa a pagar os novos impostos sobre o consumo: a CBS (federal, que substitui o PIS e a Cofins) e o IBS (de estado e município). Para emitir nota nesse novo sistema, ela vai precisar de um número de CNPJ, que o mercado está chamando de \"CNPJ técnico\".\n\n1) Você não vira empresa\nO CNPJ técnico é só um cadastro para a CBS e o IBS. Você continua sendo pessoa física, inclusive no Imposto de Renda.\n\n2) Quem vai precisar\nAutônomos e profissionais liberais que trabalham pelo CPF e emitem nota com frequência, como médicos, dentistas, advogados, engenheiros e consultores, quando forem contribuintes da CBS e do IBS.\nExemplo: um engenheiro que atende clientes pelo CPF e fatura bem acima de R$ 40,5 mil por ano deve se preparar para ter o CNPJ técnico.\n\n3) Quem está dispensado até 31/12/2028\n• Quem fatura até R$ 40,5 mil por ano (nanoempreendedor).\n• Produtor rural pessoa física e caminhoneiro autônomo que não são contribuintes da CBS e do IBS.\n\n4) Quem não precisa se preocupar\n• Quem já é MEI continua com o mesmo CNPJ.\n• Assalariados, aposentados sem atividade própria e consumidores, em geral, não são atingidos.\n\n5) Como vai ser o cadastro\nA Receita está preparando uma inscrição digital e simplificada, parecida com a do MEI. Até 31/12/2026 continua valendo a identificação atual pelo CPF.\n\nO que fazer agora\n• Se você trabalha pelo CPF como autônomo ou profissional liberal, fale com a gente ainda em dezembro.\n• Vamos verificar se você precisa do CNPJ técnico e se compensa mais abrir uma empresa.\n• Se você é MEI, assalariado ou fatura até R$ 40,5 mil por ano, não precisa fazer nada agora.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
    "card_tema": "Reforma Tributária",
    "card_titulo": "CNPJ técnico",
    "card_destaque": "a partir de 1º/01/2027",
@@ -2241,7 +2333,90 @@
    ],
    "card_acao": "Trabalha pelo CPF? Fale com a Moreira em dezembro.",
    "fonte_card": "Receita Federal · CGIBS",
-   "card_quando": "Obrigatório a partir de 01/01/2027"
+   "card_quando": "Obrigatório a partir de 01/01/2027",
+   "quadro": {
+    "titulo": "CNPJ técnico",
+    "sub": "Pessoa física que vende ou presta serviço",
+    "por_parte": 6,
+    "col_antes": "Até 2026",
+    "col_agora": "A partir de 2027",
+    "linhas": [
+     {
+      "tema": "Identificação na nota",
+      "antes": "Pelo **CPF** e cadastros atuais (inscrição estadual ou municipal).",
+      "agora": "Precisa de **CNPJ** para emitir nota no IBS e na CBS."
+     },
+     {
+      "tema": "Vira empresa?",
+      "antes": "Pessoa física.",
+      "agora": "**Não.** Continua pessoa física. O CNPJ é só um cadastro."
+     },
+     {
+      "tema": "Fatura até R$ 40,5 mil/ano",
+      "antes": "Pelo CPF.",
+      "agora": "**Dispensado** até 31/12/2028."
+     },
+     {
+      "tema": "Produtor e caminhoneiro",
+      "antes": "Pelo CPF e inscrição estadual.",
+      "agora": "Não contribuintes: **dispensados** até 31/12/2028."
+     },
+     {
+      "tema": "Quem já é MEI",
+      "antes": "CNPJ do MEI.",
+      "agora": "**Nada muda**: continua com o mesmo CNPJ."
+     },
+     {
+      "tema": "Como se inscrever",
+      "antes": "Não se aplica.",
+      "agora": "Cadastro **digital e simplificado**, parecido com o do MEI."
+     }
+    ]
+   },
+   "secoes": [
+    {
+     "t": "1. O que é o \"CNPJ técnico\"",
+     "p": [
+      "Com a Reforma Tributária, a **pessoa física** que vende ou presta serviço com frequência passa a pagar os novos impostos (a **CBS**, federal, e o **IBS**, de estado e município), como uma empresa. Para emitir nota nesse novo sistema, ela vai precisar de um **número de CNPJ**.",
+      "\"CNPJ técnico\" é o apelido que o mercado deu a esse cadastro. Não é um novo tipo de empresa."
+     ]
+    },
+    {
+     "t": "2. Você não vira empresa",
+     "p": [
+      "A inscrição **não transforma** a pessoa física em pessoa jurídica. O Imposto de Renda continua sendo o da pessoa física. O número serve só para identificar você no sistema da CBS e do IBS."
+     ]
+    },
+    {
+     "t": "3. Quem vai precisar",
+     "p": [
+      "Pessoas físicas que exercem atividade econômica de forma frequente e profissional e precisam emitir nota fiscal, como **autônomos e profissionais liberais** (médicos, dentistas, advogados, engenheiros, consultores), quando forem enquadrados como contribuintes da CBS e do IBS."
+     ],
+     "ex": "um engenheiro que atende clientes pelo CPF e fatura bem acima de R$ 40,5 mil por ano deve se preparar para ter o CNPJ técnico em 2027."
+    },
+    {
+     "t": "4. Quem está dispensado",
+     "lista": [
+      "**Nanoempreendedor**: quem fatura até **R$ 40,5 mil por ano**, dispensado até 31/12/2028 (Ato Conjunto RFB/CGIBS nº 6/2026)",
+      "**Produtor rural pessoa física** e **transportador autônomo de carga** que não são contribuintes da CBS e do IBS: dispensados de 01/01/2027 a **31/12/2028** (Ato Conjunto RFB/CGIBS nº 8/2026)",
+      "Quem já é **MEI** continua com o mesmo CNPJ",
+      "Assalariados, aposentados sem atividade própria, consumidores e investidores, em geral, não são atingidos"
+     ]
+    },
+    {
+     "t": "5. Quando e como",
+     "p": [
+      "A obrigação começa em **1º de janeiro de 2027**. Até lá, continuam valendo as formas atuais de identificação pelo CPF. A Receita está preparando um cadastro **digital e simplificado**, parecido com o do MEI."
+     ],
+     "art": "Receita Federal e Comitê Gestor do IBS · Atos Conjuntos RFB/CGIBS nº 6 e nº 8/2026"
+    },
+    {
+     "t": "Vale a pena abrir uma empresa?",
+     "p": [
+      "Para alguns profissionais, com o novo imposto também na pessoa física, pode compensar abrir uma empresa (por exemplo, no Simples). Cada caso é diferente: a Moreira faz essa conta com você."
+     ]
+    }
+   ]
   },
   {
    "id": "2026-11-27-consulta-publica-altas-rendas",
