@@ -4,9 +4,9 @@
  * As senhas NUNCA ficam em texto aberto: só um "resumo" embaralhado (hash).
  *
  * Como instalar (uma vez só, uns 3 minutos):
- *  1. Abra sheets.new (cria uma planilha nova no Google).
- *  2. Menu Extensões > Apps Script. Apague o que estiver lá e cole este arquivo inteiro. Clique no disquete (Salvar).
- *  3. Botão azul Implantar > Nova implantação > engrenagem > App da Web.
+ *  1. Abra script.google.com > Novo projeto (ou, numa planilha, Extensões > Apps Script).
+ *  2. Apague TUDO o que estiver lá (inclusive "function myFunction") e cole este arquivo inteiro. Salvar.
+ *  3. Botão azul Implantar (ou Implementar) > Nova implantação > engrenagem > App da Web.
  *     Executar como: Eu · Quem pode acessar: Qualquer pessoa · Implantar · Autorizar acesso.
  *     Copie o endereço que termina em /exec e mande para o Claude.
  *  Pronto. Na primeira vez que abrir a aba Acessos no site da equipe, a senha que você criar vira a senha da equipe.
@@ -179,8 +179,20 @@ function excluir_(id) {
 }
 
 /* ---------- planilha ---------- */
+function planilha_() {
+  // funciona colado numa planilha (Extensões > Apps Script) ou direto em script.google.com
+  let ss = null;
+  try { ss = SpreadsheetApp.getActiveSpreadsheet(); } catch (e) {}
+  if (ss) return ss;
+  const p = PropertiesService.getScriptProperties();
+  const id = p.getProperty('SHEET_ID');
+  if (id) return SpreadsheetApp.openById(id);
+  ss = SpreadsheetApp.create('Acessos Radar Moreira');
+  p.setProperty('SHEET_ID', ss.getId());
+  return ss;
+}
 function aba_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = planilha_();
   let a = ss.getSheetByName(ABA);
   if (!a) { a = ss.insertSheet(ABA); a.getRange(1, 1, a.getMaxRows(), COLS.length).setNumberFormat('@'); a.appendRow(COLS); a.setFrozenRows(1); }
   return a;
