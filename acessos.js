@@ -1,8 +1,8 @@
 /* Radar Moreira · acessos dos clientes (empresa, usuário e senha)
    Usa o mesmo armazenamento do quadradinho "Cliente vê esta notícia" (endereço em vis-config.json).
    Registros (nada em texto aberto):
-     ai-<conta>-<parte>-<dados cifrados>  empresa, usuário e WhatsApp (cifrados, em partes curtas)
-     ac-<conta>-<t|d>-<chave>-<sal>-<h>   credencial: t = senha temporária, d = senha definitiva do cliente
+     2000-01-01-ai-<conta>-<parte>-<dados cifrados>  empresa e usuário (cifrados, em partes curtas)
+     2000-01-01-ac-<conta>-<t|d>-<chave>-<sal>-<h>   credencial: t = senha temporária, d = senha definitiva do cliente
    cliente:true = ativo; cliente:false = desativado. Vale o registro mais recente de cada conta. */
 (function () {
   const H = document.documentElement;
@@ -25,15 +25,16 @@
 
   function gerarSenha() { let s = ''; while (s.length < 8) for (const v of crypto.getRandomValues(new Uint8Array(16))) if (v < 248 && s.length < 8) s += ALF[v % 31]; return s }
   const senhaN = s => String(s || '').replace(/\s/g, '');
-  const chaveDe = async (empresa, nome) => (await sha('radar|' + norm(empresa) + '|' + norm(nome))).slice(0, 16);
+  const chaveDe = async (empresa, nome) => (await sha('radar|' + norm(empresa) + '|' + norm(nome))).slice(0, 12);
   async function pbkdf(senha, sal, bits) {
     const k = await crypto.subtle.importKey('raw', enc(senha), 'PBKDF2', false, ['deriveBits']);
     return new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: enc(sal), iterations: ITER }, k, bits));
   }
-  const resumo = async (senha, sal) => hex(await pbkdf(senha, sal, 256)).slice(0, 24);
-  async function credencial(aid, tipo, k, senha) { const s = rnd(4); return `ac-${aid}-${tipo}-${k}-${s}-${await resumo(tipo === 't' ? senha.toUpperCase() : senha, s)}` }
+  const resumo = async (senha, sal) => hex(await pbkdf(senha, sal, 256)).slice(0, 16);
+  async function credencial(aid, tipo, k, senha) { const s = rnd(3); return `${PRE}ac-${aid}-${tipo}-${k}-${s}-${await resumo(tipo === 't' ? senha.toUpperCase() : senha, s)}` }
 
   /* ---------- armazenamento ---------- */
+  const PRE = '2000-01-01-';   // mesmo formato dos registros de notícia (data + nome curto)
   let URL_API = '', fila = Promise.resolve();
   const cfg = fetch('vis-config.json?v=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : {}).then(c => { URL_API = (c && c.script) || '' }).catch(() => {});
   async function ler() { await cfg; if (!URL_API) throw new Error('sem'); const r = await fetch(URL_API + '?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) throw new Error('rede'); const j = await r.json(); return (j && j.itens) || {} }
@@ -54,8 +55,8 @@
     for (const [id, v] of Object.entries(itens)) {
       const em = (v && v.em) || '', on = !!(v && v.cliente);
       let m;
-      if ((m = id.match(/^ai-([0-9a-f]{6})-([0-9]{2})-([0-9a-f]+)$/))) { const c = C[m[1]] ||= { aid: m[1], cred: [] }; (c.partes ||= []).push({ id, n: +m[2], dado: m[3], on, em }) }
-      else if ((m = id.match(/^ac-([0-9a-f]{6})-([td])-([0-9a-f]{16})-([0-9a-f]{8})-([0-9a-f]{24})$/))) { const c = C[m[1]] ||= { aid: m[1], cred: [] }; c.cred.push({ id, tipo: m[2], k: m[3], s: m[4], h: m[5], on, em }) }
+      if ((m = id.match(/^2000-01-01-ai-([0-9a-f]{6})-([0-9]{2})-([0-9a-f]+)$/))) { const c = C[m[1]] ||= { aid: m[1], cred: [] }; (c.partes ||= []).push({ id, n: +m[2], dado: m[3], on, em }) }
+      else if ((m = id.match(/^2000-01-01-ac-([0-9a-f]{6})-([td])-([0-9a-f]{12})-([0-9a-f]{6})-([0-9a-f]{16})$/))) { const c = C[m[1]] ||= { aid: m[1], cred: [] }; c.cred.push({ id, tipo: m[2], k: m[3], s: m[4], h: m[5], on, em }) }
     }
     for (const c of Object.values(C)) {
       if (c.partes) { const p = c.partes.sort((a, b) => a.n - b.n); c.info = { ids: p.map(x => x.id), dado: p.map(x => x.dado).join(''), on: p.every(x => x.on), em: p[0].em } }
@@ -239,7 +240,7 @@ html.trancado body>*:not(.acgate){visibility:hidden}
   const dt = iso => { if (!iso) return ''; try { return new Date(iso).toLocaleDateString('pt-BR') } catch (e) { return '' } };
 
   function painel(host) {
-    host.innerHTML = `<p class="tajuda">Escolha quem pode entrar na <b>página do cliente</b>. Cadastre a empresa, o usuário e o WhatsApp: o sistema gera uma <b>senha temporária</b>, e o cliente cria a própria senha no primeiro acesso.</p><div class="accorpo"></div>`;
+    host.innerHTML = `<p class="tajuda">Escolha quem pode entrar na <b>página do cliente</b>. Cadastre a empresa e o usuário: o sistema gera uma <b>senha temporária</b>, e o cliente cria a própria senha no primeiro acesso.</p><div class="accorpo"></div>`;
     const corpo = host.querySelector('.accorpo');
     let K = null, L = [], filtro = 'todos', busca = '', conf = null, ultimo = null, erro = '';
 
@@ -252,7 +253,7 @@ html.trancado body>*:not(.acgate){visibility:hidden}
       for (const c of Object.values(r.C)) {
         if (!c.info || !c.info.on) continue;
         const d = await decifrar(K, c.info.dado); if (!d) continue;
-        L.push({ aid: c.aid, empresa: d[0], nome: d[1], whats: d[2] || '', criado: c.info.em, c, st: !c.atual ? 'bl' : c.atual.tipo === 't' ? 'ag' : 'at' });
+        L.push({ aid: c.aid, empresa: d[0], nome: d[1], criado: c.info.em, c, st: !c.atual ? 'bl' : c.atual.tipo === 't' ? 'ag' : 'at' });
       }
       L.sort((a, b) => (a.empresa + a.nome).localeCompare(b.empresa + b.nome, 'pt-BR'));
       desenhar();
@@ -267,17 +268,16 @@ html.trancado body>*:not(.acgate){visibility:hidden}
         <form class="acform" autocomplete="off">
           <label>Nome da empresa<input name="empresa" required maxlength="80" placeholder="Ex.: Mercadinho Bom Preço"></label>
           <label>Usuário (nome de quem vai acessar)<input name="nome" required maxlength="80" placeholder="Ex.: Maria Souza"></label>
-          <label>WhatsApp<input name="whats" inputmode="tel" maxlength="20" placeholder="(94) 99999-9999"></label>
           <button class="p" type="submit">Criar acesso</button></form>
         ${erro ? `<p class="acerr">${esc(erro)}</p>` : ''}
         ${ultimo ? `<div class="acres"><b>Senha temporária de ${esc(ultimo.nome)}</b><small>${esc(ultimo.empresa)}</small><div class="acsenha">${esc(ultimo.senha)}</div>
           <p class="acexp">Envie agora para o cliente. Por segurança, ela não aparece de novo depois que você sair da página.</p>
-          <div class="acbt"><a class="p" target="_blank" rel="noopener" href="https://wa.me/${(() => { const t = (ultimo.whats || '').replace(/\D/g, ''); return t ? (t.length <= 11 ? '55' + t : t) : '' })()}?text=${encodeURIComponent(msgCliente(ultimo, ultimo.senha))}">Enviar no WhatsApp</a><button type="button" data-r="copiar">Copiar mensagem</button></div></div>` : ''}
+          <div class="acbt"><a class="p" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(msgCliente(ultimo, ultimo.senha))}">Enviar no WhatsApp</a><button type="button" data-r="copiar">Copiar mensagem</button></div></div>` : ''}
         </div><div style="min-width:0">
         <div class="ackpis">${[['todos', 'Acessos'], ['at', 'Ativos'], ['ag', 'Aguardando 1º acesso'], ['bl', 'Bloqueados']].map(([f, r]) => `<button type="button" class="ackpi ${filtro === f ? 'on' : ''}" data-f="${f}"><span>${r}</span><b>${n[f]}</b></button>`).join('')}</div>
         <input class="acbusca" type="search" placeholder="Buscar empresa ou usuário…" aria-label="Buscar acesso" value="${esc(busca)}">
         <div class="actab"><table><thead><tr><th>Usuário · empresa</th><th>Situação</th><th>Criado em</th><th style="text-align:right">Ações</th></tr></thead><tbody>
-        ${lista.length ? lista.map(i => `<tr data-aid="${esc(i.aid)}" class="${i.st === 'bl' ? 'inat' : ''}"><td><b>${esc(i.nome)}</b><small>${esc(i.empresa)}${i.whats ? ' · ' + esc(i.whats) : ''}</small></td>
+        ${lista.length ? lista.map(i => `<tr data-aid="${esc(i.aid)}" class="${i.st === 'bl' ? 'inat' : ''}"><td><b>${esc(i.nome)}</b><small>${esc(i.empresa)}</small></td>
           <td><span class="acst ${i.st}">${ST[i.st]}</span></td><td>${esc(dt(i.criado))}</td>
           <td class="acac"><div>${conf && conf.aid === i.aid ? `<span>${conf.a === 'del' ? 'Excluir?' : 'Gerar nova senha?'}</span> <button type="button" data-a="sim">Sim</button> <button type="button" data-a="nao">Não</button>`
             : `<button type="button" data-a="reset">Redefinir senha</button> <button type="button" data-a="ativo">${i.st === 'bl' ? 'Liberar' : 'Bloquear'}</button> <button type="button" data-a="del">Excluir</button>`}</div></td></tr>`).join('')
@@ -286,16 +286,16 @@ html.trancado body>*:not(.acgate){visibility:hidden}
       const f = corpo.querySelector('.acform');
       f.onsubmit = async e => {
         e.preventDefault(); erro = '';
-        const empresa = limpa(f.empresa.value), nome = limpa(f.nome.value), whats = limpa(f.whats.value).slice(0, 20);
+        const empresa = limpa(f.empresa.value), nome = limpa(f.nome.value);
         if (!empresa || !nome) { erro = 'Preencha a empresa e o usuário.'; return desenhar() }
         if (L.some(i => norm(i.empresa) === norm(empresa) && norm(i.nome) === norm(nome))) { erro = 'Esse usuário já existe nessa empresa. Use "Redefinir senha" na lista.'; return desenhar() }
         const b = f.querySelector('button'); b.disabled = true; b.textContent = 'Criando...';
         try {
           const aid = rnd(3), senha = gerarSenha(), k = await chaveDe(empresa, nome);
-          const dado = await cifrar(K, [empresa, nome, whats]); const partes = dado.match(/.{1,40}/g);
-          for (let i = 0; i < partes.length; i++) await gravar(`ai-${aid}-${String(i).padStart(2, '0')}-${partes[i]}`, true);
+          const dado = await cifrar(K, [empresa, nome]); const partes = dado.match(/.{1,32}/g);
+          for (let i = 0; i < partes.length; i++) await gravar(`${PRE}ai-${aid}-${String(i).padStart(2, '0')}-${partes[i]}`, true);
           await gravar(await credencial(aid, 't', k, senha), true);
-          ultimo = { empresa, nome, whats, senha }; await carregar();
+          ultimo = { empresa, nome, senha }; await carregar();
         } catch (x) { erro = 'Não foi possível salvar agora. Tente de novo. (detalhe: ' + (x && x.message || x) + ')'; desenhar() }
       };
       corpo.querySelectorAll('.ackpi').forEach(x => x.onclick = () => { filtro = x.dataset.f; desenhar() });
@@ -317,7 +317,7 @@ html.trancado body>*:not(.acgate){visibility:hidden}
             const senha = gerarSenha(), k = await chaveDe(it.empresa, it.nome);
             await gravar(await credencial(aid, 't', k, senha), true);
             for (const x of vivas) await gravar(x.id, false);
-            ultimo = { empresa: it.empresa, nome: it.nome, whats: it.whats, senha };
+            ultimo = { empresa: it.empresa, nome: it.nome, senha };
           }
           await carregar();
         } catch (x) { erro = 'Não foi possível salvar agora. Tente de novo. (detalhe: ' + (x && x.message || x) + ')'; desenhar() }
