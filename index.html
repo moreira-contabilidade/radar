@@ -790,7 +790,7 @@ function abrirPrevia(){const o=document.createElement('div');o.className='pvovl'
     const b=e.target.closest('[data-dec]');if(b){decidirVis([b.dataset.dec],b.dataset.val==='1');return}
     const a=e.target.closest('[data-dec-all]');if(a){const ids=items.filter(i=>i.cliente===false&&i.aguardando).map(i=>i.id);if(ids.length)decidirVis(ids,a.dataset.decAll==='1')}});
 })();
-let TAB=(()=>{try{return localStorage.getItem('radar_tab')||'resumo'}catch(e){return 'resumo'}})();
+let TAB=(()=>{const h=location.hash.slice(1);if(['resumo','noticias','prazos','cliente','acessos'].includes(h))return h;try{return localStorage.getItem('radar_tab')||'resumo'}catch(e){return 'resumo'}})();
 function setTab(t){TAB=t;document.documentElement.dataset.tab=t;document.querySelectorAll('#tnav button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.tab===t));
   if(t==='prazos'){const d=$('#calAll');if(d)d.open=true}try{localStorage.setItem('radar_tab',t)}catch(e){}}
 function renderResPrazos(){const el=$('#resPrazos');if(!el||CLIENTE)return;const t=hoje();const ps=allP().filter(p=>p.data>=t&&ddiff(p.data)<=10);const seen=new Set();const u=ps.filter(p=>{const k=p.data+amigo(p);if(seen.has(k))return false;seen.add(k);return true}).slice(0,8);
