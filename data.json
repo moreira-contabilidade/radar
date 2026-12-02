@@ -2316,11 +2316,11 @@
    "acao": "Revisar com o fornecedor do sistema a emissão de nota em pagamentos antecipados (sinal, adiantamento, pré-venda) para o prazo de 5 dias a partir de 2027. Quem distribui brindes ou faz doações deve conferir o enquadramento. Clientes no Simples híbrido: antes de pedir ressarcimento de crédito, falar com a Moreira, porque isso impede a volta ao Simples tradicional.",
    "fonte_nome": "Planalto · Decreto nº 13.194/2026",
    "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13194.htm",
-   "comunicado": "Prezado(a) cliente,\n\nSaiu hoje (2/12/2026) o Decreto nº 13.194, que ajusta as regras da CBS, o novo tributo federal que começa a ser cobrado em 2027. Os pontos que mais afetam o dia a dia:\n\n• Recebeu adiantamento ou sinal? A nota fiscal deverá ser emitida em até 5 dias. Se a entrega acontecer em até 5 dias do pagamento, basta a nota da entrega.\n• Brindes e doações ganharam regras mais claras.\n• Nota emitida com erro poderá ser substituída depois da entrega, conforme regras que a Receita ainda vai publicar.\n• Quem está no Simples híbrido e pedir ressarcimento de crédito não poderá voltar ao Simples tradicional naquele ano nem no seguinte.\n\nSe a sua empresa trabalha com adiantamentos, brindes ou doações, fale com a nossa equipe para ajustarmos os procedimentos antes de janeiro.\n\nAtenciosamente,",
+   "comunicado": "Prezado(a) cliente,\n\nO governo publicou em 2 de dezembro de 2026 o Decreto nº 13.194. Ele ajusta as regras da CBS, o novo imposto federal que substitui o PIS e a Cofins e começa a ser cobrado em janeiro de 2027. Explicamos abaixo, de forma simples, o que muda no dia a dia da sua empresa.\n\n1) Recebeu adiantado? A nota tem prazo\nQuando você recebe um sinal, uma entrada ou um pagamento antes de entregar o produto ou fazer o serviço, o imposto já é devido. Agora existe prazo: a nota desse valor deve ser emitida em até 5 dias depois do recebimento.\nBoa notícia: se você entregar em até 5 dias depois de receber, não precisa da nota do adiantamento. Basta a nota da entrega.\nExemplo: recebeu o sinal de um móvel no dia 10 e vai entregar no dia 30? Emita a nota do sinal até o dia 15.\n\n2) Brindes\nBrinde é aquilo que você dá de graça ao cliente e que não faz parte do que a sua empresa vende, como canetas, bonés e chaveiros com a sua marca. Agora a regra diz que o brinde precisa ter objetivo de propaganda ou de estratégia de venda.\n\n3) Doações\nSe a sua empresa doar produtos e a nota mostrar a CBS, quem recebe a doação não pode usar esse valor para pagar menos imposto.\n\n4) Como o pagamento abate o que você deve\nQuando você paga, o valor quita primeiro os débitos mais antigos. Se pagar só uma parte de algo atrasado, o valor é dividido entre o imposto e a multa e os juros.\n\n5) Empresas do Simples que pagam CBS e IBS por fora (Simples híbrido)\nSe a sua empresa pedir e receber a devolução de créditos de CBS ou de IBS, ela não poderá voltar ao Simples tradicional naquele ano nem no ano seguinte. Antes de pedir qualquer devolução, fale com a gente.\n\n6) Nota emitida com erro\nVai ser possível substituir uma nota errada mesmo depois da entrega. A Receita ainda vai publicar em quais casos isso será permitido.\n\n7) Assinatura das notas e declarações\nA regra passa a ser o certificado digital. Se você é pessoa física ou MEI, ainda pode usar a assinatura da conta gov.br.\n\n8) Crédito sobre o estoque\nEmpresas que vão aproveitar crédito sobre o estoque da virada do ano precisam guardar o cálculo produto por produto, com as notas de compra, por 5 anos.\n\nO que fazer agora\n• Se você trabalha com sinal, entrada ou pré-venda, combine com quem emite as suas notas como vai cumprir o prazo de 5 dias a partir de janeiro.\n• Se você dá brindes ou faz doações, fale com a gente para conferirmos como emitir as notas.\n• Se a sua empresa está no Simples híbrido, não peça devolução de crédito sem antes falar com a Moreira.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
    "card_tema": "Reforma Tributária",
    "card_titulo": "CBS: regulamento ajustado",
    "card_destaque": "Decreto 13.194/2026",
-   "card_sub": "O governo ajustou as regras da CBS, que começa a ser cobrada em 2027.",
+   "card_sub": "O governo ajustou as regras da CBS, o novo imposto federal que substitui o PIS e a Cofins a partir de 2027. Veja, em linguagem simples, o que muda para a sua empresa.",
    "card_pontos": [
     "Adiantamento: nota em **até 5 dias** do recebimento",
     "Entrega em até 5 dias do pagamento: **dispensa a nota do adiantamento**",
@@ -2415,7 +2415,68 @@
      ],
      "art": "Decreto nº 13.194/2026, art. 3º"
     }
-   ]
+   ],
+   "quadro": {
+    "titulo": "Decreto nº 13.194/2026",
+    "sub": "Regras da CBS: o que mudou",
+    "por_parte": 5,
+    "linhas": [
+     {
+      "tema": "Sinal ou adiantamento",
+      "art": "art. 11",
+      "antes": "O imposto já era devido quando a empresa recebia adiantado, mas **não havia prazo** para emitir a nota.",
+      "agora": "Nota em **até 5 dias** depois de receber. Se entregar em até 5 dias, **basta a nota da entrega**."
+     },
+     {
+      "tema": "Brindes",
+      "art": "art. 5º",
+      "antes": "Algo dado de graça ao cliente que **a empresa não vende**.",
+      "agora": "Continua assim, e o brinde precisa ter objetivo de **propaganda ou de venda**."
+     },
+     {
+      "tema": "Doações",
+      "art": "art. 6º",
+      "antes": "**Não dizia** o que acontece quando a nota da doação mostra a CBS.",
+      "agora": "Mostrar a CBS na nota **não gera crédito** para quem recebe a doação."
+     },
+     {
+      "tema": "Pagamento dos impostos",
+      "art": "art. 26",
+      "antes": "O pagamento abatia os débitos pela ordem de **autorização das notas**.",
+      "agora": "Abate pela ordem em que as notas **chegam ao sistema**, primeiro as mais antigas."
+     },
+     {
+      "tema": "Devolução de crédito",
+      "art": "art. 39",
+      "antes": "Quem cancelava o pedido podia usar o **saldo que sobrou**.",
+      "agora": "Continua, e o saldo é usado pelo **valor original**, sem correção."
+     },
+     {
+      "tema": "Simples híbrido",
+      "art": "art. 41",
+      "antes": "Quem recebia devolução de **CBS** não podia voltar ao Simples tradicional naquele ano nem no seguinte.",
+      "agora": "A regra vale também para devolução de **IBS**."
+     },
+     {
+      "tema": "Nota com erro",
+      "art": "art. 61-A",
+      "antes": "**Não havia regra** para trocar a nota depois da entrega.",
+      "agora": "A nota errada poderá ser **substituída**. A Receita vai dizer em quais casos."
+     },
+     {
+      "tema": "Assinatura eletrônica",
+      "art": "art. 118",
+      "antes": "Valia a assinatura **avançada** (como a do gov.br) ou a qualificada.",
+      "agora": "Regra: **certificado digital**. Pessoa física e MEI ainda podem usar a avançada."
+     },
+     {
+      "tema": "Crédito sobre o estoque",
+      "art": "art. 606",
+      "antes": "**Não havia** exigência específica de guarda do cálculo.",
+      "agora": "Cálculo **produto por produto**, guardado por **5 anos** desde o primeiro uso."
+     }
+    ]
+   }
   }
  ]
 }

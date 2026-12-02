@@ -79,6 +79,37 @@ function noticia(cv,i){
   rdraw(x,r.al,M+36,ay+Math.round(76*s)+r.as*.8,r.alh,{fN:r.aN,fB:r.aB,cN:C.a950,cB:C.a950,fs:r.as,mark:C.ouro100});
   footer(x,k.fonte,true);
 }
+/* Quadro detalhado "Como era · Como fica" — várias partes (5 linhas por imagem). Retorna o total de partes. */
+function quadroPartes(i){const q=i.quadro||{};const L=q.linhas||[];const per=q.por_parte||5;return Math.max(1,Math.ceil(L.length/per))}
+function quadro(cv,i,part){
+  const q=i.quadro||{};const L=q.linhas||[];const per=q.por_parte||5;const tot=quadroPartes(i);part=Math.min(Math.max(1,part||1),tot);
+  const rows=L.slice((part-1)*per,part*per);const x=cv.getContext('2d');cv.width=W;cv.height=H;const tw=W-2*M;
+  x.fillStyle=C.a50;x.fillRect(0,0,W,H);
+  const hh=330;const g=x.createLinearGradient(0,0,W*.5,hh);g.addColorStop(0,C.azul);g.addColorStop(1,C.a700);x.fillStyle=g;x.fillRect(0,0,W,hh);
+  chev(x,720,20,200,'#fff');logo(x,assets.logoBranco,M,60,250);
+  x.textAlign='right';x.fillStyle=C.ouroL;x.font=`700 24px ${F}`;x.fillText(((i.card_tema||'Reforma Tributária')+' · '+brCurto(i.data)).toUpperCase(),W-M,98);x.textAlign='left';
+  const tt=plain(q.titulo||i.card_titulo||i.titulo).toUpperCase();const ts=fit(x,tt,tw,900,58,36,1);x.font=`900 ${ts}px ${F}`;x.fillStyle=C.branco;x.fillText(tt,M,200);
+  x.font=`500 30px ${F}`;x.fillStyle='rgba(255,255,255,.88)';text(x,q.sub||'O que mudou, explicado de forma simples',M,248,tw-230,36,1);
+  if(tot>1){const lab=`Parte ${part} de ${tot}`;x.font=`800 26px ${F}`;const lw=x.measureText(lab).width+48;x.fillStyle=C.ouro;rr(x,W-M-lw,222,lw,48,24);x.fill();x.fillStyle=C.a950;x.fillText(lab,W-M-lw+24,255)}
+  const c1=212,c2=Math.round((tw-c1)*.46),c3=tw-c1-c2,X1=M,X2=M+c1,X3=M+c1+c2,top=hh+34,bottom=H-128-34,hy=60;
+  const hdr=[[X1,c1,C.a700,'Tema'],[X2,c2,C.c500,'Como era'],[X3,c3,C.ouro,'Como fica agora']];
+  hdr.forEach(([X,w,col,t],n)=>{x.fillStyle=col;rr(x,X+(n?4:0),top,w-(n?4:0),hy,n===0?[16,0,0,16]:n===2?[0,16,16,0]:0);x.fill();x.fillStyle=n===2?C.a950:C.branco;x.font=`800 25px ${F}`;x.textAlign='center';x.fillText(t,X+w/2+(n?2:0),top+39);x.textAlign='left'});
+  const pad=18,gap=12;
+  const lay=s=>{const fs=Math.round(23*s),lh=Math.round(fs*1.3),tfs=Math.round(24*s);const fN=`400 ${fs}px ${F}`,fB=`700 ${fs}px ${F}`;
+    return rows.map(r=>{x.font=`800 ${tfs}px ${F}`;const tl=lines(x,r.tema,c1-2*pad);const a=rlines(x,r.antes,c2-2*pad-4,fN,fB),b=rlines(x,r.agora,c3-2*pad-4,fN,`800 ${fs}px ${F}`);
+      const h=Math.max(tl.length*tfs*1.18+(r.art?28*s:0),a.length*lh,b.length*lh)+2*pad;return {r,tl,a,b,h,fs,lh,tfs,fN,fB}})};
+  let s=1.12,R=lay(s);const avail=bottom-(top+hy+gap);while(s>.72&&R.reduce((t,o)=>t+o.h+gap,0)>avail){s-=.02;R=lay(s)}
+  let y=top+hy+gap;R.forEach((o,n)=>{
+    x.save();x.shadowColor='rgba(10,16,26,.08)';x.shadowBlur=12;x.shadowOffsetY=4;x.fillStyle='#fff';rr(x,X1,y,tw,o.h,16);x.fill();x.restore();
+    x.fillStyle='#EEF2F7';rr(x,X1,y,c1,o.h,[16,0,0,16]);x.fill();x.fillStyle='#FBF3DC';rr(x,X3+4,y,c3-4,o.h,[0,16,16,0]);x.fill();
+    x.fillStyle=C.a100;x.fillRect(X2,y+10,2,o.h-20);
+    x.fillStyle=C.a700;x.font=`800 ${o.tfs}px ${F}`;o.tl.forEach((l,k)=>x.fillText(l,X1+pad,y+pad+o.tfs*.85+k*o.tfs*1.18));
+    if(o.r.art){x.fillStyle=C.c500;x.font=`500 ${Math.round(19*s)}px ${F}`;x.fillText(o.r.art,X1+pad,y+pad+o.tfs*.85+o.tl.length*o.tfs*1.18+4*s)}
+    rdraw(x,o.a,X2+pad+4,y+pad+o.fs*.85,o.lh,{fN:o.fN,fB:o.fB,cN:C.c700,cB:C.a900,fs:o.fs});
+    rdraw(x,o.b,X3+pad+4,y+pad+o.fs*.85,o.lh,{fN:o.fN,fB:`800 ${o.fs}px ${F}`,cN:C.a900,cB:C.a900,fs:o.fs,mark:C.ouro100});
+    y+=o.h+gap});
+  footer(x,i.fonte_card||i.orgao||'',false);
+}
 /* Resumo — vários itens, fundo claro, logo azul centralizado */
 function resumo(cv,list,d,titulo,linha2){
   const x=cv.getContext('2d');cv.width=W;cv.height=H;
@@ -143,5 +174,5 @@ function comunicado(cv,o){
   x.textAlign='right';x.fillStyle=C.ouroL;x.font=`700 28px ${F}`;x.fillText('@moreiracontabilidadeltda',W-M,fy+56);
   x.fillStyle='rgba(255,255,255,.72)';x.font=`400 22px ${F}`;x.fillText('(94) 99119-8085',W-M,fy+92);x.textAlign='left';
 }
-return {load,noticia,resumo,comunicado,plain,ready:()=>assets.ready};
+return {load,noticia,resumo,comunicado,quadro,quadroPartes,plain,ready:()=>assets.ready};
 })();

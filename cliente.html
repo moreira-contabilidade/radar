@@ -854,7 +854,7 @@ function render(){
       <div class="row acts"><a class="btn wa" href="${esc(waLink(waText(i)))}" target="_blank" rel="noopener">Enviar no WhatsApp</a><button data-leg="${esc(i.id)}">Copiar legenda do Instagram</button><button data-id="${esc(i.id)}">Copiar comunicado</button></div>
       <details><summary>Ver texto do comunicado</summary><div class="msg">${esc(i.comunicado)}</div></details>
       </div>
-      <aside class="imedia"><div class="thumbs"><figure><img data-post="${esc(i.id)}" alt="Post da notícia no padrão Moreira"><figcaption>Post · Instagram</figcaption><button class="pri" data-dlpost="${esc(i.id)}">Baixar post</button></figure><figure><img data-img="${esc(i.id)}" alt="Comunicado no padrão Moreira"><figcaption>Comunicado · WhatsApp</figcaption><button class="pri" data-dl="${esc(i.id)}">Baixar comunicado</button></figure></div></aside>
+      <aside class="imedia"><div class="thumbs"><figure><img data-post="${esc(i.id)}" alt="Post da notícia no padrão Moreira"><figcaption>Post · Instagram</figcaption><button class="pri" data-dlpost="${esc(i.id)}">Baixar post</button></figure><figure><img data-img="${esc(i.id)}" alt="Comunicado no padrão Moreira"><figcaption>Comunicado · WhatsApp</figcaption><button class="pri" data-dl="${esc(i.id)}">Baixar comunicado</button></figure>${quadroFigs(i,"")}</div></aside>
     </article>`}).join('')}).join('');
 }
 
@@ -1037,6 +1037,7 @@ function titulo(i){return esc(P(i.card_titulo||i.titulo))+(i.card_destaque?' '+e
 function selos(i){return (isNovo(i)?'<span class="cnovo">Novo</span>':'')+((i.multa===true||(i.setor==='dp'&&temMulta(i)))?'<span class="cmulta">Pode gerar multa</span>':'')}
 function manchete(i){return `<a class="man" href="#ler/${esc(i.id)}" data-ler="${esc(i.id)}"><div class="manimg"><img data-post="${esc(i.id)}" alt=""></div><div class="mantxt">${chapeu(i)}<h2>${titulo(i)}</h2><p>${esc(P(i.card_sub||i.resumo))}</p><span class="qnd">${ha(i.data)} ${selos(i)}</span></div></a>`}
 function linhaFeed(i){return `<a class="fit" href="#ler/${esc(i.id)}" data-ler="${esc(i.id)}"><div class="fico${i.setor==='dp'?' dp':''}" aria-hidden="true">${tema(i)}</div><div class="ftx">${chapeu(i)}<h3>${titulo(i)}</h3><span class="qnd">${ha(i.data)} ${selos(i)}</span></div></a>`}
+function quadroFigs(i,cls){if(!i.quadro||!window.MoreiraCards||!MoreiraCards.quadroPartes)return '';const n=MoreiraCards.quadroPartes(i);let h='';for(let k=1;k<=n;k++)h+=`<figure class="${cls||'matimg'}"><img data-quadro="${esc(i.id)}" data-parte="${k}" alt="Quadro detalhado, parte ${k} de ${n}"><button class="sm" data-dlquadro="${esc(i.id)}" data-parte="${k}">Baixar quadro${n>1?' '+k+'/'+n:''}</button></figure>`;return h}
 function materia(i){const u=safeUrl(i.fonte_url);const fale='https://wa.me/'+WA+'?text='+encodeURIComponent('Olá, Moreira! Vi no aplicativo a notícia "'+P(i.card_titulo||i.titulo)+'" e quero saber se isso afeta a minha empresa.');
   return `<article class="mat"><button class="voltar" data-v2="nov">‹ Voltar para as notícias</button>${chapeu(i)}<h1>${titulo(i)}</h1><p class="linha">${MoreiraHL(i.card_sub||i.resumo)}</p><p class="qnd">${esc(fmt(i.data))} · Fonte: ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(i.fonte_card||i.fonte_nome||'oficial')}</a>`:esc(i.fonte_card||i.fonte_nome||'')} ${selos(i)}</p>
   <div class="cacao2"><span>O que você precisa fazer</span>${esc(P(i.card_acao||i.acao))}</div>
@@ -1044,7 +1045,7 @@ function materia(i){const u=safeUrl(i.fonte_url);const fale='https://wa.me/'+WA+
   ${i.card_quando?`<h2>Quando</h2><p>${esc(P(i.card_quando))}</p>`:''}
   ${(i.secoes||[]).length?`<h2>Entenda ponto a ponto</h2>${i.secoes.map(x=>`<section class="msec"><h3>${esc(x.t)}</h3>${(x.p||[]).map(t=>`<p>${MoreiraHL(t)}</p>`).join('')}${(x.lista||[]).length?`<ul>${x.lista.map(t=>`<li>${MoreiraHL(t)}</li>`).join('')}</ul>`:''}${x.ex?`<div class="mex"><b>Exemplo:</b> ${MoreiraHL(x.ex)}</div>`:''}${x.art?`<p class="mart">${esc(x.art)}</p>`:''}</section>`).join('')}`:''}
   ${i.comunicado?`<h2>${(i.secoes||[]).length?'Mensagem para enviar ao cliente':'Explicação completa'}</h2><div class="mtexto">${esc(i.comunicado).replace(/\n\n/g,'</p><p>').replace(/^/,'<p>').replace(/$/,'</p>').replace(/\n/g,'<br>')}</div>`:''}
-  <figure class="matimg"><img data-post="${esc(i.id)}" alt="Imagem da notícia para compartilhar"><button class="sm" data-dlpost="${esc(i.id)}">Baixar imagem</button></figure>
+  <figure class="matimg"><img data-post="${esc(i.id)}" alt="Imagem da notícia para compartilhar"><button class="sm" data-dlpost="${esc(i.id)}">Baixar imagem</button></figure>${quadroFigs(i)}
   <div class="cacts"><a class="btn cfale" href="${esc(fale)}" target="_blank" rel="noopener">Tirar dúvida com a Moreira</a><a class="btn cshare" href="${esc(waLink(waText(i)))}" target="_blank" rel="noopener">Compartilhar</a></div></article>`}
 function renderCapa(vis){const t=hoje();const MS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
   const ini=new Date();ini.setDate(ini.getDate()-((ini.getDay()+6)%7));const fim=new Date(ini);fim.setDate(ini.getDate()+6);
@@ -1117,6 +1118,7 @@ if(CLIENTE){
     const v2=e.target.closest('[data-v2]');if(v2){cView=v2.dataset.v2;renderCliente();window.scrollTo({top:$('#capp').offsetTop-10,behavior:'smooth'});return}
     const im=e.target.closest('button[data-verimg]');if(im){const box=im.closest('.ccard').querySelector('.cimg');box.hidden=!box.hidden;im.textContent=box.hidden?'Ver imagem':'Esconder imagem';return}
     const ic=e.target.closest('button[data-icsarea]');if(ic){const t=hoje();saveBlob(ics(allP().filter(p=>p.data>=t&&prazoArea(p)===cArea&&(!p.cidade||!cCidade||p.cidade===cCidade))),`prazos-moreira-${cArea}.ics`);return}
+    const dq=e.target.closest('button[data-dlquadro]');if(dq){const i=items.find(x=>x.id===dq.dataset.dlquadro);if(i){const c=document.createElement('canvas');MoreiraCards.quadro(c,i,+dq.dataset.parte);savePng(c,`quadro-moreira-${i.id}-${dq.dataset.parte}.png`)}return}
     const dp=e.target.closest('button[data-dlpost]');if(dp){const i=items.find(x=>x.id===dp.dataset.dlpost);if(i){const c=document.createElement('canvas');MoreiraCards.noticia(c,i);savePng(c,`moreira-${i.id}.png`)}}});
 }
 $('#list').addEventListener('change',e=>{const c=e.target.closest('input[data-visck]');if(!c||!DB||!DB.__site||!DB.visOk)return;const i=items.find(x=>x.id===c.dataset.visck);if(!i)return;
@@ -1133,6 +1135,7 @@ $('#list').addEventListener('click',e=>{
       if(er==='chave'){DB.sairChave();chaveChip();toast('A chave de acesso não foi aceita. Informe a chave de novo.',5000)}else toast('Não foi possível salvar. Verifique a internet e tente de novo.',5000)});return}
   if(b.dataset.leg){const i=items.find(x=>x.id===b.dataset.leg);if(i)copy(legenda(i))}
   if(b.dataset.dl){const i=items.find(x=>x.id===b.dataset.dl);if(i)savePng(cvItem(i),`comunicado-moreira-${i.id}.png`)}
+  if(b.dataset.dlquadro){const i=items.find(x=>x.id===b.dataset.dlquadro);if(i){const c=document.createElement('canvas');MoreiraCards.quadro(c,i,+b.dataset.parte);savePng(c,`quadro-moreira-${i.id}-${b.dataset.parte}.png`)}}
   if(b.dataset.dlpost){const i=items.find(x=>x.id===b.dataset.dlpost);if(i){const c=document.createElement('canvas');MoreiraCards.noticia(c,i);savePng(c,`post-moreira-${i.id}.png`)}}
   if(b.dataset.dlday){const d=b.dataset.dlday;savePng(cvDay(d),`comunicado-moreira-${d}.png`)}
   if(b.dataset.visall){if(!DB||!DB.__site||!DB.visOk)return;const g=items.filter(x=>x.data===b.dataset.visall&&x.cliente===false);if(!g.length)return;b.disabled=true;b.textContent='Marcando '+g.length+'...';
@@ -1177,6 +1180,8 @@ function renderPost(){if(!window.MoreiraCards||!MoreiraCards.ready())return;
     $('#weekCap').textContent=legendaSemana(w)}
   document.querySelectorAll('img[data-post]').forEach(im=>{const i=items.find(x=>x.id===im.dataset.post);if(!i)return;const key='p|'+i.id+'|'+(i.card_titulo||'')+(i.card_destaque||'')+(i.card_sub||'')+JSON.stringify(i.card_pontos||[])+(i.card_acao||'');
     if(!cache[key]){const c=document.createElement('canvas');MoreiraCards.noticia(c,i);cache[key]=c.toDataURL('image/png')}im.src=cache[key]});
+  document.querySelectorAll('img[data-quadro]').forEach(im=>{const i=items.find(x=>x.id===im.dataset.quadro);if(!i||!i.quadro)return;const key='q|'+i.id+'|'+im.dataset.parte+'|'+JSON.stringify(i.quadro);
+    if(!cache[key]){const c=document.createElement('canvas');MoreiraCards.quadro(c,i,+im.dataset.parte);cache[key]=c.toDataURL('image/png')}im.src=cache[key]});
   document.querySelectorAll('img[data-img]').forEach(im=>{const i=items.find(x=>x.id===im.dataset.img);if(!i)return;const key='c|'+i.id+'|'+(i.comunicado||'')+(i.card_acao||'')+(i.card_titulo||'')+(i.card_destaque||'');
     if(!cache[key])cache[key]=cvItem(i).toDataURL('image/png');im.src=cache[key]})}
 $('#dlWeek').addEventListener('click',()=>{const w=semana();if(w)savePng(cvSemana(w),`resumo-semanal-moreira-${w.ini}-a-${w.fim}.png`)});
