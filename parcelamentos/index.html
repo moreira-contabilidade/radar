@@ -218,6 +218,14 @@ legend{font-weight:700;font-size:13px;padding:0 6px}
 .stsel select:disabled{opacity:.6;cursor:wait}
 @media print{.stsel select{border:0;background:none;padding-right:0}}
 
+/* faixa de gravação */
+#fila{position:fixed;right:18px;bottom:18px;z-index:55;background:#fff;border:1px solid var(--line);border-left:4px solid var(--azul);border-radius:12px;box-shadow:0 10px 30px rgba(29,46,70,.18);padding:12px 16px;font-size:14px;font-weight:600;max-width:min(420px,92vw);display:flex;gap:10px;align-items:center}
+#fila button{border:1px solid var(--azul);background:#fff;color:var(--azul);border-radius:8px;padding:4px 10px;font-weight:700}
+.spin{width:16px;height:16px;border-radius:50%;border:2.5px solid var(--soft);border-top-color:var(--azul);animation:gira .8s linear infinite;flex:none}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+.badge.err{background:#FDECEC;color:var(--critT)}
+
 /* tabelas em linha única */
 .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
 .tblwrap table{border:0;border-radius:0}
@@ -410,6 +418,7 @@ legend{font-weight:700;font-size:13px;padding:0 6px}
 </div>
 <div id="tip" hidden role="tooltip"></div>
 <div id="toast" hidden role="status"></div>
+<div id="fila" hidden role="status" aria-live="polite"></div>
 
 <script>
 (() => {
@@ -891,9 +900,9 @@ const docOk = d => d.length === 11 ? cpfOk(d) : d.length === 14 ? cnpjOk(d) : fa
 const fmtDoc = d => d.length === 14 ? d.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, '$1.$2.$3/$4-$5') : d.length === 11 ? d.replace(/^(\d{3})(\d{3})(\d{3})(\d{2})$/, '$1.$2.$3-$4') : d;
 
 let EMP = [], EMPok = false, editando = null;
-async function carregarEmpresas(forcar){
+async function carregarEmpresas(forcar, quieto){
   const box = $('#eLista');
-  if (!EMPok || forcar) box.innerHTML = '<p class="vazio">Carregando cadastro…</p>';
+  if (!quieto && (!EMPok || forcar)) box.innerHTML = '<p class="vazio">Carregando cadastro…</p>';
   try {
     const itens = await lerStore(forcar || !EMPok);
     const versoes = {};
@@ -902,16 +911,17 @@ async function carregarEmpresas(forcar){
     }
     EMP = Object.values(versoes).map(vs => { vs.sort((a, b) => b.t - a.t); return {...vs[0], todosIds: vs.flatMap(v => v.ids), antigosIds: vs.slice(1).flatMap(v => v.ids)}; });
     EMPok = true;
-  } catch(err){ box.innerHTML = `<p class="fmsg e">Não consegui ler o cadastro: ${esc(err.message)}. Atualize a página.</p>`; return; }
-  renderEmpresas();
+  } catch(err){ if (!quieto) box.innerHTML = `<p class="fmsg e">Não consegui ler o cadastro: ${esc(err.message)}. Atualize a página.</p>`; return; }
+  if (!$('#vEmp').hidden || !quieto) renderEmpresas();
 }
 function renderEmpresas(){
   const q = normN($('#eqBusca').value), sit = $('#eSit').value;
-  const l = EMP.filter(e => (sit === '' || String(e.a ? 1 : 0) === sit) && (!q || normN([e.f, e.r, e.c, fmtDoc(e.c), e.ie, e.s].join(' ')).includes(q)))
+  const TODAS = empAtuais();
+  const l = TODAS.filter(e => (sit === '' || String(e.a ? 1 : 0) === sit) && (!q || normN([e.f, e.r, e.c, fmtDoc(e.c), e.ie, e.s].join(' ')).includes(q)))
     .sort((a, b) => a.f.localeCompare(b.f, 'pt-BR'));
-  $('#eCont').textContent = `${l.length} de ${EMP.length} empresas cadastradas`;
+  $('#eCont').textContent = `${l.length} de ${TODAS.length} empresas cadastradas`;
   $('#eLista').innerHTML = l.length ? `<div class="tblwrap"><table class="tbl"><thead><tr><th>Empresa</th><th>Razão social</th><th>CNPJ / CPF</th><th>Inscr. estadual</th><th>Setor</th><th>Dia</th><th>Tipos de parcelamento</th><th>Situação</th><th><span class="sr">Ações</span></th></tr></thead><tbody>` + l.map(e => `<tr class="${e.a ? '' : 'inativa'}">
-     <td class="emp" data-l="Empresa" title="${esc(e.f)}"><b>${esc(e.f)}</b></td>
+     <td class="emp" data-l="Empresa" title="${esc(e.f)}"><b>${esc(e.f)}</b>${e._pend === 'salvando' ? ' <span class="badge">gravando…</span>' : e._pend === 'erro' ? ' <span class="badge err">não gravou</span>' : ''}</td>
      <td data-l="Razão social"><span class="trunc" title="${esc(e.r)}">${esc(e.r)}</span></td>
      <td data-l="CNPJ / CPF" class="mono">${esc(fmtDoc(e.c))}</td>
      <td data-l="Inscr. estadual" class="mono">${esc(e.ie || '—')}</td>
@@ -921,7 +931,7 @@ function renderEmpresas(){
      <td data-l="Situação"><span class="st"><i style="background:${e.a ? 'var(--ok)' : 'var(--neutro)'}" aria-hidden="true"></i>${e.a ? 'Ativa' : 'Inativa'}</span></td>
      <td class="acts"><button type="button" data-ed="${esc(e.e)}" title="Editar" aria-label="Editar ${esc(e.f)}">✎</button><button type="button" data-at="${esc(e.e)}" title="${e.a ? 'Inativar' : 'Reativar'}" aria-label="${e.a ? 'Inativar' : 'Reativar'} ${esc(e.f)}">${e.a ? '⏸' : '▶'}</button><button type="button" data-ex="${esc(e.e)}" title="Excluir" aria-label="Excluir ${esc(e.f)}">🗑</button></td>
    </tr>`).join('') + '</tbody></table></div>' : '<p class="vazio">Nenhuma empresa cadastrada com esses filtros. Use “+ Cadastrar empresa”.</p>';
-  const cad = new Set(EMP.flatMap(e => [normN(e.f), normN(e.r)]));
+  const cad = new Set(TODAS.flatMap(e => [normN(e.f), normN(e.r)]));
   const ult = meses(), plan = D.meses[ult[ult.length - 1]].empresas;
   const sem = [], vistos = new Set();
   plan.forEach(p => { const n = normN(p.empresa); if (!cad.has(n) && !vistos.has(n)) { vistos.add(n); sem.push(p); } });
@@ -974,35 +984,67 @@ $('#eForm').addEventListener('submit', async ev => {
   if (bad.length) { m.textContent = 'Falta ' + bad.map(b => b[1]).join(', ') + '.'; $(bad[0][0]).focus(); return; }
   if (!tp.length) { m.textContent = 'Marque pelo menos um tipo de parcelamento.'; return; }
   if (d > 25) { m.textContent = 'A solicitação só pode ser agendada até o dia 25.'; return; }
-  const dup = EMP.find(x => x.c === c && (!editando || x.e !== editando.e));
+  const dup = empAtuais().find(x => x.c === c && (!editando || x.e !== editando.e));
   if (dup) { m.textContent = `Esse CNPJ/CPF já está cadastrado como "${dup.f}". Use Editar na lista.`; return; }
   const rec = {e: editando ? editando.e : hex(crypto.getRandomValues(new Uint8Array(6))), t: Date.now(), f, r, c, ie, d, s, tp,
     rv: so($('#fRenavam').value), o: $('#fObs').value.trim().slice(0, 300), a: $('#fAtiva').checked ? 1 : 0, por: USER.login};
-  const btn = $('#fSalvar'); btn.disabled = true;
-  m.className = 'fmsg'; m.innerHTML = 'Salvando com segurança… <div class="prog"><i id="fProg"></i></div>';
-  try {
-    await gravarRegistro('pe', await selar(rec), p => { const i = $('#fProg'); if (i) i.style.width = Math.round(p * 100) + '%'; });
-    if (editando) await apagarIds(editando.todosIds);
-    m.className = 'fmsg ok'; m.textContent = `${f} salva.`;
-    await carregarEmpresas(true);
-    setTimeout(() => $('#eDlg').close(), 700);
-    toast(`${f} ${editando ? 'atualizada' : 'cadastrada'}.`);
-  } catch(err){ m.className = 'fmsg e'; m.textContent = 'Não consegui salvar agora: ' + err.message + '. Tente de novo.'; }
-  finally { btn.disabled = false; }
+  enfileirar(rec, editando ? (editando.todosIds || []) : []);
+  $('#eDlg').close();
+  toast(`${f} ${editando ? 'atualizada' : 'cadastrada'}. Gravando em segundo plano.`);
 });
+
+/* ---------- gravação em segundo plano: a tela libera na hora ---------- */
+const PEND = new Map();   // e -> {rec, estado, antigos, excluir}
+let filaEmp = Promise.resolve();
+function empAtuais(){
+  const m = new Map(EMP.map(e => [e.e, e]));
+  for (const [k, p] of PEND) {
+    if (p.excluir) { m.delete(k); continue; }
+    const base = m.get(k);
+    m.set(k, {...p.rec, todosIds: base ? base.todosIds : [], _pend: p.estado});
+  }
+  return [...m.values()];
+}
+function painelFila(){
+  const ps = [...PEND.values()], n = ps.filter(p => p.estado === 'salvando').length, er = ps.filter(p => p.estado === 'erro').length;
+  const el = $('#fila');
+  if (!n && !er) { el.hidden = true; return; }
+  el.hidden = false;
+  el.innerHTML = n ? `<span class="spin" aria-hidden="true"></span> Gravando ${n} cadastro${n > 1 ? 's' : ''}… pode continuar trabalhando, só não feche a página.`
+    : `⚠ ${er} cadastro${er > 1 ? 's' : ''} não foi gravado. <button type="button" id="filaRetry">Tentar de novo</button>`;
+}
+function enfileirar(rec, antigos, excluir){
+  const item = {rec, estado: 'salvando', antigos, excluir: !!excluir};
+  PEND.set(rec.e, item); painelFila(); if (EMPok) renderEmpresas();
+  filaEmp = filaEmp.then(async () => {
+    if (PEND.get(rec.e) !== item) return;
+    try {
+      if (!excluir) await gravarRegistro('pe', await selar(rec));
+      if (antigos.length) await apagarIds(antigos);
+      PEND.delete(rec.e);
+      await carregarEmpresas(true, true);
+    } catch(err){ item.estado = 'erro'; item.msg = err.message; }
+    painelFila(); if (EMPok) renderEmpresas();
+  });
+}
+document.addEventListener('click', e => {
+  if (e.target.id !== 'filaRetry') return;
+  for (const p of [...PEND.values()].filter(x => x.estado === 'erro')) enfileirar(p.rec, p.antigos, p.excluir);
+});
+addEventListener('beforeunload', e => { if ([...PEND.values()].some(p => p.estado === 'salvando')) { e.preventDefault(); e.returnValue = ''; } });
 
 $('#eLista').addEventListener('click', async e => {
   const b = e.target.closest('button'); if (!b) return;
-  const id = b.dataset.ed || b.dataset.at || b.dataset.ex; const emp = EMP.find(x => x.e === id); if (!emp) return;
+  const id = b.dataset.ed || b.dataset.at || b.dataset.ex;
+  const emp = empAtuais().find(x => x.e === id); if (!emp) return;
   if (b.dataset.ed) return abrirForm(emp);
   if (b.dataset.ex && !b.dataset.conf) { b.dataset.conf = '1'; b.textContent = 'Confirmar exclusão'; b.style.width = 'auto'; b.style.padding = '0 10px'; b.style.borderColor = 'var(--crit)'; b.style.color = 'var(--critT)'; return; }
-  b.disabled = true; b.textContent = 'Salvando…';
-  try {
-    if (b.dataset.ex) { await apagarIds(emp.todosIds); toast(`${emp.f} excluída.`); }
-    else { const rec = {...emp, t: Date.now(), a: emp.a ? 0 : 1, por: USER.login}; delete rec.ids; delete rec.todosIds; delete rec.antigosIds;
-      await gravarRegistro('pe', await selar(rec)); await apagarIds(emp.todosIds); toast(`${emp.f} ${rec.a ? 'reativada' : 'inativada'}.`); }
-    await carregarEmpresas(true);
-  } catch(err){ toast('Não consegui salvar: ' + err.message); b.disabled = false; }
+  if (emp._pend === 'salvando') { toast('Aguarde: essa empresa ainda está sendo gravada.'); return; }
+  if (b.dataset.ex) { enfileirar({e: emp.e, f: emp.f}, emp.todosIds || [], true); toast(`${emp.f} excluída.`); return; }
+  const rec = {...emp, t: Date.now(), a: emp.a ? 0 : 1, por: USER.login};
+  ['ids', 'todosIds', 'antigosIds', '_pend'].forEach(k => delete rec[k]);
+  enfileirar(rec, emp.todosIds || []);
+  toast(`${emp.f} ${rec.a ? 'reativada' : 'inativada'}.`);
 });
 $('#eCsv').addEventListener('click', () => {
   const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
