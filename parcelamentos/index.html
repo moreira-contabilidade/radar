@@ -77,7 +77,7 @@ main{padding:26px 0 60px}
 .sw{width:12px;height:12px;border-radius:3px;display:inline-block}
 
 /* setores */
-.setores{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.setores{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
 .setor{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;text-align:left;display:flex;flex-direction:column;gap:10px;transition:box-shadow .15s,border-color .15s}
 .setor:hover{border-color:var(--azul);box-shadow:0 6px 20px rgba(29,46,70,.08)}
 .setor[aria-pressed=true]{border-color:var(--ouro);box-shadow:0 0 0 3px rgba(217,181,74,.45)}
@@ -89,7 +89,7 @@ main{padding:26px 0 60px}
 .setor .pct small{font-size:12px;font-weight:600;color:var(--mute);display:block;text-align:right;margin-top:-2px}
 .stack{display:flex;gap:2px;height:12px;border-radius:4px;overflow:visible}
 .stack i{display:block;height:100%;border-radius:4px;min-width:4px}
-.cnts{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;font-size:12px;color:var(--mute)}
+.cnts{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;font-size:11px;color:var(--mute)}
 .cnts b{display:block;font-size:16px;color:var(--ink)}
 .setor .al{font-size:12px;font-weight:700;color:var(--critT);display:flex;align-items:center;gap:6px}
 .setor .al.z{color:var(--okT)}
@@ -326,14 +326,14 @@ legend{font-weight:700;font-size:13px;padding:0 6px}
    <input type="search" id="fq" placeholder="Buscar empresa, órgão ou observação…">
    <label class="sr" for="fs">Setor</label><select id="fs"></select>
    <label class="sr" for="fo">Órgão</label><select id="fo"></select>
-   <label class="sr" for="ft">Status</label><select id="ft"></select>
+   <label class="sr" for="ft">Envio</label><select id="ft"></select>
    <label class="chk"><input type="checkbox" id="fa"> Só com alerta</label>
    <div class="acoes"><button class="btn g" id="csv" type="button">Baixar CSV</button><button class="btn g" id="imp" type="button">Imprimir</button></div>
   </div>
   <div class="ativos" id="ativos"></div>
   <p class="cont" id="cont" aria-live="polite"></p>
   <div class="tblwrap"><table class="tbl">
-   <thead><tr><th><button data-sort="empresa">Empresa</button></th><th>Onde está parcelado</th><th><button data-sort="responsavel">Setor</button></th><th><button data-sort="status">Status</button></th><th>Guias</th><th>Alertas e observações</th></tr></thead>
+   <thead><tr><th><button data-sort="empresa">Empresa</button></th><th>Onde está parcelado</th><th><button data-sort="responsavel">Setor</button></th><th><button data-sort="status">Envio</button></th><th>Guias</th><th>Alertas e observações</th></tr></thead>
    <tbody id="tb"></tbody>
   </table></div>
  </section>
@@ -468,11 +468,12 @@ $('#sair').addEventListener('click', () => { ss.del('parcK'); ss.del('parcU'); K
 /* ---------- vocabulário ---------- */
 const STATUS = [
   {k:'Enviado', cor:'var(--ok)', txt:'Enviado ao cliente'},
+  {k:'Finalizado', cor:'var(--navy)', txt:'Parcelamento finalizado', rot:'Parcelamento finalizado'},
   {k:'Baixado', cor:'var(--azul)', txt:'Guia baixada, falta enviar'},
   {k:'Avisado', cor:'var(--warn)', txt:'Cliente avisado'},
   {k:'Pendente', cor:'var(--neutro)', txt:'Sem status'}
 ];
-const stCor = k => (STATUS.find(s => s.k === k) || STATUS[3]).cor;
+const stCor = k => (STATUS.find(s => s.k === k) || STATUS.find(s => s.k === 'Pendente')).cor;
 const ALERTA = {
   rescindido:{t:'Rescindido', n:'c'}, em_atraso:{t:'Parcelas em atraso', n:'c'}, sem_procuracao:{t:'Sem procuração', n:'c'},
   certificado_vencido:{t:'Certificado vencido', n:'c'}, novo_parcelamento:{t:'Novo parcelamento a fazer', n:'w'},
@@ -508,7 +509,7 @@ function toast(t){ const el = $('#toast'); el.textContent = t; el.hidden = false
 
 /* ---------- render ---------- */
 function contar(arr){
-  const c = {Enviado:0, Baixado:0, Avisado:0, Pendente:0};
+  const c = {Enviado:0, Finalizado:0, Baixado:0, Avisado:0, Pendente:0};
   arr.forEach(e => { c[c[e.status] !== undefined ? e.status : 'Pendente']++; });
   return c;
 }
@@ -525,10 +526,10 @@ function renderKPIs(arr){
   const c = contar(arr), n = arr.length;
   const guias = arr.reduce((s,e) => s + (e.guias||[]).length, 0);
   const crit = arr.filter(e => e.alertas.some(a => alertaInfo(a).n === 'c')).length;
-  const pct = n ? Math.round(c.Enviado / n * 100) : 0;
+  const pct = n ? Math.round((c.Enviado + c.Finalizado) / n * 100) : 0;
   $('#kpis').innerHTML = [
     [n, 'Empresas no mês', ''],
-    [c.Enviado, 'Enviadas ao cliente', pct + '%'],
+    [c.Enviado + c.Finalizado, 'Envio feito ou finalizado', pct + '%'],
     [c.Baixado + c.Avisado, 'Baixadas ou avisadas', ''],
     [c.Pendente, 'Sem status', ''],
     [guias, 'Guias emitidas no painel', ''],
@@ -544,10 +545,10 @@ function renderSetores(arr){
   $('#setores').innerHTML = nomes.map(nm => {
     const g = grupos[nm], c = contar(g), n = g.length;
     const al = g.filter(temAlertaReal).length;
-    const pct = Math.round(c.Enviado / n * 100);
-    return `<button type="button" class="setor" data-setor="${esc(nm)}" aria-pressed="${F.setor===nm}" aria-label="${esc(nm)}: ${n} empresas, ${pct}% enviadas, ${al} com alerta">
+    const pct = Math.round((c.Enviado + c.Finalizado) / n * 100);
+    return `<button type="button" class="setor" data-setor="${esc(nm)}" aria-pressed="${F.setor===nm}" aria-label="${esc(nm)}: ${n} empresas, ${pct}% concluídas, ${al} com alerta">
       <div class="h"><span class="av" aria-hidden="true">${esc(iniciais(nm))}</span><span><b>${esc(nm)}</b><small>${n} empresa${n>1?'s':''}</small></span>
-      <span class="pct">${pct}%<small>enviadas</small></span></div>
+      <span class="pct">${pct}%<small>concluídas</small></span></div>
       <div class="stack" aria-hidden="true">${barraStatus(c, n)}</div>
       <div class="cnts">${STATUS.map(s => `<span><b>${c[s.k]}</b>${s.k}</span>`).join('')}</div>
       <div class="al ${al ? '' : 'z'}">${al ? `⚠ ${al} com alerta` : '✓ Sem alertas'}</div>
@@ -634,7 +635,7 @@ function renderTabela(arr){
   const at = [];
   if (F.setor) at.push(['setor', 'Setor: ' + F.setor]);
   if (F.orgao) at.push(['orgao', 'Órgão: ' + F.orgao]);
-  if (F.status) at.push(['status', 'Status: ' + F.status]);
+  if (F.status) at.push(['status', 'Envio: ' + F.status]);
   if (F.alerta) at.push(['alerta', 'Só com alerta']);
   if (F.q) at.push(['q', 'Busca: ' + F.q]);
   $('#ativos').innerHTML = at.map(([k,t]) => `<button type="button" data-limpa="${k}" aria-label="Remover filtro ${esc(t)}">${esc(t)} ✕</button>`).join('') + (at.length > 1 ? '<button type="button" data-limpa="tudo">Limpar tudo</button>' : '');
@@ -646,7 +647,7 @@ function renderTabela(arr){
       <td class="emp" data-l="Empresa" title="${esc(e.empresa)}"><b>${esc(e.empresa)}</b></td>
       <td data-l="Onde está parcelado" title="${esc(e.local)}"><span class="lin">${e.orgaos.map(o => `<span class="tag">${esc(o)}</span>`).join('')}</span></td>
       <td data-l="Setor">${esc(e.responsavel)}</td>
-      <td data-l="Status"><label class="stsel" style="--c:${stCor(e.status)}"><span class="sr">Status de ${esc(e.empresa)}</span><select data-st="${esc(e.id)}">${STATUS.map(x => `<option value="${x.k}" ${x.k === e.status ? 'selected' : ''}>${x.k}</option>`).join('')}</select></label></td>
+      <td data-l="Envio"><label class="stsel" style="--c:${stCor(e.status)}"><span class="sr">Envio de ${esc(e.empresa)}</span><select data-st="${esc(e.id)}">${STATUS.map(x => `<option value="${x.k}" ${x.k === e.status ? 'selected' : ''}>${x.rot || x.k}</option>`).join('')}</select></label></td>
       <td data-l="Guias"><span class="lin">${gs}</span></td>
       <td data-l="Alertas e observações" class="alc" title="${esc(nota)}"><span class="lin">${al}${nota ? `<span class="obs trunc">${esc(nota)}</span>` : ''}${!al && !nota ? '<span class="sem">—</span>' : ''}</span></td></tr>`;
   }).join('') : '<tr><td colspan="6" class="vazio">Nenhuma empresa com esses filtros.</td></tr>';
@@ -658,7 +659,7 @@ function render(){
   renderMeses(); renderKPIs(arr); renderSetores(arr); renderOrgaos(arr); renderAtencao(arr); renderMudancas(arr);
   opcoes($('#fs'), [...new Set(arr.map(e => e.responsavel))].sort(), 'Todos os setores');
   opcoes($('#fo'), [...new Set(arr.flatMap(e => e.orgaos))].sort(), 'Todos os órgãos');
-  opcoes($('#ft'), STATUS.map(s => s.k), 'Todos os status');
+  opcoes($('#ft'), STATUS.map(s => s.k), 'Todos os envios');
   $('#fs').value = F.setor; $('#fo').value = F.orgao; $('#ft').value = F.status;
   renderTabela(arr);
   $('#foot').textContent = `Moreira Contabilidade · Painel interno de parcelamentos · ${USER ? 'Conectado como ' + USER.nome : ''}`;
@@ -677,9 +678,9 @@ function iniciar(){
 /* ---------- status marcado no painel (Enviado / Baixado / Avisado) ----------
    Cada mudança vira um id "2000-01-01-ps-<hmac16>-<código>-<hora hex>" no armazenamento do site.
    O hmac (com a chave do painel) esconde qual empresa e qual mês. Vale o mais recente. */
-const ST2C = {Enviado:'en', Baixado:'ba', Avisado:'av', Pendente:'pe'};
+const ST2C = {Enviado:'en', Finalizado:'fi', Baixado:'ba', Avisado:'av', Pendente:'pe'};
 const C2ST = Object.fromEntries(Object.entries(ST2C).map(([a, b]) => [b, a]));
-const RXST = /^2000-01-01-ps-([0-9a-f]{16})-(en|ba|av|pe)-([0-9a-f]+)$/;
+const RXST = /^2000-01-01-ps-([0-9a-f]{16})-(en|fi|ba|av|pe)-([0-9a-f]+)$/;
 let HK = null, STOV = {};
 async function hmacEmp(mes, id){
   HK = HK || await crypto.subtle.importKey('raw', RAW, {name:'HMAC', hash:'SHA-256'}, false, ['sign']);
@@ -716,7 +717,7 @@ $('#tb').addEventListener('change', async ev => {
     STOV[e._h] = {s: novo, ts, id};
     if (e._orig === undefined) e._orig = antes;
     e.status = novo;
-    toast(`${e.empresa}: ${novo}.`);
+    toast(`${e.empresa}: ${novo === 'Finalizado' ? 'parcelamento finalizado' : novo}.`);
     render();
     if (ant) gravar(ant.id, false).catch(() => {});
   } catch(err){ sel.value = antes; sel.disabled = false; toast('Não consegui salvar o status: ' + err.message); }
@@ -762,7 +763,7 @@ $('#tb').addEventListener('click', async e => {
 $('#csv').addEventListener('click', () => {
   const f = filtrar(linhas());
   const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
-  const rows = [['Empresa','Onde está parcelado','Órgãos','Setor','Status','Alertas','Observação','Consulta','Guias']]
+  const rows = [['Empresa','Onde está parcelado','Órgãos','Setor','Envio','Alertas','Observação','Consulta','Guias']]
     .concat(f.map(e => [e.empresa, e.local, e.orgaos.join(' / '), e.responsavel, e.status, e.alertas.map(a => alertaInfo(a).t).join(' / '), e.obs, e.consulta && e.consulta.resumo, (e.guias||[]).map(g => g.nome).join(' / ')]));
   const blob = new Blob(['﻿' + rows.map(r => r.map(q).join(';')).join('\r\n')], {type:'text/csv;charset=utf-8'});
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `parcelamentos-${F.mes}.csv`; a.click();

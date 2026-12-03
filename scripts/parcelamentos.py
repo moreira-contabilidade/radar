@@ -139,7 +139,7 @@ def ler_planilha(caminho):
                 "local": str(local or "").strip(),
                 "orgaos": orgaos(local),
                 "responsavel": nome_resp(resp),
-                "status": str(status or "").strip() or "Pendente",
+                "status": "Finalizado" if "LIQUIDADO" in norm(obs) else (str(status or "").strip() or "Pendente"),
                 "obs": limpar_obs(obs),
                 "alertas": alertas(local, obs),
                 "guias": [],
@@ -241,8 +241,8 @@ def ler_cadastros(itens: dict, k: bytes):
             vers[e["e"]] = e
     return sorted(vers.values(), key=lambda e: norm(e["f"]))
 
-RXST = re.compile(r"^2000-01-01-ps-([0-9a-f]{16})-(en|ba|av|pe)-([0-9a-f]+)$")
-C2ST = {"en": "Enviado", "ba": "Baixado", "av": "Avisado", "pe": None}
+RXST = re.compile(r"^2000-01-01-ps-([0-9a-f]{16})-(en|fi|ba|av|pe)-([0-9a-f]+)$")
+C2ST = {"en": "Enviado", "fi": "Finalizado", "ba": "Baixado", "av": "Avisado", "pe": None}
 
 def cmd_status(a):
     """Leva para a planilha os status marcados no painel (o mais recente de cada empresa e mês)."""
