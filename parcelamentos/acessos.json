@@ -2,5 +2,12 @@
  "v": 1,
  "kdf": "PBKDF2-SHA256",
  "iter": 310000,
- "usuarios": {}
+ "usuarios": {
+  "admin": {
+   "nome": "admin",
+   "gestor": true,
+   "sal": "0eaf11ea29b8cc8c5f8ad19879481438",
+   "chave": "c546e2b1367bb27c38cc8398b3b2a9001d4b5c8dbeeb63c3c71ca6e8f355b9e943659ea81c775abe8c0b2e4b59e85e6f3df8ee1dbe6db6b7f12b96fb"
+  }
+ }
 }
