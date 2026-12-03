@@ -9,6 +9,7 @@ Uso:
   python scripts/parcelamentos.py chave-nova --chave CAMINHO.key
   python scripts/parcelamentos.py usuario LOGIN "Nome" --chave CAMINHO.key [--temporaria] [--gestor]
   python scripts/parcelamentos.py remover LOGIN
+  python scripts/parcelamentos.py cadastros --store itens.json --chave CAMINHO.key [--saida cadastro.json]
   python scripts/parcelamentos.py publicar --planilha Planilha_Parcelamentos.xlsx --chave CAMINHO.key
           [--guias PASTA] [--consulta consulta.json]
 
@@ -212,6 +213,44 @@ def cmd_publicar(a):
     tot = sum(len(m["empresas"]) for m in meses.values())
     print(f"Publicado: {len(meses)} meses, {tot} linhas -> {DADOS.relative_to(RAIZ)}")
 
+TIPOS = {"pgfn": "PGFN", "rfb": "Receita Federal", "esp": "Especiais", "sn": "Simples Nacional", "mei": "MEI",
+         "prev": "Previdenciário", "sefa": "SEFA", "irpf": "IRPF", "quotas": "IRPJ/CSLL", "mun": "Municipal"}
+RXID = re.compile(r"^2000-01-01-(pe|pu)-([0-9a-f]{6})-(\d{2})-([0-9a-f]+)$")
+
+def ler_cadastros(itens: dict, k: bytes):
+    """Empresas cadastradas no painel (armazenamento compartilhado do site), última versão de cada uma."""
+    import zlib
+    grupos = {}
+    for i, v in itens.items():
+        m = RXID.match(i)
+        if not m or m.group(1) != "pe" or not (isinstance(v, dict) and v.get("cliente") is True):
+            continue
+        grupos.setdefault(m.group(2), []).append((int(m.group(3)), m.group(4)))
+    vers = {}
+    for partes in grupos.values():
+        partes.sort()
+        if [n for n, _ in partes] != list(range(len(partes))):
+            continue
+        b = bytes.fromhex("".join(h for _, h in partes))
+        try:
+            e = json.loads(zlib.decompress(AESGCM(k).decrypt(b[:12], b[12:], None), -15))
+        except Exception:
+            continue
+        if e["e"] not in vers or e["t"] > vers[e["e"]]["t"]:
+            vers[e["e"]] = e
+    return sorted(vers.values(), key=lambda e: norm(e["f"]))
+
+def cmd_cadastros(a):
+    k = ler_chave(a.chave)
+    j = json.loads(Path(a.store).read_text(encoding="utf-8"))
+    emp = ler_cadastros(j.get("itens", j), k)
+    for e in emp:
+        print(f'{e["f"][:30]:30} {e["c"]:>14}  IE {e.get("ie") or "-":>10}  dia {e["d"]:>2}  {e["s"][:10]:10} '
+              f'{"ATIVA " if e.get("a") else "inativa"} {", ".join(TIPOS.get(t, t) for t in e.get("tp", []))}')
+    if a.saida:
+        salvar_json(Path(a.saida), emp)
+    print(f"{len(emp)} empresas cadastradas.")
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest="cmd", required=True)
@@ -219,6 +258,8 @@ def main():
     p = sp.add_parser("usuario"); p.add_argument("login"); p.add_argument("nome"); p.add_argument("--chave")
     p.add_argument("--temporaria", action="store_true"); p.add_argument("--gestor", action="store_true"); p.set_defaults(f=cmd_usuario)
     p = sp.add_parser("remover"); p.add_argument("login"); p.set_defaults(f=cmd_remover)
+    p = sp.add_parser("cadastros"); p.add_argument("--store", required=True); p.add_argument("--chave"); p.add_argument("--saida")
+    p.set_defaults(f=cmd_cadastros)
     p = sp.add_parser("publicar"); p.add_argument("--planilha", required=True); p.add_argument("--chave")
     p.add_argument("--guias"); p.add_argument("--consulta"); p.set_defaults(f=cmd_publicar)
     a = ap.parse_args(); a.f(a)

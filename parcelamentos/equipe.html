@@ -41,8 +41,8 @@ ol{padding-left:20px;margin:8px 0 0}li{margin:4px 0}
 <body>
 <header><img src="../brand/moreira_horizontal_branco_1000w.png" alt="Moreira Contabilidade"><a href="./">Voltar ao painel</a></header>
 <main>
- <h1>Gestão de acessos da equipe</h1>
- <p class="lede">Aqui a gestão cria, troca e remove as senhas da equipe para o painel de parcelamentos. Tudo é feito no seu navegador: nenhuma senha sai deste computador nem fica gravada em texto.</p>
+ <h1>Administrador e chave do painel</h1>
+ <p class="lede">Use esta página com o arquivo da chave para criar o <b>usuário administrador</b> (primeiro acesso) ou recuperar o acesso. Depois disso, o administrador cadastra a equipe e as empresas direto no painel, na aba <b>Equipe</b>. Tudo é feito no seu navegador: nenhuma senha sai deste computador nem fica gravada em texto.</p>
 
  <section class="card">
   <h2><span class="passo">1</span>Abrir com a chave do painel</h2>
@@ -63,6 +63,7 @@ ol{padding-left:20px;margin:8px 0 0}li{margin:4px 0}
    <div><label for="us">Senha</label><input id="us" type="password" autocomplete="new-password"></div>
    <div><label for="us2">Repita a senha</label><input id="us2" type="password" autocomplete="new-password"></div>
   </div>
+  <label style="display:flex;gap:8px;align-items:center;font-size:14px"><input type="checkbox" id="ug" checked style="width:18px;height:18px"> Administrador (gerencia equipe e empresas)</label>
   <button class="btn" id="add" disabled>Salvar acesso</button>
   <div class="msg" id="am"></div>
  </section>
@@ -95,7 +96,7 @@ fetch('acessos.json?t=' + Date.now(), {cache:'no-store'}).then(r => r.ok ? r.jso
 
 function lista(){
   const u = Object.entries(AC.usuarios);
-  $('#lst').innerHTML = u.length ? u.map(([l, x]) => `<tr><td>${esc(x.nome)}</td><td>${esc(l)}</td><td><button data-rm="${esc(l)}">Remover</button></td></tr>`).join('') : '<tr><td colspan="3">Ninguém cadastrado ainda.</td></tr>';
+  $('#lst').innerHTML = u.length ? u.map(([l, x]) => `<tr><td>${esc(x.nome)}${x.gestor ? ' <b>(administrador)</b>' : ''}</td><td>${esc(l)}</td><td><button data-rm="${esc(l)}">Remover</button></td></tr>`).join('') : '<tr><td colspan="3">Ninguém cadastrado ainda.</td></tr>';
 }
 
 $('#kf').addEventListener('change', async e => {
@@ -121,7 +122,7 @@ $('#add').addEventListener('click', async () => {
   const k = await crypto.subtle.importKey('raw', bits, 'AES-GCM', false, ['encrypt']);
   const iv = crypto.getRandomValues(new Uint8Array(12));
   const ct = await crypto.subtle.encrypt({name:'AES-GCM', iv}, k, RAW);
-  AC.usuarios[login] = {nome, gestor:false, sal:hex(sal), chave:hex(iv) + hex(ct)};
+  AC.usuarios[login] = {nome, gestor:$('#ug').checked, sal:hex(sal), chave:hex(iv) + hex(ct)};
   mudou = true; $('#baixar').disabled = false;
   ['#un', '#ul', '#us', '#us2'].forEach(x => $(x).value = '');
   m.className = 'msg ok'; m.textContent = `Acesso de ${nome} (${login}) salvo. Lembre de publicar no passo 4.`;

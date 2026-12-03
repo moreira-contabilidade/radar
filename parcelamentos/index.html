@@ -161,6 +161,55 @@ td.emp small{color:var(--mute);font-size:12px}
 .acoes{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
 footer{color:var(--mute);font-size:12px;text-align:center;padding:10px 0 30px}
 
+/* navegação */
+.vnav{display:flex;gap:4px;margin-left:18px;flex-wrap:wrap}
+.vnav button{background:transparent;border:0;color:#C9D3E3;font-weight:700;font-size:14px;padding:8px 12px;border-radius:999px}
+.vnav button:hover{color:#fff;background:rgba(255,255,255,.08)}
+.vnav button[aria-current=page]{background:rgba(255,255,255,.14);color:#fff}
+@media(max-width:700px){.vnav{order:3;width:100%;margin:6px 0 0}}
+/* formulários */
+.form label{display:block;font-weight:600;font-size:13px;margin:0 0 12px}
+.form input:not([type=checkbox]),.form select,.form textarea{display:block;width:100%;margin-top:6px;height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:#fff;font-weight:500;font-size:15px}
+.form textarea{height:auto;padding:10px 12px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--azul)}
+.form input[aria-invalid=true]{border-color:var(--crit);background:#FFF8F8}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}.frow.f3{grid-template-columns:1.2fr 1fr .8fr}
+@media(max-width:640px){.frow,.frow.f3{grid-template-columns:1fr;gap:0}}
+.dica{color:var(--mute);font-size:13px;margin:4px 0 0}
+.fmsg{font-weight:600;font-size:14px;min-height:22px;margin-top:10px}.fmsg.e{color:var(--critT)}.fmsg.ok{color:var(--okT)}
+dialog{border:0;border-radius:16px;padding:0;width:min(860px,94vw);max-height:92vh;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(29,46,70,.55)}
+dialog form{padding:28px 30px 24px}
+dialog h2{color:var(--azul);font-size:24px;margin:0 0 16px}
+.alertbox{background:#FFF7E0;color:#6B4E00;border-radius:10px;padding:12px 14px;font-size:14px;margin-bottom:18px;display:flex;gap:10px}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:10px 14px 4px;margin:0 0 12px}
+legend{font-weight:700;font-size:13px;padding:0 6px}
+.toggles{display:grid;grid-template-columns:repeat(2,1fr);gap:2px 18px}
+@media(max-width:640px){.toggles{grid-template-columns:1fr}}
+.tg{display:flex!important;align-items:center;gap:10px;font-weight:600!important;font-size:14px!important;margin:0!important;padding:7px 0;cursor:pointer}
+.tg input{appearance:none;width:38px;height:22px;border-radius:999px;background:#D5DDE8;position:relative;flex:none;cursor:pointer;margin:0;transition:background .15s}
+.tg input::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:left .15s}
+.tg input:checked{background:var(--azul)}.tg input:checked::after{left:19px}
+.tg small{display:block;font-weight:500;color:var(--mute);font-size:12px}
+.dlgbtns{display:flex;justify-content:flex-end;gap:10px;margin-top:8px}
+.dlgbtns .btn.g{height:46px;border-radius:999px;padding:0 22px}.dlgbtns .btn{border-radius:999px;padding:0 24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1px dashed var(--azul);background:#fff;color:var(--azul);border-radius:999px;padding:6px 12px;font-weight:600;font-size:13px}
+.chips button:hover{background:var(--soft)}
+.ecard{display:grid;grid-template-columns:1.4fr 1fr 1.6fr auto;gap:12px 18px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.ecard.inativa{opacity:.6}
+.ecard b{display:block}.ecard small{color:var(--mute);font-size:12px;display:block}
+.ecard .doc{font-size:13px}
+.ecard .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.ecard .acts button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 10px;font-size:13px;font-weight:600}
+.ecard .acts button:hover{border-color:var(--azul);background:var(--soft)}
+@media(max-width:820px){.ecard{grid-template-columns:1fr}.ecard .acts{justify-content:flex-start}}
+.ulin{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--grid);font-size:14px}
+.ulin:last-child{border-bottom:0}
+.ulin button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:4px 10px;font-size:13px}
+.badge{font-size:11px;font-weight:700;background:var(--soft);color:var(--azul);border-radius:6px;padding:2px 7px;margin-left:6px}
+.prog{height:6px;background:var(--soft);border-radius:4px;margin-top:8px;overflow:hidden}.prog i{display:block;height:100%;background:var(--azul);width:0;transition:width .2s}
+
 /* tooltip */
 #tip{position:fixed;pointer-events:none;background:var(--navy);color:#fff;font-size:12px;line-height:1.4;padding:7px 10px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.2);z-index:50;max-width:240px}
 #tip b{display:block}
@@ -193,7 +242,7 @@ footer{color:var(--mute);font-size:12px;text-align:center;padding:10px 0 30px}
   <button class="btn" id="lbtn" type="submit">Entrar</button>
   <div class="lerro" id="lerro" role="alert"></div>
   <p class="lnota"><span aria-hidden="true">🔒</span><span>Os dados e as guias ficam cifrados. Só abrem no seu navegador, com a sua senha. Esqueceu a senha? Fale com a gestão do escritório.</span></p>
-  <p class="lnota"><a href="equipe.html" style="color:var(--azul);font-weight:600">Gestão de acessos da equipe →</a></p>
+  <p class="lnota"><a href="equipe.html" style="color:var(--azul);font-weight:600">Primeiro acesso do administrador (com a chave do painel) →</a></p>
  </form>
 </section>
 
@@ -204,9 +253,10 @@ footer{color:var(--mute);font-size:12px;text-align:center;padding:10px 0 30px}
   <div class="toprow">
    <img src="../brand/moreira_horizontal_branco_1000w.png" alt="Moreira Contabilidade">
    <span class="t">Parcelamentos</span>
+   <nav class="vnav" id="vnav" aria-label="Seções"><button type="button" data-v="conf" aria-current="page">📊 Conferência</button><button type="button" data-v="emp">🏢 Empresas</button><button type="button" data-v="eq" id="vnavEq" hidden>👥 Equipe</button></nav>
    <div class="u"><span id="unome"></span><button id="sair" type="button">Sair</button></div>
   </div>
-  <div class="hero">
+  <div class="hero" id="hero">
    <div>
     <h1 id="htit">Conferência de parcelamentos</h1>
     <p id="hsub"></p>
@@ -218,6 +268,7 @@ footer{color:var(--mute);font-size:12px;text-align:center;padding:10px 0 30px}
 </header>
 
 <main class="wrap">
+<div id="vConf">
  <section class="sec" aria-labelledby="s1">
   <div class="sech"><h2 id="s1">Conferência por setor</h2><p>Clique num setor para ver só as empresas dele.</p></div>
   <div class="legend" id="leg"></div>
@@ -258,7 +309,75 @@ footer{color:var(--mute);font-size:12px;text-align:center;padding:10px 0 30px}
    <tbody id="tb"></tbody>
   </table>
  </section>
+</div>
+
+<!-- ============ EMPRESAS ============ -->
+<div id="vEmp" hidden>
+ <section class="sec">
+  <div class="sech"><h2>Empresas cadastradas</h2><p>Cada empresa nova que chega ao escritório entra aqui. A rotina mensal usa este cadastro para solicitar as parcelas por procuração.</p></div>
+  <div class="filtros">
+   <label class="sr" for="eq">Buscar empresa</label>
+   <input type="search" id="eqBusca" placeholder="Buscar por nome, razão social, CNPJ ou IE…">
+   <label class="sr" for="eSit">Situação</label><select id="eSit"><option value="1">Ativas</option><option value="0">Inativas</option><option value="">Todas</option></select>
+   <div class="acoes"><button class="btn g" id="eCsv" type="button">Baixar CSV</button><button class="btn" id="eNova" type="button">+ Cadastrar empresa</button></div>
+  </div>
+  <p class="cont" id="eCont" aria-live="polite"></p>
+  <div id="eLista"></div>
+ </section>
+ <section class="sec panel" id="eSem">
+  <div class="sech"><h2>Na planilha, ainda sem cadastro</h2><p>Clique no nome para cadastrar já com os parcelamentos que a planilha indica.</p></div>
+  <div class="chips" id="eSemLista"></div>
+ </section>
+</div>
+
+<!-- ============ EQUIPE ============ -->
+<div id="vEq" hidden>
+ <div class="grid2 sec">
+  <section class="panel">
+   <div class="sech"><h2>Cadastrar ou trocar senha</h2><p>Mesmo usuário de novo troca a senha.</p></div>
+   <form id="uForm" class="form" autocomplete="off">
+    <div class="frow"><label>Nome (aparece no painel)<input id="uNome" required placeholder="Ex.: Placido"></label><label>Usuário (login)<input id="uLogin" required autocapitalize="none" spellcheck="false" placeholder="Ex.: placido"></label></div>
+    <div class="frow"><label>Senha<input id="uSenha" type="password" autocomplete="new-password" required minlength="10"></label><label>Repita a senha<input id="uSenha2" type="password" autocomplete="new-password" required></label></div>
+    <p class="dica">Pelo menos 10 caracteres; de preferência uma frase. Entregue a senha à pessoa pessoalmente, não por mensagem.</p>
+    <button class="btn" type="submit" id="uBtn">Salvar acesso</button>
+    <div class="fmsg" id="uMsg" role="status"></div>
+   </form>
+  </section>
+  <section class="panel">
+   <div class="sech"><h2>Quem tem acesso</h2></div>
+   <div id="uLista"></div>
+   <p class="dica">Administradores são definidos na página de chave (equipe.html). Remover alguém impede novos logins; para bloquear também quem já abriu os dados, peça uma chave nova.</p>
+  </section>
+ </div>
+</div>
 </main>
+
+<!-- ============ MODAL CADASTRO ============ -->
+<dialog id="eDlg" aria-labelledby="eDlgT">
+ <form id="eForm" class="form" method="dialog" novalidate>
+  <h2 id="eDlgT">Cadastrar empresa</h2>
+  <div class="alertbox"><span aria-hidden="true">⚠</span> Para não gerar guias com vencimento indevido, a solicitação automática das parcelas só pode ser agendada até o dia 25.</div>
+  <div class="frow">
+   <label>Nome da empresa (como a equipe chama)<input id="fNome" required placeholder="Ex.: Kelly Matriz"></label>
+   <label>Razão social<input id="fRazao" required placeholder="Ex.: KELLY COMERCIO DE ALIMENTOS LTDA"></label>
+  </div>
+  <div class="frow f3">
+   <label>CNPJ ou CPF<input id="fDoc" required inputmode="numeric" placeholder="00.000.000/0000-00"></label>
+   <label>Inscrição estadual<input id="fIe" inputmode="numeric" placeholder="Opcional"></label>
+   <label>Solicitar todo dia<select id="fDia"></select></label>
+  </div>
+  <div class="frow">
+   <label>Setor / responsável<input id="fSetor" list="setoresLista" required placeholder="Ex.: Placido"></label>
+   <label>RENAVAM (se tiver IPVA parcelado)<input id="fRenavam" inputmode="numeric" placeholder="Opcional"></label>
+  </div>
+  <datalist id="setoresLista"></datalist>
+  <fieldset><legend>Tipos de parcelamento</legend><div class="toggles" id="fTipos"></div></fieldset>
+  <label>Observações<textarea id="fObs" rows="2" placeholder="Ex.: débito em conta; procuração vence em 03/2027"></textarea></label>
+  <label class="chk"><input type="checkbox" id="fAtiva" checked> Empresa ativa (entra na rotina mensal)</label>
+  <div class="fmsg" id="fMsg" role="status"></div>
+  <div class="dlgbtns"><button class="btn g" type="button" id="fFechar">Fechar</button><button class="btn" type="submit" id="fSalvar">Salvar empresa</button></div>
+ </form>
+</dialog>
 <footer id="foot"></footer>
 </div>
 <div id="tip" hidden role="tooltip"></div>
@@ -284,10 +403,11 @@ async function chaveDoUsuario(senha, u, iter){
 }
 const semCache = u => u + (u.includes('?') ? '&' : '?') + 't=' + Date.now();
 
-let K = null, D = null, USER = null;
+let K = null, D = null, USER = null, RAW = null, ITER = 310000;
 
 async function carregarDados(rawKey){
-  K = await aesKey(rawKey);
+  RAW = rawKey;
+  K = await crypto.subtle.importKey('raw', rawKey, 'AES-GCM', false, ['encrypt', 'decrypt']);
   const r = await fetch(semCache('dados.json'), {cache:'no-store'});
   if (!r.ok) throw new Error('Não encontrei os dados publicados.');
   const j = await r.json();
@@ -301,14 +421,12 @@ $('#lform').addEventListener('submit', async ev => {
   const b = $('#lbtn'), er = $('#lerro');
   er.textContent = ''; b.disabled = true; b.textContent = 'Verificando…';
   try {
-    const r = await fetch(semCache('acessos.json'), {cache:'no-store'});
-    const ac = await r.json();
-    const u = ac.usuarios && ac.usuarios[login];
-    if (!u) throw new Error('x');
-    let raw;
-    try { raw = await chaveDoUsuario(senha, u, ac.iter); } catch(e){ throw new Error('x'); }
+    const cands = await candidatos(login);
+    let raw = null, u = null;
+    for (const c of cands) { try { raw = await chaveDoUsuario(senha, c, ITER); u = c; break; } catch(e){} }
+    if (!raw) throw new Error('x');
     await carregarDados(raw);
-    USER = {login, nome: u.nome};
+    USER = {login, nome: u.nome, gestor: !!u.gestor};
     ss.set('parcK', hex(raw)); ss.set('parcU', JSON.stringify(USER));
     $('#ls').value = '';
     iniciar();
@@ -521,7 +639,8 @@ function render(){
 /* ---------- eventos ---------- */
 function iniciar(){
   $('#login').hidden = true; $('#app').hidden = false;
-  $('#unome').textContent = USER.nome;
+  $('#unome').textContent = USER.nome + (USER.gestor ? ' · administrador' : '');
+  $('#vnavEq').hidden = !USER.gestor;
   const ms = meses(); F.mes = ms[ms.length - 1];
   render();
 }
@@ -572,6 +691,291 @@ $('#csv').addEventListener('click', () => {
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `parcelamentos-${F.mes}.csv`; a.click();
 });
 $('#imp').addEventListener('click', () => print());
+
+/* =========================================================
+   ARMAZENAMENTO COMPARTILHADO (mesmo do site Radar)
+   Cada registro vira vários ids "2000-01-01-<tipo>-<rid>-<nn>-<32 hex>" marcados true.
+   pe = empresa (cifrada com a chave do painel); pu = usuário da equipe (chave trancada pela senha).
+   ========================================================= */
+const PRE = '2000-01-01-';
+const RXID = /^2000-01-01-(pe|pu)-([0-9a-f]{6})-(\d{2})-([0-9a-f]+)$/;
+let URL_API = '', filaG = Promise.resolve(), STORE = null;
+const cfgApi = fetch(semCache('../vis-config.json'), {cache:'no-store'}).then(r => r.ok ? r.json() : {}).then(c => { URL_API = (c && c.script) || ''; }).catch(() => {});
+async function lerStore(forcar){
+  if (STORE && !forcar) return STORE;
+  await cfgApi; if (!URL_API) throw new Error('Endereço do cadastro não configurado.');
+  const r = await fetch(semCache(URL_API), {cache:'no-store'});
+  if (!r.ok) throw new Error('Sem conexão com o cadastro.');
+  const j = await r.json(); STORE = (j && j.itens) || {}; return STORE;
+}
+function gravar(id, val){
+  const p = filaG.then(async () => {
+    await cfgApi;
+    const r = await fetch(URL_API, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify({id, cliente: val})});
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const j = await r.json();
+    if (!j || !j.itens || !j.itens[id] || j.itens[id].cliente !== val) throw new Error('o cadastro não confirmou a gravação');
+    STORE = j.itens; return j.itens;
+  });
+  filaG = p.catch(() => {}); return p;
+}
+function agrupar(itens, tipo){
+  const g = {};
+  for (const [id, v] of Object.entries(itens)) {
+    const m = id.match(RXID); if (!m || m[1] !== tipo || !(v && v.cliente === true)) continue;
+    (g[m[2]] = g[m[2]] || []).push({n: +m[3], h: m[4], id});
+  }
+  const out = [];
+  for (const [rid, ps] of Object.entries(g)) {
+    ps.sort((a, b) => a.n - b.n);
+    if (ps.some((p, i) => p.n !== i)) continue;
+    out.push({rid, hex: ps.map(p => p.h).join(''), ids: ps.map(p => p.id)});
+  }
+  return out;
+}
+async function gravarRegistro(tipo, h, prog){
+  const rid = hex(crypto.getRandomValues(new Uint8Array(3)));
+  const partes = h.match(/.{1,32}/g);
+  if (partes.length > 99) throw new Error('registro grande demais; encurte as observações');
+  for (let i = 0; i < partes.length; i++) {
+    await gravar(`${PRE}${tipo}-${rid}-${String(i).padStart(2, '0')}-${partes[i]}`, true);
+    if (prog) prog((i + 1) / partes.length);
+  }
+  return rid;
+}
+async function apagarIds(ids){ for (const id of ids) await gravar(id, false); }
+async function zip(b, modo){
+  const s = new Blob([b]).stream().pipeThrough(modo ? new CompressionStream('deflate-raw') : new DecompressionStream('deflate-raw'));
+  return new Uint8Array(await new Response(s).arrayBuffer());
+}
+async function selar(obj){
+  const z = await zip(enc(JSON.stringify(obj)), true);
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  return hex(iv) + hex(await crypto.subtle.encrypt({name:'AES-GCM', iv}, K, z));
+}
+async function deselar(h){ return JSON.parse(new TextDecoder().decode(await zip(await abrir(K, unhex(h)), false))); }
+const textoHex = o => hex(enc(JSON.stringify(o)));
+const hexTexto = h => JSON.parse(new TextDecoder().decode(unhex(h)));
+
+/* ---------- usuários: arquivo do site + cadastro ---------- */
+function usuariosStore(itens){
+  const l = [];
+  for (const r of agrupar(itens, 'pu')) { try { const u = hexTexto(r.hex); if (u && u.l && u.s && u.c) l.push({...u, ids: r.ids}); } catch(e){} }
+  return l;
+}
+async function candidatos(login){
+  const out = [];
+  try {
+    const ac = await fetch(semCache('acessos.json'), {cache:'no-store'}).then(r => r.json());
+    ITER = ac.iter || ITER;
+    const u = ac.usuarios && ac.usuarios[login];
+    if (u) out.push({...u, origem:'site'});
+  } catch(e){}
+  try {
+    usuariosStore(await lerStore(true)).filter(x => x.l === login).sort((a, b) => b.t - a.t)
+      .forEach(x => out.push({nome: x.n, sal: x.s, chave: x.c, gestor: false, origem: 'cadastro'}));
+  } catch(e){}
+  return out;
+}
+
+/* ---------- navegação ---------- */
+function verView(v){
+  document.querySelectorAll('#vnav button').forEach(b => b.dataset.v === v ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
+  $('#vConf').hidden = v !== 'conf'; $('#vEmp').hidden = v !== 'emp'; $('#vEq').hidden = v !== 'eq';
+  $('#hero').querySelector('#meses').hidden = v !== 'conf'; $('#kpis').hidden = v !== 'conf';
+  $('#htit').textContent = v === 'conf' ? 'Conferência de parcelamentos' : v === 'emp' ? 'Cadastro de empresas' : 'Equipe e acessos';
+  $('#hsub').textContent = v === 'conf' ? `${mesLongo(F.mes)} · dados atualizados em ${D.atualizado}` : v === 'emp' ? 'Empresas que a rotina mensal consulta por procuração.' : 'Quem pode entrar no painel.';
+  if (v === 'emp') carregarEmpresas();
+  if (v === 'eq') carregarEquipe();
+}
+$('#vnav').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) verView(b.dataset.v); });
+
+/* ---------- empresas ---------- */
+const TIPOS = [
+  {k:'pgfn', t:'PGFN', d:'Dívida ativa: parcelamento e transação (Regularize)'},
+  {k:'rfb', t:'Receita Federal', d:'Ordinário e simplificado (e-CAC)'},
+  {k:'esp', t:'Especiais', d:'PERT, RELP e outros programas'},
+  {k:'sn', t:'Simples Nacional', d:'Parcelamento do Simples (e-CAC)'},
+  {k:'mei', t:'MEI', d:'Parcelamento do MEI (PGMEI)'},
+  {k:'prev', t:'Previdenciário', d:'Contribuições previdenciárias (e-CAC)'},
+  {k:'sefa', t:'SEFA', d:'SEFA-PA: ICMS, IPVA e Prorefis'},
+  {k:'irpf', t:'IRPF', d:'Quotas do imposto de renda (pessoa física)'},
+  {k:'quotas', t:'IRPJ/CSLL', d:'Quotas trimestrais'},
+  {k:'mun', t:'Municipal', d:'Prefeitura (fora da rotina automática)'}
+];
+const tipoNome = k => (TIPOS.find(t => t.k === k) || {t:k}).t;
+const ORG2TIPO = {'PGFN':'pgfn', 'Receita (simplificado)':'rfb', 'Simples Nacional':'sn', 'MEI':'mei', 'Previdenciário':'prev', 'SEFA-PA':'sefa', 'IRPF':'irpf', 'IRPJ/CSLL (quotas)':'quotas', 'Municipal':'mun'};
+const so = s => String(s || '').replace(/\D/g, '');
+const normN = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase().replace(/\s+/g, ' ').trim();
+function cpfOk(c){ if (/^(\d)\1+$/.test(c)) return false; let s = 0; for (let i = 0; i < 9; i++) s += +c[i] * (10 - i); let d = (s * 10) % 11 % 10; if (d !== +c[9]) return false; s = 0; for (let i = 0; i < 10; i++) s += +c[i] * (11 - i); return (s * 10) % 11 % 10 === +c[10]; }
+function cnpjOk(c){ if (/^(\d)\1+$/.test(c)) return false; const calc = n => { let s = 0, p = n - 7; for (let i = 0; i < n; i++) { s += +c[i] * p--; if (p < 2) p = 9; } const r = s % 11; return r < 2 ? 0 : 11 - r; }; return calc(12) === +c[12] && calc(13) === +c[13]; }
+const docOk = d => d.length === 11 ? cpfOk(d) : d.length === 14 ? cnpjOk(d) : false;
+const fmtDoc = d => d.length === 14 ? d.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, '$1.$2.$3/$4-$5') : d.length === 11 ? d.replace(/^(\d{3})(\d{3})(\d{3})(\d{2})$/, '$1.$2.$3-$4') : d;
+
+let EMP = [], EMPok = false, editando = null;
+async function carregarEmpresas(forcar){
+  const box = $('#eLista');
+  if (!EMPok || forcar) box.innerHTML = '<p class="vazio">Carregando cadastro…</p>';
+  try {
+    const itens = await lerStore(forcar || !EMPok);
+    const versoes = {};
+    for (const r of agrupar(itens, 'pe')) {
+      try { const e = await deselar(r.hex); (versoes[e.e] = versoes[e.e] || []).push({...e, ids: r.ids}); } catch(err){}
+    }
+    EMP = Object.values(versoes).map(vs => { vs.sort((a, b) => b.t - a.t); return {...vs[0], todosIds: vs.flatMap(v => v.ids), antigosIds: vs.slice(1).flatMap(v => v.ids)}; });
+    EMPok = true;
+  } catch(err){ box.innerHTML = `<p class="fmsg e">Não consegui ler o cadastro: ${esc(err.message)}. Atualize a página.</p>`; return; }
+  renderEmpresas();
+}
+function renderEmpresas(){
+  const q = normN($('#eqBusca').value), sit = $('#eSit').value;
+  const l = EMP.filter(e => (sit === '' || String(e.a ? 1 : 0) === sit) && (!q || normN([e.f, e.r, e.c, fmtDoc(e.c), e.ie, e.s].join(' ')).includes(q)))
+    .sort((a, b) => a.f.localeCompare(b.f, 'pt-BR'));
+  $('#eCont').textContent = `${l.length} de ${EMP.length} empresas cadastradas`;
+  $('#eLista').innerHTML = l.length ? l.map(e => `<div class="ecard ${e.a ? '' : 'inativa'}">
+     <div><b>${esc(e.f)}</b><small>${esc(e.r)}</small><small>Setor: ${esc(e.s)}${e.a ? '' : ' · <b>inativa</b>'}</small></div>
+     <div class="doc"><b>${esc(fmtDoc(e.c))}</b><small>IE: ${esc(e.ie || '—')}${e.rv ? ' · RENAVAM ' + esc(e.rv) : ''}</small><small>Solicitar todo dia ${esc(e.d)}</small></div>
+     <div>${(e.tp || []).map(k => `<span class="tag">${esc(tipoNome(k))}</span>`).join('') || '<span class="sem">Sem tipo marcado</span>'}${e.o ? `<div class="obs">${esc(e.o)}</div>` : ''}</div>
+     <div class="acts"><button type="button" data-ed="${esc(e.e)}">Editar</button><button type="button" data-at="${esc(e.e)}">${e.a ? 'Inativar' : 'Reativar'}</button><button type="button" data-ex="${esc(e.e)}">Excluir</button></div>
+   </div>`).join('') : '<p class="vazio">Nenhuma empresa cadastrada com esses filtros. Use “+ Cadastrar empresa”.</p>';
+  const cad = new Set(EMP.flatMap(e => [normN(e.f), normN(e.r)]));
+  const ult = meses(), plan = D.meses[ult[ult.length - 1]].empresas;
+  const sem = [], vistos = new Set();
+  plan.forEach(p => { const n = normN(p.empresa); if (!cad.has(n) && !vistos.has(n)) { vistos.add(n); sem.push(p); } });
+  $('#eSem').hidden = !sem.length;
+  $('#eSemLista').innerHTML = sem.map(p => `<button type="button" data-pl="${esc(p.id)}" title="${esc(p.local)}">+ ${esc(p.empresa)}</button>`).join('');
+}
+$('#eqBusca').addEventListener('input', renderEmpresas);
+$('#eSit').addEventListener('change', renderEmpresas);
+
+function abrirForm(e, base){
+  editando = e || null;
+  $('#eDlgT').textContent = e ? 'Editar empresa' : 'Cadastrar empresa';
+  $('#fDia').innerHTML = Array.from({length:25}, (_, i) => `<option>${i + 1}</option>`).join('');
+  const setores = [...new Set([...EMP.map(x => x.s), ...Object.values(D.meses).flatMap(m => m.empresas.map(x => x.responsavel))])].filter(Boolean).sort();
+  $('#setoresLista').innerHTML = setores.map(x => `<option value="${esc(x)}">`).join('');
+  const v = e || base || {};
+  $('#fNome').value = v.f || ''; $('#fRazao').value = v.r || ''; $('#fDoc').value = v.c ? fmtDoc(v.c) : '';
+  $('#fIe').value = v.ie || ''; $('#fDia').value = String(v.d || 10); $('#fSetor').value = v.s || (USER.gestor ? '' : USER.nome);
+  $('#fRenavam').value = v.rv || ''; $('#fObs').value = v.o || ''; $('#fAtiva').checked = v.a !== 0 && v.a !== false;
+  const tp = new Set(v.tp || []);
+  $('#fTipos').innerHTML = TIPOS.map(t => `<label class="tg"><input type="checkbox" value="${t.k}" ${tp.has(t.k) ? 'checked' : ''}><span>${t.t}<small>${t.d}</small></span></label>`).join('');
+  document.querySelectorAll('#eForm [aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+  $('#fMsg').className = 'fmsg'; $('#fMsg').textContent = '';
+  $('#eDlg').showModal(); $('#fNome').focus();
+}
+$('#eNova').addEventListener('click', () => abrirForm());
+$('#fFechar').addEventListener('click', () => $('#eDlg').close());
+$('#fDoc').addEventListener('blur', e => { const d = so(e.target.value); if (d.length === 11 || d.length === 14) e.target.value = fmtDoc(d); });
+$('#eSemLista').addEventListener('click', e => {
+  const b = e.target.closest('[data-pl]'); if (!b) return;
+  const ult = meses(), p = D.meses[ult[ult.length - 1]].empresas.find(x => x.id === b.dataset.pl); if (!p) return;
+  const tp = [...new Set(p.orgaos.map(o => ORG2TIPO[o]).filter(Boolean))];
+  if (/RELP|PERT/i.test(p.local)) tp.push('esp');
+  abrirForm(null, {f: p.empresa.trim(), s: p.responsavel, tp, o: p.obs});
+});
+
+$('#eForm').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  const m = $('#fMsg'); m.className = 'fmsg e';
+  const bad = [];
+  const f = $('#fNome').value.trim(), r = $('#fRazao').value.trim(), c = so($('#fDoc').value), ie = so($('#fIe').value), s = $('#fSetor').value.trim();
+  const d = +$('#fDia').value, tp = [...document.querySelectorAll('#fTipos input:checked')].map(x => x.value);
+  if (!f) bad.push(['#fNome', 'o nome']);
+  if (!r) bad.push(['#fRazao', 'a razão social']);
+  if (!docOk(c)) bad.push(['#fDoc', 'um CNPJ ou CPF válido']);
+  if (ie && (ie.length < 8 || ie.length > 14)) bad.push(['#fIe', 'uma inscrição estadual com 8 a 14 dígitos']);
+  if (!s) bad.push(['#fSetor', 'o setor']);
+  document.querySelectorAll('#eForm [aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+  bad.forEach(([sel]) => $(sel).setAttribute('aria-invalid', 'true'));
+  if (bad.length) { m.textContent = 'Falta ' + bad.map(b => b[1]).join(', ') + '.'; $(bad[0][0]).focus(); return; }
+  if (!tp.length) { m.textContent = 'Marque pelo menos um tipo de parcelamento.'; return; }
+  if (d > 25) { m.textContent = 'A solicitação só pode ser agendada até o dia 25.'; return; }
+  const dup = EMP.find(x => x.c === c && (!editando || x.e !== editando.e));
+  if (dup) { m.textContent = `Esse CNPJ/CPF já está cadastrado como "${dup.f}". Use Editar na lista.`; return; }
+  const rec = {e: editando ? editando.e : hex(crypto.getRandomValues(new Uint8Array(6))), t: Date.now(), f, r, c, ie, d, s, tp,
+    rv: so($('#fRenavam').value), o: $('#fObs').value.trim().slice(0, 300), a: $('#fAtiva').checked ? 1 : 0, por: USER.login};
+  const btn = $('#fSalvar'); btn.disabled = true;
+  m.className = 'fmsg'; m.innerHTML = 'Salvando com segurança… <div class="prog"><i id="fProg"></i></div>';
+  try {
+    await gravarRegistro('pe', await selar(rec), p => { const i = $('#fProg'); if (i) i.style.width = Math.round(p * 100) + '%'; });
+    if (editando) await apagarIds(editando.todosIds);
+    m.className = 'fmsg ok'; m.textContent = `${f} salva.`;
+    await carregarEmpresas(true);
+    setTimeout(() => $('#eDlg').close(), 700);
+    toast(`${f} ${editando ? 'atualizada' : 'cadastrada'}.`);
+  } catch(err){ m.className = 'fmsg e'; m.textContent = 'Não consegui salvar agora: ' + err.message + '. Tente de novo.'; }
+  finally { btn.disabled = false; }
+});
+
+$('#eLista').addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const id = b.dataset.ed || b.dataset.at || b.dataset.ex; const emp = EMP.find(x => x.e === id); if (!emp) return;
+  if (b.dataset.ed) return abrirForm(emp);
+  if (b.dataset.ex && !b.dataset.conf) { b.dataset.conf = '1'; b.textContent = 'Confirmar exclusão'; b.style.borderColor = 'var(--crit)'; b.style.color = 'var(--critT)'; return; }
+  b.disabled = true; b.textContent = 'Salvando…';
+  try {
+    if (b.dataset.ex) { await apagarIds(emp.todosIds); toast(`${emp.f} excluída.`); }
+    else { const rec = {...emp, t: Date.now(), a: emp.a ? 0 : 1, por: USER.login}; delete rec.ids; delete rec.todosIds; delete rec.antigosIds;
+      await gravarRegistro('pe', await selar(rec)); await apagarIds(emp.todosIds); toast(`${emp.f} ${rec.a ? 'reativada' : 'inativada'}.`); }
+    await carregarEmpresas(true);
+  } catch(err){ toast('Não consegui salvar: ' + err.message); b.disabled = false; }
+});
+$('#eCsv').addEventListener('click', () => {
+  const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  const rows = [['Nome','Razão social','CNPJ/CPF','Inscrição estadual','RENAVAM','Setor','Solicitar todo dia','Tipos de parcelamento','Situação','Observações']]
+    .concat(EMP.map(e => [e.f, e.r, fmtDoc(e.c), e.ie, e.rv, e.s, e.d, (e.tp || []).map(tipoNome).join(' / '), e.a ? 'Ativa' : 'Inativa', e.o]));
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿' + rows.map(r => r.map(q).join(';')).join('\r\n')], {type:'text/csv;charset=utf-8'}));
+  a.download = 'empresas-cadastradas.csv'; a.click();
+});
+
+/* ---------- equipe (administrador) ---------- */
+let SITEUS = {};
+async function carregarEquipe(){
+  if (!USER.gestor) return;
+  const box = $('#uLista'); box.innerHTML = '<p class="vazio">Carregando…</p>';
+  try {
+    SITEUS = (await fetch(semCache('acessos.json'), {cache:'no-store'}).then(r => r.json())).usuarios || {};
+    const st = usuariosStore(await lerStore(true));
+    const por = {}; st.forEach(u => (por[u.l] = por[u.l] || []).push(u));
+    const linhas = Object.entries(SITEUS).map(([l, u]) => `<div class="ulin"><span><b>${esc(u.nome)}</b> · ${esc(l)}${u.gestor ? '<span class="badge">administrador</span>' : ''}<span class="badge">página de chave</span></span></div>`)
+      .concat(Object.entries(por).filter(([l]) => !SITEUS[l]).map(([l, us]) => { us.sort((a, b) => b.t - a.t); return `<div class="ulin"><span><b>${esc(us[0].n)}</b> · ${esc(l)}</span><button type="button" data-rmu="${esc(l)}">Remover</button></div>`; }));
+    box.innerHTML = linhas.join('') || '<p class="vazio">Ninguém cadastrado ainda.</p>';
+  } catch(err){ box.innerHTML = `<p class="fmsg e">Não consegui ler o cadastro: ${esc(err.message)}</p>`; }
+}
+$('#uForm').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  const m = $('#uMsg'); m.className = 'fmsg e';
+  const nome = $('#uNome').value.trim(), login = $('#uLogin').value.trim().toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
+  const s1 = $('#uSenha').value, s2 = $('#uSenha2').value;
+  if (!nome || !login) return m.textContent = 'Preencha nome e usuário.';
+  if (SITEUS[login]) return m.textContent = 'Esse usuário é da página de chave; troque a senha dele lá.';
+  if (s1.length < 10) return m.textContent = 'A senha precisa de pelo menos 10 caracteres.';
+  if (s1 !== s2) return m.textContent = 'As duas senhas não são iguais.';
+  const btn = $('#uBtn'); btn.disabled = true; m.className = 'fmsg'; m.innerHTML = 'Salvando… <div class="prog"><i id="uProg"></i></div>';
+  try {
+    const sal = crypto.getRandomValues(new Uint8Array(16));
+    const base = await crypto.subtle.importKey('raw', enc(s1), 'PBKDF2', false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({name:'PBKDF2', hash:'SHA-256', salt: sal, iterations: ITER}, base, 256);
+    const kek = await crypto.subtle.importKey('raw', bits, 'AES-GCM', false, ['encrypt']);
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const ch = hex(iv) + hex(await crypto.subtle.encrypt({name:'AES-GCM', iv}, kek, RAW));
+    const antigos = usuariosStore(await lerStore(true)).filter(u => u.l === login).flatMap(u => u.ids);
+    await gravarRegistro('pu', textoHex({l: login, n: nome, s: hex(sal), c: ch, t: Date.now()}), p => { const i = $('#uProg'); if (i) i.style.width = Math.round(p * 100) + '%'; });
+    await apagarIds(antigos);
+    ['#uNome', '#uLogin', '#uSenha', '#uSenha2'].forEach(x => $(x).value = '');
+    m.className = 'fmsg ok'; m.textContent = `Acesso de ${nome} (${login}) salvo. Já pode entrar.`;
+    carregarEquipe();
+  } catch(err){ m.className = 'fmsg e'; m.textContent = 'Não consegui salvar: ' + err.message; }
+  finally { btn.disabled = false; }
+});
+$('#uLista').addEventListener('click', async e => {
+  const b = e.target.closest('[data-rmu]'); if (!b) return;
+  if (!b.dataset.conf) { b.dataset.conf = '1'; b.textContent = 'Confirmar'; return; }
+  b.disabled = true;
+  try { await apagarIds(usuariosStore(await lerStore(true)).filter(u => u.l === b.dataset.rmu).flatMap(u => u.ids)); toast('Acesso removido.'); carregarEquipe(); }
+  catch(err){ toast('Não consegui remover: ' + err.message); b.disabled = false; }
+});
 
 /* sessão aberta nesta aba */
 (async () => {
