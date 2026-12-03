@@ -1,0 +1,227 @@
+#!/usr/bin/env python3
+"""Painel de Parcelamentos da equipe Moreira (pasta parcelamentos/ do site).
+
+Os dados e as guias ficam CIFRADOS no repositório (AES-256-GCM). Cada pessoa da
+equipe tem um usuário e uma senha; a senha abre a chave do painel no navegador.
+Sem a senha, os arquivos publicados não revelam nada.
+
+Uso:
+  python scripts/parcelamentos.py chave-nova --chave CAMINHO.key
+  python scripts/parcelamentos.py usuario LOGIN "Nome" --chave CAMINHO.key [--temporaria] [--gestor]
+  python scripts/parcelamentos.py remover LOGIN
+  python scripts/parcelamentos.py publicar --planilha Planilha_Parcelamentos.xlsx --chave CAMINHO.key
+          [--guias PASTA] [--consulta consulta.json]
+
+--guias: pasta com subpastas por mês e por empresa, ex.: PASTA/12-2026/KELLY MATRIZ/DAE.pdf
+--consulta: JSON {"12-2026": {"NOME DA EMPRESA": {"resumo": "...", "alertas": ["rescindido", ...],
+            "parcelamentos": [{"orgao": "...", "modalidade": "...", "parcela": "12/60",
+            "venc": "2026-12-31", "valor": 350.0, "situacao": "ativo"}]}}}
+A chave (.key) NUNCA vai para o repositório: guarde no servidor do escritório.
+"""
+import argparse, getpass, hashlib, json, os, re, secrets, sys, unicodedata
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives import hashes
+
+RAIZ = Path(__file__).resolve().parent.parent
+PASTA = RAIZ / "parcelamentos"
+ACESSOS = PASTA / "acessos.json"
+DADOS = PASTA / "dados.json"
+ITER = 310_000
+BRT = timezone(timedelta(hours=-3))
+
+
+# ---------- cripto ----------
+def kek(senha: str, sal: bytes, it: int = ITER) -> bytes:
+    return PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=sal, iterations=it).derive(senha.encode("utf-8"))
+
+def cifrar(chave: bytes, dados: bytes) -> bytes:
+    iv = secrets.token_bytes(12)
+    return iv + AESGCM(chave).encrypt(iv, dados, None)
+
+def ler_chave(caminho) -> bytes:
+    if not caminho:
+        caminho = os.environ.get("PARC_CHAVE")
+    if not caminho or not Path(caminho).exists():
+        sys.exit("Informe a chave do painel com --chave (ou PARC_CHAVE). Crie uma com 'chave-nova'.")
+    k = bytes.fromhex(Path(caminho).read_text().strip())
+    assert len(k) == 32, "chave inválida"
+    return k
+
+def carregar_acessos():
+    if ACESSOS.exists():
+        return json.loads(ACESSOS.read_text(encoding="utf-8"))
+    return {"v": 1, "kdf": "PBKDF2-SHA256", "iter": ITER, "usuarios": {}}
+
+def salvar_json(p: Path, obj):
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+def senha_temporaria() -> str:
+    pal = ["sol", "rio", "mar", "ipe", "caju", "acai", "ouro", "pena", "lago", "vento", "serra", "trilha",
+           "cedro", "brisa", "ponte", "farol", "jambo", "cupu", "bacuri", "tucano", "arara", "boto", "garca", "tatu"]
+    return "-".join(secrets.choice(pal) for _ in range(4)) + "-" + str(secrets.randbelow(90) + 10)
+
+
+# ---------- planilha ----------
+def norm(s) -> str:
+    s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode()
+    return re.sub(r"\s+", " ", s).strip().upper()
+
+def slug(s) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", norm(s).lower()).strip("-")
+
+def orgaos(local: str):
+    t = norm(local)
+    out = []
+    def add(x):
+        if x not in out:
+            out.append(x)
+    if re.search(r"\bSEFA\b|IPVA|PROREFIS", t): add("SEFA-PA")
+    if re.search(r"\bS\.? ?N\b\.?|SIMPLES|RELP|PERT", t): add("Simples Nacional")
+    if re.search(r"\bMEI\b", t): add("MEI")
+    if re.search(r"PGFN|REGULARIZE", t): add("PGFN")
+    if re.search(r"PREVI", t): add("Previdenciário")
+    if re.search(r"SIMPLIFICADO", t): add("Receita (simplificado)")
+    if re.search(r"IRPF", t): add("IRPF")
+    if re.search(r"TRIMESTRE", t) and "IRPF" not in t: add("IRPJ/CSLL (quotas)")
+    if re.search(r"PREFEITURA|MUNIC", t): add("Municipal")
+    return out or ["Outros"]
+
+SENHA_RE = [re.compile(r"\blogin\b\s*[:=]?\s*\S+", re.I), re.compile(r"\bsenha\b\s*[:=]?\s*\S+", re.I),
+            re.compile(r"(?<![\w.])@\S+")]
+
+def limpar_obs(obs: str) -> str:
+    s = str(obs or "")
+    for r in SENHA_RE:
+        s = r.sub("", s)
+    s = re.sub(r"\s*/\s*$", "", re.sub(r"^\s*/\s*", "", s))
+    return re.sub(r"\s{2,}", " ", s).strip(" -/")
+
+def alertas(local: str, obs: str):
+    t = norm(f"{local} {obs}")
+    a = []
+    if "LIQUIDADO" in t: a.append("liquidado")
+    if "RESCIND" in t: a.append("rescindido")
+    if "DEBITO" in t: a.append("debito_conta")
+    if "CERTIFICADO VENCIDO" in t: a.append("certificado_vencido")
+    if "FEITO UM NOVO" in t or "FAZER PARCELAMENTO" in t: a.append("novo_parcelamento")
+    if "AGUARDAR" in t: a.append("aguardando")
+    return a
+
+def nome_resp(r: str) -> str:
+    r = str(r or "").strip()
+    return {"ROMARIO": "Romário"}.get(norm(r), r.title() if r.isupper() else r) or "Sem responsável"
+
+def ler_planilha(caminho):
+    import openpyxl
+    wb = openpyxl.load_workbook(caminho, data_only=True)
+    meses = {}
+    for ws in wb.worksheets:
+        if not re.fullmatch(r"\d{2}-\d{4}", ws.title.strip()):
+            continue
+        linhas, vistos = [], {}
+        for row in ws.iter_rows(min_row=2, max_col=5, values_only=True):
+            emp, local, resp, status, obs = (list(row) + [None] * 5)[:5]
+            if not emp or norm(emp) in ("ADICIONAR", "EMPRESAS"):
+                continue
+            base = slug(emp)
+            vistos[base] = vistos.get(base, 0) + 1
+            linhas.append({
+                "id": base + (f"-{vistos[base]}" if vistos[base] > 1 else ""),
+                "empresa": str(emp).strip(),
+                "chave": norm(emp),
+                "local": str(local or "").strip(),
+                "orgaos": orgaos(local),
+                "responsavel": nome_resp(resp),
+                "status": str(status or "").strip() or "Pendente",
+                "obs": limpar_obs(obs),
+                "alertas": alertas(local, obs),
+                "guias": [],
+            })
+        meses[ws.title.strip()] = {"empresas": linhas}
+    return meses
+
+
+# ---------- comandos ----------
+def cmd_chave_nova(a):
+    p = Path(a.chave)
+    if p.exists():
+        sys.exit(f"{p} já existe; não sobrescrevo (trocar a chave exige recadastrar todos os usuários).")
+    p.write_text(secrets.token_bytes(32).hex() + "\n")
+    print(f"Chave criada em {p}. Guarde no servidor; não publique.")
+
+def cmd_usuario(a):
+    k = ler_chave(a.chave)
+    login = slug(a.login).replace("-", "")
+    senha = senha_temporaria() if a.temporaria else (os.environ.get("PARC_SENHA") or getpass.getpass(f"Senha para {login}: "))
+    if len(senha) < 10:
+        sys.exit("Use uma senha com pelo menos 10 caracteres.")
+    sal = secrets.token_bytes(16)
+    ac = carregar_acessos()
+    ac["usuarios"][login] = {"nome": a.nome, "gestor": bool(a.gestor), "sal": sal.hex(),
+                             "chave": cifrar(kek(senha, sal, ac["iter"]), k).hex()}
+    salvar_json(ACESSOS, ac)
+    print(f"Usuário '{login}' gravado em {ACESSOS.relative_to(RAIZ)}.")
+    if a.temporaria:
+        print(f"SENHA_TEMPORARIA {login} {senha}")
+
+def cmd_remover(a):
+    ac = carregar_acessos()
+    if ac["usuarios"].pop(a.login, None) is None:
+        sys.exit("Usuário não encontrado.")
+    salvar_json(ACESSOS, ac)
+    print(f"'{a.login}' removido. Para bloquear de vez quem já baixou os dados, gere chave nova e republique.")
+
+def cmd_publicar(a):
+    k = ler_chave(a.chave)
+    meses = ler_planilha(a.planilha)
+    consulta = json.loads(Path(a.consulta).read_text(encoding="utf-8")) if a.consulta else {}
+    for mes, por_emp in consulta.items():
+        idx = {e["chave"]: e for e in meses.get(mes, {}).get("empresas", [])}
+        for nome, c in por_emp.items():
+            e = idx.get(norm(nome))
+            if e:
+                e["consulta"] = c
+                e["alertas"] = sorted(set(e["alertas"]) | set(c.get("alertas", [])))
+    if a.guias:
+        raiz = Path(a.guias)
+        for mesdir in sorted(p for p in raiz.iterdir() if p.is_dir()):
+            mes = mesdir.name
+            if mes not in meses:
+                continue
+            idx = {e["chave"]: e for e in meses[mes]["empresas"]}
+            destino = PASTA / "guias" / mes
+            destino.mkdir(parents=True, exist_ok=True)
+            for empdir in sorted(p for p in mesdir.iterdir() if p.is_dir()):
+                e = idx.get(norm(empdir.name))
+                if not e:
+                    print(f"aviso: pasta sem empresa na planilha: {mes}/{empdir.name}")
+                    continue
+                for pdf in sorted(empdir.glob("*.pdf")):
+                    b = pdf.read_bytes()
+                    nomearq = hashlib.sha256(k + mes.encode() + e["id"].encode() + pdf.name.encode()).hexdigest()[:20] + ".bin"
+                    (destino / nomearq).write_bytes(cifrar(k, b))
+                    e["guias"].append({"arquivo": f"guias/{mes}/{nomearq}", "nome": pdf.name, "bytes": len(b)})
+    agora = datetime.now(BRT)
+    payload = {"atualizado": agora.strftime("%d/%m/%Y %H:%M"), "meses": meses}
+    salvar_json(DADOS, {"v": 1, "c": cifrar(k, json.dumps(payload, ensure_ascii=False).encode("utf-8")).hex()})
+    tot = sum(len(m["empresas"]) for m in meses.values())
+    print(f"Publicado: {len(meses)} meses, {tot} linhas -> {DADOS.relative_to(RAIZ)}")
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sp = ap.add_subparsers(dest="cmd", required=True)
+    p = sp.add_parser("chave-nova"); p.add_argument("--chave", required=True); p.set_defaults(f=cmd_chave_nova)
+    p = sp.add_parser("usuario"); p.add_argument("login"); p.add_argument("nome"); p.add_argument("--chave")
+    p.add_argument("--temporaria", action="store_true"); p.add_argument("--gestor", action="store_true"); p.set_defaults(f=cmd_usuario)
+    p = sp.add_parser("remover"); p.add_argument("login"); p.set_defaults(f=cmd_remover)
+    p = sp.add_parser("publicar"); p.add_argument("--planilha", required=True); p.add_argument("--chave")
+    p.add_argument("--guias"); p.add_argument("--consulta"); p.set_defaults(f=cmd_publicar)
+    a = ap.parse_args(); a.f(a)
+
+if __name__ == "__main__":
+    main()
