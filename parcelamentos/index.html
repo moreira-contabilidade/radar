@@ -210,6 +210,14 @@ legend{font-weight:700;font-size:13px;padding:0 6px}
 .badge{font-size:11px;font-weight:700;background:var(--soft);color:var(--azul);border-radius:6px;padding:2px 7px;margin-left:6px}
 .prog{height:6px;background:var(--soft);border-radius:4px;margin-top:8px;overflow:hidden}.prog i{display:block;height:100%;background:var(--azul);width:0;transition:width .2s}
 
+/* status editável */
+.stsel{display:inline-flex;align-items:center;gap:6px;position:relative}
+.stsel::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c);position:absolute;left:10px;pointer-events:none}
+.stsel select{appearance:none;-webkit-appearance:none;border:1px solid var(--line);border-radius:999px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%235A6A82' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") no-repeat right 10px center;padding:4px 28px 4px 26px;font-weight:700;font-size:13px;color:var(--ink);cursor:pointer;height:30px}
+.stsel select:hover{border-color:var(--azul)}
+.stsel select:disabled{opacity:.6;cursor:wait}
+@media print{.stsel select{border:0;background:none;padding-right:0}}
+
 /* tabelas em linha única */
 .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
 .tblwrap table{border:0;border-radius:0}
@@ -638,7 +646,7 @@ function renderTabela(arr){
       <td class="emp" data-l="Empresa" title="${esc(e.empresa)}"><b>${esc(e.empresa)}</b></td>
       <td data-l="Onde está parcelado" title="${esc(e.local)}"><span class="lin">${e.orgaos.map(o => `<span class="tag">${esc(o)}</span>`).join('')}</span></td>
       <td data-l="Setor">${esc(e.responsavel)}</td>
-      <td data-l="Status"><span class="st"><i style="background:${stCor(e.status)}" aria-hidden="true"></i>${esc(e.status)}</span></td>
+      <td data-l="Status"><label class="stsel" style="--c:${stCor(e.status)}"><span class="sr">Status de ${esc(e.empresa)}</span><select data-st="${esc(e.id)}">${STATUS.map(x => `<option value="${x.k}" ${x.k === e.status ? 'selected' : ''}>${x.k}</option>`).join('')}</select></label></td>
       <td data-l="Guias"><span class="lin">${gs}</span></td>
       <td data-l="Alertas e observações" class="alc" title="${esc(nota)}"><span class="lin">${al}${nota ? `<span class="obs trunc">${esc(nota)}</span>` : ''}${!al && !nota ? '<span class="sem">—</span>' : ''}</span></td></tr>`;
   }).join('') : '<tr><td colspan="6" class="vazio">Nenhuma empresa com esses filtros.</td></tr>';
@@ -663,7 +671,56 @@ function iniciar(){
   $('#vnavEq').hidden = !USER.gestor;
   const ms = meses(); F.mes = ms[ms.length - 1];
   render();
+  aplicarStatus();
 }
+
+/* ---------- status marcado no painel (Enviado / Baixado / Avisado) ----------
+   Cada mudança vira um id "2000-01-01-ps-<hmac16>-<código>-<hora hex>" no armazenamento do site.
+   O hmac (com a chave do painel) esconde qual empresa e qual mês. Vale o mais recente. */
+const ST2C = {Enviado:'en', Baixado:'ba', Avisado:'av', Pendente:'pe'};
+const C2ST = Object.fromEntries(Object.entries(ST2C).map(([a, b]) => [b, a]));
+const RXST = /^2000-01-01-ps-([0-9a-f]{16})-(en|ba|av|pe)-([0-9a-f]+)$/;
+let HK = null, STOV = {};
+async function hmacEmp(mes, id){
+  HK = HK || await crypto.subtle.importKey('raw', RAW, {name:'HMAC', hash:'SHA-256'}, false, ['sign']);
+  return hex(await crypto.subtle.sign('HMAC', HK, enc(mes + '|' + id))).slice(0, 16);
+}
+async function aplicarStatus(){
+  try {
+    const itens = await lerStore(true);
+    STOV = {};
+    for (const [id, v] of Object.entries(itens)) {
+      const m = id.match(RXST); if (!m || !(v && v.cliente === true)) continue;
+      const ts = parseInt(m[3], 16);
+      if (!STOV[m[1]] || ts > STOV[m[1]].ts) STOV[m[1]] = {s: C2ST[m[2]], ts, id};
+    }
+    for (const [mes, md] of Object.entries(D.meses)) for (const e of md.empresas) {
+      e._h = e._h || await hmacEmp(mes, e.id);
+      if (e._orig === undefined) e._orig = e.status;
+      e.status = STOV[e._h] ? STOV[e._h].s : e._orig;
+    }
+    render();
+  } catch(err){ toast('Não consegui ler os status marcados no painel agora.'); }
+}
+$('#tb').addEventListener('change', async ev => {
+  const sel = ev.target.closest('select[data-st]'); if (!sel) return;
+  const e = D.meses[F.mes].empresas.find(x => x.id === sel.dataset.st); if (!e) return;
+  const novo = sel.value, antes = e.status;
+  sel.disabled = true;
+  try {
+    e._h = e._h || await hmacEmp(F.mes, e.id);
+    const ant = STOV[e._h];
+    const ts = Date.now();
+    const id = `${PRE}ps-${e._h}-${ST2C[novo]}-${ts.toString(16)}`;
+    await gravar(id, true);
+    STOV[e._h] = {s: novo, ts, id};
+    if (e._orig === undefined) e._orig = antes;
+    e.status = novo;
+    toast(`${e.empresa}: ${novo}.`);
+    render();
+    if (ant) gravar(ant.id, false).catch(() => {});
+  } catch(err){ sel.value = antes; sel.disabled = false; toast('Não consegui salvar o status: ' + err.message); }
+});
 $('#meses').addEventListener('click', e => { const b = e.target.closest('[data-m]'); if (b) { F.mes = b.dataset.m; render(); } });
 $('#setores').addEventListener('click', e => { const b = e.target.closest('[data-setor]'); if (!b) return; F.setor = F.setor === b.dataset.setor ? '' : b.dataset.setor; render(); if (F.setor) $('#s5').scrollIntoView(); });
 $('#orgs').addEventListener('click', e => { const b = e.target.closest('[data-org]'); if (!b) return; F.orgao = F.orgao === b.dataset.org ? '' : b.dataset.org; render(); if (F.orgao) $('#s5').scrollIntoView(); });

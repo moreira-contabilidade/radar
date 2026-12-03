@@ -9,6 +9,7 @@ Uso:
   python scripts/parcelamentos.py chave-nova --chave CAMINHO.key
   python scripts/parcelamentos.py usuario LOGIN "Nome" --chave CAMINHO.key [--temporaria] [--gestor]
   python scripts/parcelamentos.py remover LOGIN
+  python scripts/parcelamentos.py status --store itens.json --chave CAMINHO.key --planilha X.xlsx --saida Y.xlsx
   python scripts/parcelamentos.py cadastros --store itens.json --chave CAMINHO.key [--saida cadastro.json]
   python scripts/parcelamentos.py publicar --planilha Planilha_Parcelamentos.xlsx --chave CAMINHO.key
           [--guias PASTA] [--consulta consulta.json]
@@ -240,6 +241,34 @@ def ler_cadastros(itens: dict, k: bytes):
             vers[e["e"]] = e
     return sorted(vers.values(), key=lambda e: norm(e["f"]))
 
+RXST = re.compile(r"^2000-01-01-ps-([0-9a-f]{16})-(en|ba|av|pe)-([0-9a-f]+)$")
+C2ST = {"en": "Enviado", "ba": "Baixado", "av": "Avisado", "pe": None}
+
+def cmd_status(a):
+    """Leva para a planilha os status marcados no painel (o mais recente de cada empresa e mês)."""
+    import hmac, openpyxl
+    k = ler_chave(a.chave)
+    j = json.loads(Path(a.store).read_text(encoding="utf-8")); itens = j.get("itens", j)
+    ult = {}
+    for i, v in itens.items():
+        m = RXST.match(i)
+        if m and isinstance(v, dict) and v.get("cliente") is True:
+            ts = int(m.group(3), 16)
+            if m.group(1) not in ult or ts > ult[m.group(1)][0]:
+                ult[m.group(1)] = (ts, C2ST[m.group(2)])
+    meses = ler_planilha(a.planilha)
+    wb = openpyxl.load_workbook(a.planilha)
+    n = 0
+    for mes, md in meses.items():
+        ws = wb[mes]
+        linhas = [r for r in range(2, ws.max_row + 1) if ws.cell(r, 1).value and norm(ws.cell(r, 1).value) not in ("ADICIONAR", "EMPRESAS")]
+        for r, e in zip(linhas, md["empresas"]):
+            h = hmac.new(k, f"{mes}|{e['id']}".encode(), hashlib.sha256).hexdigest()[:16]
+            if h in ult:
+                ws.cell(r, 4).value = ult[h][1]; n += 1
+    wb.save(a.saida)
+    print(f"{n} status aplicados -> {a.saida}")
+
 def cmd_cadastros(a):
     k = ler_chave(a.chave)
     j = json.loads(Path(a.store).read_text(encoding="utf-8"))
@@ -258,6 +287,8 @@ def main():
     p = sp.add_parser("usuario"); p.add_argument("login"); p.add_argument("nome"); p.add_argument("--chave")
     p.add_argument("--temporaria", action="store_true"); p.add_argument("--gestor", action="store_true"); p.set_defaults(f=cmd_usuario)
     p = sp.add_parser("remover"); p.add_argument("login"); p.set_defaults(f=cmd_remover)
+    p = sp.add_parser("status"); p.add_argument("--store", required=True); p.add_argument("--chave")
+    p.add_argument("--planilha", required=True); p.add_argument("--saida", required=True); p.set_defaults(f=cmd_status)
     p = sp.add_parser("cadastros"); p.add_argument("--store", required=True); p.add_argument("--chave"); p.add_argument("--saida")
     p.set_defaults(f=cmd_cadastros)
     p = sp.add_parser("publicar"); p.add_argument("--planilha", required=True); p.add_argument("--chave")
