@@ -178,6 +178,33 @@ def cmd_remover(a):
     salvar_json(ACESSOS, ac)
     print(f"'{a.login}' removido. Para bloquear de vez quem já baixou os dados, gere chave nova e republique.")
 
+def achar_guias(raiz: Path, meses):
+    """Aceita as duas organizações de pasta:
+       RAIZ/<MM-AAAA>/<Empresa>/*.pdf   ou   RAIZ/<Empresa>/Parcelamentos/<MM-AAAA>/*.pdf"""
+    for d in sorted(p for p in raiz.iterdir() if p.is_dir()):
+        if d.name in meses:
+            for emp in sorted(p for p in d.iterdir() if p.is_dir()):
+                yield d.name, emp.name, sorted(emp.glob("*.pdf"))
+        else:
+            base = d / "Parcelamentos" if (d / "Parcelamentos").is_dir() else d
+            for mesdir in sorted(p for p in base.iterdir() if p.is_dir() and p.name in meses):
+                yield mesdir.name, d.name, sorted(mesdir.glob("*.pdf"))
+
+def info_guia(nome: str, mes: str) -> dict:
+    """Lê do nome do arquivo: órgão, vencimento e se é parcela em atraso.
+       Padrão da rotina: "<ÓRGÃO> - parcela <n> - venc <dd-mm-aaaa>[ - ATRASO].pdf"."""
+    t = norm(nome)
+    info = {"orgao": nome.split(" - ")[0].strip() if " - " in nome else ""}
+    m = re.search(r"(\d{2})[-.](\d{2})[-.](\d{4})", nome)
+    atraso = "ATRASO" in t or "VENCID" in t
+    if m:
+        info["venc"] = f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+        mm, aa = mes.split("-")
+        if (int(m.group(3)), int(m.group(2))) < (int(aa), int(mm)):
+            atraso = True
+    info["tipo"] = "atraso" if atraso else "mes"
+    return info
+
 def cmd_publicar(a):
     k = ler_chave(a.chave)
     meses = ler_planilha(a.planilha)
@@ -190,24 +217,21 @@ def cmd_publicar(a):
                 e["consulta"] = c
                 e["alertas"] = sorted(set(e["alertas"]) | set(c.get("alertas", [])))
     if a.guias:
-        raiz = Path(a.guias)
-        for mesdir in sorted(p for p in raiz.iterdir() if p.is_dir()):
-            mes = mesdir.name
-            if mes not in meses:
-                continue
+        for mes, empnome, pdfs in achar_guias(Path(a.guias), meses):
             idx = {e["chave"]: e for e in meses[mes]["empresas"]}
+            e = idx.get(norm(empnome))
+            if not e:
+                print(f"aviso: pasta sem empresa na planilha: {mes}/{empnome}")
+                continue
             destino = PASTA / "guias" / mes
             destino.mkdir(parents=True, exist_ok=True)
-            for empdir in sorted(p for p in mesdir.iterdir() if p.is_dir()):
-                e = idx.get(norm(empdir.name))
-                if not e:
-                    print(f"aviso: pasta sem empresa na planilha: {mes}/{empdir.name}")
-                    continue
-                for pdf in sorted(empdir.glob("*.pdf")):
-                    b = pdf.read_bytes()
-                    nomearq = hashlib.sha256(k + mes.encode() + e["id"].encode() + pdf.name.encode()).hexdigest()[:20] + ".bin"
-                    (destino / nomearq).write_bytes(cifrar(k, b))
-                    e["guias"].append({"arquivo": f"guias/{mes}/{nomearq}", "nome": pdf.name, "bytes": len(b)})
+            for pdf in pdfs:
+                b = pdf.read_bytes()
+                nomearq = hashlib.sha256(k + mes.encode() + e["id"].encode() + pdf.name.encode()).hexdigest()[:20] + ".bin"
+                (destino / nomearq).write_bytes(cifrar(k, b))
+                e["guias"].append({"arquivo": f"guias/{mes}/{nomearq}", "nome": pdf.name, "bytes": len(b), **info_guia(pdf.name, mes)})
+            if e["guias"] and e["status"] == "Pendente":
+                e["status"] = "Baixado"   # guia salva na pasta = parcelamento baixado
     agora = datetime.now(BRT)
     payload = {"atualizado": agora.strftime("%d/%m/%Y %H:%M"), "meses": meses}
     salvar_json(DADOS, {"v": 1, "c": cifrar(k, json.dumps(payload, ensure_ascii=False).encode("utf-8")).hex()})

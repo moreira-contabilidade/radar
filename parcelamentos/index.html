@@ -226,6 +226,19 @@ legend{font-weight:700;font-size:13px;padding:0 6px}
 @media(prefers-reduced-motion:reduce){.spin{animation:none}}
 .badge.err{background:#FDECEC;color:var(--critT)}
 
+/* guias baixadas */
+.gbtn{border:1px solid;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;white-space:nowrap;background:#fff}
+.gbtn.ok{border-color:#9ED9A8;background:#EAF7EC;color:var(--okT)}
+.gbtn.at{border-color:#F3C1C1;background:#FDECEC;color:var(--critT)}
+.gbtn:hover{filter:brightness(.97)}
+.gbox{padding:26px 28px 22px;min-width:min(560px,90vw)}
+.gbox h2{margin:0 0 2px;font-size:20px}
+.gh{font-size:14px;margin:18px 0 8px;display:flex;gap:8px;align-items:center}.gh.ok{color:var(--okT)}.gh.at{color:var(--critT)}
+.gh em{font-style:normal;background:var(--soft);color:var(--ink);border-radius:999px;padding:1px 8px;font-size:12px}
+.glist{list-style:none;margin:0;padding:0}
+.glist li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--grid)}
+.glist small{display:block;color:var(--mute);font-size:12px}
+
 /* tabelas em linha única */
 .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
 .tblwrap table{border:0;border-radius:0}
@@ -245,6 +258,80 @@ legend{font-weight:700;font-size:13px;padding:0 6px}
 .tbl td.acts button:hover{border-color:var(--azul);background:var(--soft)}
 .tbl tbody tr:nth-child(even) td{background:#FAFBFD}
 @media(max-width:820px){.tblwrap{border:0;background:transparent;overflow:visible}.tbl th,.tbl td{white-space:normal}.tbl .lin{flex-wrap:wrap}.tbl td.emp{max-width:none}.tbl td.acts{text-align:left}}
+
+/* ===== layout com barra lateral ===== */
+#app:not([hidden]){display:grid;grid-template-columns:220px minmax(0,1fr);min-height:100vh}
+.side{background:#fff;border-right:1px solid var(--line);padding:22px 14px 18px;display:flex;flex-direction:column;gap:6px;position:sticky;top:0;height:100vh}
+.side .logo{height:30px;width:auto;align-self:flex-start;margin:0 6px 4px}
+.side .ptit{margin:0 8px 16px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ouro)}
+.side .vnav{display:flex;flex-direction:column;gap:4px;margin:0}
+.side .vnav button{display:flex;align-items:center;gap:10px;background:transparent;border:0;border-radius:10px;padding:10px 12px;font-weight:600;font-size:14px;color:var(--mute);text-align:left}
+.side .vnav button:hover{background:var(--soft);color:var(--ink)}
+.side .vnav button[aria-current=page]{background:var(--navy);color:#fff}
+.side .ic{width:20px;text-align:center;font-size:15px}
+.side .u{margin-top:auto;border-top:1px solid var(--line);padding:14px 8px 0;font-size:13px;color:var(--mute);display:flex;flex-direction:column;gap:8px}
+.side .u button{align-self:flex-start;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 14px;font-weight:600;font-size:13px}
+.area{min-width:0;display:flex;flex-direction:column}
+.bar{background:transparent!important;color:var(--ink);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;padding:22px 28px 14px}
+.bar h1{font-size:26px;line-height:1.15;margin:0}
+.bar p{margin:2px 0 0;color:var(--mute);font-size:13px}
+.bar .meses button{border-color:var(--line);color:var(--mute);background:#fff}
+.bar .meses button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.area main{padding:0 28px 40px}
+.area footer{padding:6px 28px 24px;text-align:left}
+#vConf .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border:0;margin-bottom:16px}
+#vConf .kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0}
+#vConf .kpi b{font-size:28px;color:var(--ink)}
+#vConf .kpi span{color:var(--mute)}
+#vConf .kpi i{color:var(--ouro)}
+#vConf .kpi.al b{color:var(--crit)}
+.settabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.settabs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;color:var(--ink);display:inline-flex;gap:8px;align-items:center}
+.settabs button em{font-style:normal;font-size:12px;color:var(--mute);font-weight:700}
+.settabs button .mini{width:46px;height:5px;border-radius:3px;background:var(--soft);overflow:hidden;display:inline-block}
+.settabs button .mini i{display:block;height:100%;background:var(--ok)}
+.settabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.settabs button[aria-pressed=true] em{color:#C9D3E3}
+.settabs .sep{width:1px;background:var(--line);margin:0 4px}
+.confgrid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;align-items:start}
+.tbl.lista tbody tr{cursor:pointer}
+.tbl.lista td.emp{max-width:220px}
+@media(min-width:1181px) and (max-width:1560px){.tbl.lista th:nth-child(3),.tbl.lista td:nth-child(3){display:none}}
+.tbl.lista tbody tr:hover td{background:var(--soft)}
+.tbl.lista tbody tr.sel td{background:#E8EEF8}
+.tbl.lista tbody tr.sel td:first-child{box-shadow:inset 3px 0 0 var(--navy)}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;white-space:nowrap}
+.pill i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.pill.ok{background:#EAF7EC;color:var(--okT)}.pill.at{background:#FDECEC;color:var(--critT)}.pill.ne{background:var(--soft);color:var(--mute)}
+.pill.en{background:#EAF7EC;color:var(--okT)}.pill.fi{background:#E3E8F0;color:var(--navy)}.pill.ba{background:#E7EEF8;color:var(--azul)}.pill.av{background:#FFF5DC;color:#7A5300}.pill.pe{background:var(--soft);color:var(--mute)}
+.drawer{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+.drawer h3{margin:0;font-size:18px;line-height:1.25}
+.drawer .sub{color:var(--mute);font-size:13px;margin:4px 0 12px}
+.drawer .lbl{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin:16px 0 6px}
+.drawer .gli{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:6px;font-size:13px}
+.drawer .gli small{display:block;color:var(--mute);font-size:12px}
+.drawer .gli.at{border-color:#F3C1C1;background:#FFF8F8}
+.drawer .acts2{display:grid;gap:8px;margin-top:6px}
+.drawer .acts2 .btn{width:100%;height:42px}
+.drawer .acts2 .btn[disabled]{opacity:1;background:#EAF7EC;color:var(--okT);cursor:default}
+.drawer .acts2 .btn.fin[disabled]{background:#E3E8F0;color:var(--navy)}
+.drawer .acts2 .btn.fin{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+.drawer .acts2 .btn.fin:hover{background:var(--soft)}
+.drawer .outros{display:flex;gap:6px;flex-wrap:wrap}
+.drawer .outros button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:600}
+.drawer .outros button[aria-pressed=true]{border-color:var(--navy);background:var(--navy);color:#fff}
+.drawer .vazio2{color:var(--mute);font-size:14px;text-align:center;padding:30px 8px}
+.drawer .fechar{display:none;float:right;border:0;background:var(--soft);border-radius:50%;width:32px;height:32px;font-size:16px}
+@media(max-width:1180px){.confgrid{grid-template-columns:1fr}
+ .drawer{position:fixed;left:0;right:0;bottom:0;top:auto;max-height:78vh;border-radius:18px 18px 0 0;box-shadow:0 -10px 40px rgba(29,46,70,.25);z-index:40;transform:translateY(105%);transition:transform .2s}
+ .drawer.open{transform:none}.drawer .fechar{display:block}}
+@media(max-width:860px){#app:not([hidden]){grid-template-columns:1fr}
+ .side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;padding:12px 14px;border-right:0;border-bottom:1px solid var(--line)}
+ .side .ptit{display:none}.side .vnav{flex-direction:row;flex-wrap:wrap}.side .vnav button{padding:8px 10px}
+ .side .u{margin:0 0 0 auto;border:0;padding:0;flex-direction:row;align-items:center}
+ .bar,.area main,.area footer{padding-left:16px;padding-right:16px}
+ #vConf .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.side,.drawer,.settabs,.bar .meses{display:none!important}#app:not([hidden]){display:block}}
 
 /* tooltip */
 #tip{position:fixed;pointer-events:none;background:var(--navy);color:#fff;font-size:12px;line-height:1.4;padding:7px 10px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.2);z-index:50;max-width:240px}
@@ -284,66 +371,67 @@ legend{font-weight:700;font-size:13px;padding:0 6px}
 
 <!-- ============ PAINEL ============ -->
 <div id="app" hidden>
-<header class="top">
- <div class="wrap">
-  <div class="toprow">
-   <img src="../brand/moreira_horizontal_branco_1000w.png" alt="Moreira Contabilidade">
-   <span class="t">Parcelamentos</span>
-   <nav class="vnav" id="vnav" aria-label="Seções"><button type="button" data-v="conf" aria-current="page">📊 Conferência</button><button type="button" data-v="emp">🏢 Empresas</button><button type="button" data-v="eq" id="vnavEq" hidden>👥 Equipe</button></nav>
-   <div class="u"><span id="unome"></span><button id="sair" type="button">Sair</button></div>
-  </div>
-  <div class="hero" id="hero">
-   <div>
-    <h1 id="htit">Conferência de parcelamentos</h1>
-    <p id="hsub"></p>
-   </div>
-   <nav class="meses" id="meses" aria-label="Mês da conferência"></nav>
-  </div>
-  <div class="kpis" id="kpis"></div>
- </div>
+<aside class="side" aria-label="Menu">
+ <img class="logo" src="../brand/moreira_horizontal_azul_1000w.png" alt="Moreira Contabilidade">
+ <p class="ptit">Parcelamentos</p>
+ <nav class="vnav" id="vnav" aria-label="Seções">
+  <button type="button" data-v="conf" aria-current="page"><span class="ic" aria-hidden="true">☑</span>Conferência</button>
+  <button type="button" data-v="emp"><span class="ic" aria-hidden="true">▦</span>Empresas</button>
+  <button type="button" data-v="eq" id="vnavEq" hidden><span class="ic" aria-hidden="true">◎</span>Equipe</button>
+  <button type="button" data-v="res"><span class="ic" aria-hidden="true">▤</span>Resumo</button>
+ </nav>
+ <div class="u"><span id="unome"></span><button id="sair" type="button">Sair</button></div>
+</aside>
+<div class="area">
+<header class="bar">
+ <div><h1 id="htit">Conferência</h1><p id="hsub"></p></div>
+ <nav class="meses" id="meses" aria-label="Mês da conferência"></nav>
 </header>
-
-<main class="wrap">
+<main>
 <div id="vConf">
+ <div class="kpis" id="kpis"></div>
+ <div class="settabs" id="setTabs" aria-label="Setores"></div>
+ <div class="filtros">
+  <label class="sr" for="fq">Buscar</label>
+  <input type="search" id="fq" placeholder="Buscar empresa, órgão ou observação…">
+  <label class="sr" for="fo">Órgão</label><select id="fo"></select>
+  <label class="sr" for="ft">Envio</label><select id="ft"></select>
+  <label class="chk"><input type="checkbox" id="fa"> Só com alerta</label>
+  <div class="acoes"><button class="btn g" id="csv" type="button">Baixar CSV</button><button class="btn g" id="imp" type="button">Imprimir</button></div>
+ </div>
+ <div class="ativos" id="ativos"></div>
+ <div class="confgrid">
+  <section aria-labelledby="s5">
+   <h2 id="s5" class="sr">Empresas do mês</h2>
+   <p class="cont" id="cont" aria-live="polite"></p>
+   <div class="tblwrap"><table class="tbl lista">
+    <thead><tr><th><button data-sort="empresa">Empresa</button></th><th>Parcelamentos</th><th><button data-sort="responsavel">Setor</button></th><th>Guia</th><th><button data-sort="status">Envio</button></th></tr></thead>
+    <tbody id="tb"></tbody>
+   </table></div>
+  </section>
+  <aside class="drawer" id="drawer" aria-label="Detalhes da empresa"></aside>
+ </div>
+</div>
+
+<div id="vRes" hidden>
  <section class="sec" aria-labelledby="s1">
-  <div class="sech"><h2 id="s1">Conferência por setor</h2><p>Clique num setor para ver só as empresas dele.</p></div>
+  <div class="sech"><h2 id="s1">Conferência por setor</h2><p>Clique num setor para abrir a lista dele.</p></div>
   <div class="legend" id="leg"></div>
   <div class="setores" id="setores"></div>
  </section>
-
  <div class="grid2 sec">
   <section class="panel" aria-labelledby="s2">
    <div class="sech"><h2 id="s2">Precisa de atenção</h2><p id="attc"></p></div>
    <ul class="att" id="att"></ul>
   </section>
   <section class="panel" aria-labelledby="s3">
-   <div class="sech"><h2 id="s3">Empresas por órgão</h2><p>Clique para filtrar.</p></div>
+   <div class="sech"><h2 id="s3">Empresas por órgão</h2><p>Clique para filtrar a lista.</p></div>
    <div id="orgs"></div>
   </section>
  </div>
-
  <section class="sec panel" aria-labelledby="s4">
   <div class="sech"><h2 id="s4">O que mudou</h2><p id="mudsub"></p></div>
   <div class="mud" id="mud"></div>
- </section>
-
- <section class="sec" aria-labelledby="s5">
-  <div class="sech"><h2 id="s5">Empresas e guias do mês</h2><p>As guias em PDF baixam já abertas, direto do arquivo cifrado.</p></div>
-  <div class="filtros">
-   <label class="sr" for="fq">Buscar</label>
-   <input type="search" id="fq" placeholder="Buscar empresa, órgão ou observação…">
-   <label class="sr" for="fs">Setor</label><select id="fs"></select>
-   <label class="sr" for="fo">Órgão</label><select id="fo"></select>
-   <label class="sr" for="ft">Envio</label><select id="ft"></select>
-   <label class="chk"><input type="checkbox" id="fa"> Só com alerta</label>
-   <div class="acoes"><button class="btn g" id="csv" type="button">Baixar CSV</button><button class="btn g" id="imp" type="button">Imprimir</button></div>
-  </div>
-  <div class="ativos" id="ativos"></div>
-  <p class="cont" id="cont" aria-live="polite"></p>
-  <div class="tblwrap"><table class="tbl">
-   <thead><tr><th><button data-sort="empresa">Empresa</button></th><th>Onde está parcelado</th><th><button data-sort="responsavel">Setor</button></th><th><button data-sort="status">Envio</button></th><th>Guias</th><th>Alertas e observações</th></tr></thead>
-   <tbody id="tb"></tbody>
-  </table></div>
  </section>
 </div>
 
@@ -388,6 +476,16 @@ legend{font-weight:700;font-size:13px;padding:0 6px}
 </div>
 </main>
 
+<!-- ============ GUIAS DA EMPRESA ============ -->
+<dialog id="gDlg" aria-labelledby="gDlgT">
+ <div class="gbox">
+  <h2 id="gDlgT">Guias baixadas</h2>
+  <p class="dica" id="gDlgS"></p>
+  <div id="gDlgL"></div>
+  <div class="dlgbtns"><button class="btn g" type="button" id="gFechar">Fechar</button></div>
+ </div>
+</dialog>
+
 <!-- ============ MODAL CADASTRO ============ -->
 <dialog id="eDlg" aria-labelledby="eDlgT">
  <form id="eForm" class="form" method="dialog" novalidate>
@@ -415,6 +513,7 @@ legend{font-weight:700;font-size:13px;padding:0 6px}
  </form>
 </dialog>
 <footer id="foot"></footer>
+</div>
 </div>
 <div id="tip" hidden role="tooltip"></div>
 <div id="toast" hidden role="status"></div>
@@ -496,7 +595,7 @@ const mesLongo = m => { const [mm, aa] = m.split('-'); return ['Janeiro','Fevere
 const ordMes = m => { const [mm, aa] = m.split('-'); return +aa * 100 + +mm; };
 
 /* ---------- estado ---------- */
-const F = {mes:null, q:'', setor:'', orgao:'', status:'', alerta:false, sort:'ordem', dir:1};
+const F = {mes:null, q:'', setor:'', orgao:'', status:'', alerta:false, pend:false, sel:null, sort:'ordem', dir:1};
 const meses = () => Object.keys(D.meses).sort((a,b) => ordMes(a) - ordMes(b));
 const linhas = () => D.meses[F.mes].empresas.map((e,i) => ({...e, ordem:i}));
 
@@ -533,17 +632,26 @@ function renderMeses(){
 
 function renderKPIs(arr){
   const c = contar(arr), n = arr.length;
-  const guias = arr.reduce((s,e) => s + (e.guias||[]).length, 0);
+  const comGuia = arr.filter(e => (e.guias||[]).some(g => g.tipo !== 'atraso')).length;
+  const atr = arr.filter(e => (e.guias||[]).some(g => g.tipo === 'atraso')).length;
   const crit = arr.filter(e => e.alertas.some(a => alertaInfo(a).n === 'c')).length;
-  const pct = n ? Math.round((c.Enviado + c.Finalizado) / n * 100) : 0;
+  const feito = c.Enviado + c.Finalizado, pct = n ? Math.round(feito / n * 100) : 0;
   $('#kpis').innerHTML = [
     [n, 'Empresas no mês', ''],
-    [c.Enviado + c.Finalizado, 'Envio feito ou finalizado', pct + '%'],
-    [c.Baixado + c.Avisado, 'Baixadas ou avisadas', ''],
-    [c.Pendente, 'Sem status', ''],
-    [guias, 'Guias emitidas no painel', ''],
-    [crit, 'Alertas críticos', '', crit ? 'al' : '']
+    [comGuia, 'Guia do mês baixada', n ? Math.round(comGuia / n * 100) + '%' : ''],
+    [feito, 'Envio feito ou finalizado', pct + '%'],
+    [atr + crit, 'Atraso ou alerta crítico', atr ? atr + ' com guia em atraso' : '', (atr + crit) ? 'al' : '']
   ].map(([v,l,x,cl]) => `<div class="kpi ${cl||''}"><b>${v}</b><span>${l} ${x ? `<i>${x}</i>` : ''}</span></div>`).join('');
+}
+
+function renderSetTabs(arr){
+  const g = {}; arr.forEach(e => (g[e.responsavel] = g[e.responsavel] || []).push(e));
+  const nomes = Object.keys(g).sort((a, b) => g[b].length - g[a].length);
+  const feito = l => { const c = contar(l); return l.length ? Math.round((c.Enviado + c.Finalizado) / l.length * 100) : 0; };
+  const pend = arr.filter(e => e.status === 'Pendente').length;
+  $('#setTabs').innerHTML = `<button type="button" data-tab="" aria-pressed="${!F.setor && !F.pend}">Todos <em>${arr.length}</em></button>`
+    + nomes.map(nm => `<button type="button" data-tab="${esc(nm)}" aria-pressed="${F.setor === nm}" title="${feito(g[nm])}% com envio feito ou finalizado">${esc(nm)} <em>${g[nm].length}</em><span class="mini" aria-hidden="true"><i style="width:${feito(g[nm])}%"></i></span></button>`).join('')
+    + `<span class="sep" aria-hidden="true"></span><button type="button" data-tab="__pend" aria-pressed="${!!F.pend}">Só pendentes <em>${pend}</em></button>`;
 }
 
 function renderSetores(arr){
@@ -626,6 +734,7 @@ function filtrar(arr){
     if (F.setor && e.responsavel !== F.setor) return false;
     if (F.orgao && !e.orgaos.includes(F.orgao)) return false;
     if (F.status && e.status !== F.status) return false;
+    if (F.pend && e.status !== 'Pendente') return false;
     if (F.alerta && !temAlertaReal(e)) return false;
     if (q) {
       const t = [e.empresa, e.local, e.obs, e.responsavel, e.orgaos.join(' '), e.consulta && e.consulta.resumo].join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -648,29 +757,59 @@ function renderTabela(arr){
   if (F.alerta) at.push(['alerta', 'Só com alerta']);
   if (F.q) at.push(['q', 'Busca: ' + F.q]);
   $('#ativos').innerHTML = at.map(([k,t]) => `<button type="button" data-limpa="${k}" aria-label="Remover filtro ${esc(t)}">${esc(t)} ✕</button>`).join('') + (at.length > 1 ? '<button type="button" data-limpa="tudo">Limpar tudo</button>' : '');
+  const pillEnvio = st => { const k = ST2C[st] || 'pe'; const x = STATUS.find(y => y.k === st) || {}; return `<span class="pill ${k}"><i style="background:${stCor(st)}"></i>${esc(x.rot || st)}</span>`; };
   $('#tb').innerHTML = f.length ? f.map(e => {
-    const al = e.alertas.map(a => { const i = alertaInfo(a); return `<span class="al2 ${i.n}">${i.n==='c'?'⚠ ':''}${esc(i.t)}</span>`; }).join('');
-    const nota = [e.obs, e.consulta && e.consulta.resumo ? 'Consulta: ' + e.consulta.resumo : ''].filter(Boolean).join(' · ');
-    const gs = (e.guias||[]).length ? e.guias.map((g,j) => `<button type="button" class="guia" data-g="${esc(e.id)}|${j}" title="Baixar ${esc(g.nome)}" aria-label="Baixar ${esc(g.nome)}">⬇ PDF${e.guias.length > 1 ? ' ' + (j + 1) : ''}</button>`).join('') : '<span class="sem">—</span>';
-    return `<tr>
-      <td class="emp" data-l="Empresa" title="${esc(e.empresa)}"><b>${esc(e.empresa)}</b></td>
-      <td data-l="Onde está parcelado" title="${esc(e.local)}"><span class="lin">${e.orgaos.map(o => `<span class="tag">${esc(o)}</span>`).join('')}</span></td>
+    const gm = (e.guias||[]).filter(g => g.tipo !== 'atraso').length, ga = (e.guias||[]).filter(g => g.tipo === 'atraso').length;
+    const guia = (gm ? '<span class="pill ok">✓ Baixada</span>' : (ga ? '' : '<span class="pill ne">Não baixada</span>')) + (ga ? ` <span class="pill at">⚠ ${ga} em atraso</span>` : '');
+    const crit = e.alertas.some(a => alertaInfo(a).n === 'c');
+    return `<tr data-row="${esc(e.id)}" class="${F.sel === e.id ? 'sel' : ''}" tabindex="0" aria-label="Abrir ${esc(e.empresa)}">
+      <td class="emp" data-l="Empresa" title="${esc(e.empresa)}"><b>${esc(e.empresa)}</b>${crit ? ' <span class="al2 c" title="' + esc(e.alertas.map(a => alertaInfo(a).t).join(', ')) + '">⚠</span>' : ''}</td>
+      <td data-l="Parcelamentos" title="${esc(e.orgaos.join(', ') + ' — ' + e.local)}"><span class="lin">${e.orgaos.map(o => `<span class="tag">${esc(CURTO[o] || o)}</span>`).join('')}</span></td>
       <td data-l="Setor">${esc(e.responsavel)}</td>
-      <td data-l="Envio"><label class="stsel" style="--c:${stCor(e.status)}"><span class="sr">Envio de ${esc(e.empresa)}</span><select data-st="${esc(e.id)}">${STATUS.map(x => `<option value="${x.k}" ${x.k === e.status ? 'selected' : ''}>${x.rot || x.k}</option>`).join('')}</select></label></td>
-      <td data-l="Guias"><span class="lin">${gs}</span></td>
-      <td data-l="Alertas e observações" class="alc" title="${esc(nota)}"><span class="lin">${al}${nota ? `<span class="obs trunc">${esc(nota)}</span>` : ''}${!al && !nota ? '<span class="sem">—</span>' : ''}</span></td></tr>`;
-  }).join('') : '<tr><td colspan="6" class="vazio">Nenhuma empresa com esses filtros.</td></tr>';
+      <td data-l="Guia"><span class="lin">${guia}</span></td>
+      <td data-l="Envio">${pillEnvio(e.status)}</td></tr>`;
+  }).join('') : '<tr><td colspan="5" class="vazio">Nenhuma empresa com esses filtros.</td></tr>';
+}
+
+const CURTO = {'Simples Nacional':'SN', 'SEFA-PA':'SEFA', 'Previdenciário':'Previd.', 'Receita (simplificado)':'Receita', 'IRPJ/CSLL (quotas)':'Quotas', 'Municipal':'Munic.'};
+function renderDrawer(){
+  const dw = $('#drawer');
+  const e = F.sel && D.meses[F.mes].empresas.find(x => x.id === F.sel);
+  if (!e) { dw.classList.remove('open'); dw.innerHTML = '<div class="vazio2">Clique numa empresa da lista para ver as guias baixadas e marcar o envio.</div>'; return; }
+  const dt = v => v ? v.split('-').reverse().join('/') : '—';
+  const gl = (e.guias || []).map((g, j) => ({...g, j}));
+  const parc = n => { const m = String(n).match(/parcela\s*(\d+)/i); return m ? 'parcela ' + m[1] + ' · ' : ''; };
+  const gli = g => `<div class="gli ${g.tipo === 'atraso' ? 'at' : ''}" title="${esc(g.nome)}"><span><b>${esc(g.orgao || 'Guia')}</b>${g.tipo === 'atraso' ? ' · em atraso' : ''}<small>${parc(g.nome)}vence ${esc(dt(g.venc))}</small></span><button type="button" class="guia" data-g="${esc(e.id)}|${g.j}">⬇ PDF</button></div>`;
+  const gm = gl.filter(g => g.tipo !== 'atraso'), ga = gl.filter(g => g.tipo === 'atraso');
+  const al = e.alertas.map(a => { const i = alertaInfo(a); return `<span class="al2 ${i.n}">${i.n === 'c' ? '⚠ ' : ''}${esc(i.t)}</span>`; }).join(' ');
+  dw.innerHTML = `<button type="button" class="fechar" data-fechar aria-label="Fechar">✕</button>
+    <h3>${esc(e.empresa)}</h3>
+    <p class="sub">${esc(e.responsavel)} · ${esc(e.orgaos.join(', '))}</p>
+    ${al ? `<div class="lin" style="flex-wrap:wrap;display:flex;gap:4px">${al}</div>` : ''}
+    <div class="lbl">Guia do mês</div>
+    ${gm.length ? gm.map(gli).join('') : '<p class="sem">Ainda não baixada na pasta da empresa.</p>'}
+    ${ga.length ? '<div class="lbl" style="color:var(--critT)">Parcelas em atraso baixadas</div>' + ga.map(gli).join('') : ''}
+    <div class="lbl">Envio · agora: ${esc((STATUS.find(x => x.k === e.status) || {}).rot || e.status)}</div>
+    <div class="acts2">
+      <button type="button" class="btn" data-mst="Enviado" ${e.status === 'Enviado' ? 'disabled' : ''}>${e.status === 'Enviado' ? '✓ Envio feito' : 'Marcar envio feito'}</button>
+      <button type="button" class="btn fin" data-mst="Finalizado" ${e.status === 'Finalizado' ? 'disabled' : ''}>${e.status === 'Finalizado' ? '✓ Parcelamento finalizado' : 'Parcelamento finalizado'}</button>
+    </div>
+    <div class="lbl">Outro status</div>
+    <div class="outros">${['Baixado', 'Avisado', 'Pendente'].map(k => `<button type="button" data-mst="${k}" aria-pressed="${e.status === k}">${k}</button>`).join('')}</div>
+    <div class="lbl">Na planilha</div>
+    <p class="obs" style="margin:0">${esc(e.local)}</p>
+    ${e.obs ? `<p class="obs" style="margin:6px 0 0"><b>Obs.:</b> ${esc(e.obs)}</p>` : ''}
+    ${e.consulta && e.consulta.resumo ? `<p class="obs" style="margin:6px 0 0"><b>Consulta:</b> ${esc(e.consulta.resumo)}</p>` : ''}`;
 }
 
 function render(){
   const arr = linhas();
-  $('#hsub').textContent = `${mesLongo(F.mes)} · dados atualizados em ${D.atualizado}`;
-  renderMeses(); renderKPIs(arr); renderSetores(arr); renderOrgaos(arr); renderAtencao(arr); renderMudancas(arr);
-  opcoes($('#fs'), [...new Set(arr.map(e => e.responsavel))].sort(), 'Todos os setores');
+  if (!$('#vConf').hidden || !$('#vRes').hidden) $('#hsub').textContent = `${mesLongo(F.mes)} · dados atualizados em ${D.atualizado}`;
+  renderMeses(); renderKPIs(arr); renderSetTabs(arr); renderSetores(arr); renderOrgaos(arr); renderAtencao(arr); renderMudancas(arr);
   opcoes($('#fo'), [...new Set(arr.flatMap(e => e.orgaos))].sort(), 'Todos os órgãos');
   opcoes($('#ft'), STATUS.map(s => s.k), 'Todos os envios');
-  $('#fs').value = F.setor; $('#fo').value = F.orgao; $('#ft').value = F.status;
-  renderTabela(arr);
+  $('#fo').value = F.orgao; $('#ft').value = F.status;
+  renderTabela(arr); renderDrawer();
   $('#foot').textContent = `Moreira Contabilidade · Painel interno de parcelamentos · ${USER ? 'Conectado como ' + USER.nome : ''}`;
 }
 
@@ -712,30 +851,40 @@ async function aplicarStatus(){
     render();
   } catch(err){ toast('Não consegui ler os status marcados no painel agora.'); }
 }
-$('#tb').addEventListener('change', async ev => {
-  const sel = ev.target.closest('select[data-st]'); if (!sel) return;
-  const e = D.meses[F.mes].empresas.find(x => x.id === sel.dataset.st); if (!e) return;
-  const novo = sel.value, antes = e.status;
-  sel.disabled = true;
+async function mudarStatus(e, novo){
+  const antes = e.status; if (novo === antes) return;
+  if (e._orig === undefined) e._orig = antes;
+  e.status = novo; render();                       /* muda na tela na hora */
+  toast(`${e.empresa}: ${novo === 'Finalizado' ? 'parcelamento finalizado' : novo === 'Enviado' ? 'envio feito' : novo}.`);
   try {
     e._h = e._h || await hmacEmp(F.mes, e.id);
-    const ant = STOV[e._h];
-    const ts = Date.now();
+    const ant = STOV[e._h], ts = Date.now();
     const id = `${PRE}ps-${e._h}-${ST2C[novo]}-${ts.toString(16)}`;
     await gravar(id, true);
     STOV[e._h] = {s: novo, ts, id};
-    if (e._orig === undefined) e._orig = antes;
-    e.status = novo;
-    toast(`${e.empresa}: ${novo === 'Finalizado' ? 'parcelamento finalizado' : novo}.`);
-    render();
     if (ant) gravar(ant.id, false).catch(() => {});
-  } catch(err){ sel.value = antes; sel.disabled = false; toast('Não consegui salvar o status: ' + err.message); }
+  } catch(err){ e.status = antes; render(); toast('Não consegui salvar o envio: ' + err.message); }
+}
+$('#tb').addEventListener('click', ev => {
+  const tr = ev.target.closest('tr[data-row]'); if (!tr) return;
+  F.sel = tr.dataset.row; renderTabela(linhas()); renderDrawer(); $('#drawer').classList.add('open');
+});
+$('#tb').addEventListener('keydown', ev => { if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.matches('tr[data-row]')) { ev.preventDefault(); ev.target.click(); } });
+$('#drawer').addEventListener('click', ev => {
+  if (ev.target.closest('[data-fechar]')) { $('#drawer').classList.remove('open'); return; }
+  const b = ev.target.closest('[data-mst]');
+  if (b) { const e = D.meses[F.mes].empresas.find(x => x.id === F.sel); if (e) mudarStatus(e, b.dataset.mst); return; }
+  baixarGuia(ev);
+});
+$('#setTabs').addEventListener('click', ev => {
+  const b = ev.target.closest('[data-tab]'); if (!b) return;
+  if (b.dataset.tab === '__pend') F.pend = !F.pend; else { F.setor = b.dataset.tab; F.pend = false; }
+  render();
 });
 $('#meses').addEventListener('click', e => { const b = e.target.closest('[data-m]'); if (b) { F.mes = b.dataset.m; render(); } });
-$('#setores').addEventListener('click', e => { const b = e.target.closest('[data-setor]'); if (!b) return; F.setor = F.setor === b.dataset.setor ? '' : b.dataset.setor; render(); if (F.setor) $('#s5').scrollIntoView(); });
-$('#orgs').addEventListener('click', e => { const b = e.target.closest('[data-org]'); if (!b) return; F.orgao = F.orgao === b.dataset.org ? '' : b.dataset.org; render(); if (F.orgao) $('#s5').scrollIntoView(); });
+$('#setores').addEventListener('click', e => { const b = e.target.closest('[data-setor]'); if (!b) return; F.setor = b.dataset.setor; F.pend = false; verView('conf'); render(); });
+$('#orgs').addEventListener('click', e => { const b = e.target.closest('[data-org]'); if (!b) return; F.orgao = b.dataset.org; verView('conf'); render(); });
 $('#fq').addEventListener('input', e => { F.q = e.target.value.trim(); renderTabela(linhas()); });
-$('#fs').addEventListener('change', e => { F.setor = e.target.value; render(); });
 $('#fo').addEventListener('change', e => { F.orgao = e.target.value; render(); });
 $('#ft').addEventListener('change', e => { F.status = e.target.value; renderTabela(linhas()); });
 $('#fa').addEventListener('change', e => { F.alerta = e.target.checked; renderTabela(linhas()); });
@@ -754,7 +903,19 @@ document.querySelector('thead').addEventListener('click', e => {
   if (F.sort === b.dataset.sort) F.dir *= -1; else { F.sort = b.dataset.sort; F.dir = 1; }
   renderTabela(linhas());
 });
-$('#tb').addEventListener('click', async e => {
+function abrirGuias(id){
+  const emp = D.meses[F.mes].empresas.find(x => x.id === id); if (!emp) return;
+  const l = (emp.guias || []).map((g, j) => ({...g, j})).sort((a, b) => (a.tipo === 'atraso') - (b.tipo === 'atraso') || String(a.venc || '').localeCompare(String(b.venc || '')));
+  const dt = v => v ? v.split('-').reverse().join('/') : '—';
+  $('#gDlgT').textContent = emp.empresa;
+  $('#gDlgS').textContent = `${mesLongo(F.mes)} · guias salvas na pasta da empresa no servidor`;
+  const bloco = (tit, arr, cls) => arr.length ? `<h3 class="gh ${cls}">${tit} <em>${arr.length}</em></h3><ul class="glist">${arr.map(g => `<li><span><b>${esc(g.orgao || 'Guia')}</b><small>${esc(g.nome)} · vence ${esc(dt(g.venc))}</small></span><button type="button" class="guia" data-g="${esc(emp.id)}|${g.j}">⬇ Baixar PDF</button></li>`).join('')}</ul>` : '';
+  $('#gDlgL').innerHTML = bloco('✓ Parcela do mês', l.filter(g => g.tipo !== 'atraso'), 'ok') + bloco('⚠ Parcelas em atraso', l.filter(g => g.tipo === 'atraso'), 'at');
+  $('#gDlg').showModal();
+}
+$('#gFechar').addEventListener('click', () => $('#gDlg').close());
+$('#gDlgL').addEventListener('click', e => baixarGuia(e));
+async function baixarGuia(e){
   const b = e.target.closest('[data-g]'); if (!b) return;
   const [id, j] = b.dataset.g.split('|');
   const emp = D.meses[F.mes].empresas.find(x => x.id === id); const g = emp && emp.guias[+j]; if (!g) return;
@@ -768,7 +929,7 @@ $('#tb').addEventListener('click', async e => {
     setTimeout(() => URL.revokeObjectURL(url), 30000);
   } catch(err){ toast('Não consegui abrir essa guia. Tente de novo.'); }
   finally { b.disabled = false; }
-});
+}
 $('#csv').addEventListener('click', () => {
   const f = filtrar(linhas());
   const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
@@ -868,12 +1029,13 @@ async function candidatos(login){
 /* ---------- navegação ---------- */
 function verView(v){
   document.querySelectorAll('#vnav button').forEach(b => b.dataset.v === v ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
-  $('#vConf').hidden = v !== 'conf'; $('#vEmp').hidden = v !== 'emp'; $('#vEq').hidden = v !== 'eq';
-  $('#hero').querySelector('#meses').hidden = v !== 'conf'; $('#kpis').hidden = v !== 'conf';
-  $('#htit').textContent = v === 'conf' ? 'Conferência de parcelamentos' : v === 'emp' ? 'Cadastro de empresas' : 'Equipe e acessos';
-  $('#hsub').textContent = v === 'conf' ? `${mesLongo(F.mes)} · dados atualizados em ${D.atualizado}` : v === 'emp' ? 'Empresas que a rotina mensal consulta por procuração.' : 'Quem pode entrar no painel.';
+  ['conf', 'emp', 'eq', 'res'].forEach(k => { $('#v' + k[0].toUpperCase() + k.slice(1)).hidden = k !== v; });
+  $('#meses').hidden = !(v === 'conf' || v === 'res');
+  $('#htit').textContent = {conf:'Conferência', emp:'Empresas', eq:'Equipe e acessos', res:'Resumo do mês'}[v];
+  $('#hsub').textContent = (v === 'conf' || v === 'res') ? `${mesLongo(F.mes)} · dados atualizados em ${D.atualizado}` : v === 'emp' ? 'Empresas que a rotina mensal consulta por procuração.' : 'Quem pode entrar no painel.';
   if (v === 'emp') carregarEmpresas();
   if (v === 'eq') carregarEquipe();
+  scrollTo(0, 0);
 }
 $('#vnav').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) verView(b.dataset.v); });
 
