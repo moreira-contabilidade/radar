@@ -333,6 +333,13 @@ legend{font-weight:700;font-size:13px;padding:0 6px}
  #vConf .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media print{.side,.drawer,.settabs,.bar .meses{display:none!important}#app:not([hidden]){display:block}}
 
+.atrbox{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;background:#FDECEC;border:1px solid #F3C1C1;border-radius:12px;padding:12px 16px;margin-bottom:14px;color:var(--critT)}
+.atrbox b{display:block;font-size:15px}.atrbox span{font-size:13px;color:#7A2A2A}
+.atrbox .nomes{display:flex;flex-wrap:wrap;gap:6px;flex:1}
+.atrbox .nomes button{border:1px solid #F3C1C1;background:#fff;color:var(--critT);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700}
+.atrbox .nomes em{font-style:normal;font-weight:700;font-size:12px;align-self:center}
+.atrbox .ver{border:0;background:var(--crit);color:#fff;border-radius:999px;padding:7px 14px;font-weight:700;font-size:13px}
+
 /* tooltip */
 #tip{position:fixed;pointer-events:none;background:var(--navy);color:#fff;font-size:12px;line-height:1.4;padding:7px 10px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.2);z-index:50;max-width:240px}
 #tip b{display:block}
@@ -389,6 +396,7 @@ legend{font-weight:700;font-size:13px;padding:0 6px}
 </header>
 <main>
 <div id="vConf">
+ <div class="atrbox" id="atrBox" hidden role="alert"></div>
  <div class="kpis" id="kpis"></div>
  <div class="settabs" id="setTabs" aria-label="Setores"></div>
  <div class="filtros">
@@ -595,7 +603,7 @@ const mesLongo = m => { const [mm, aa] = m.split('-'); return ['Janeiro','Fevere
 const ordMes = m => { const [mm, aa] = m.split('-'); return +aa * 100 + +mm; };
 
 /* ---------- estado ---------- */
-const F = {mes:null, q:'', setor:'', orgao:'', status:'', alerta:false, pend:false, sel:null, sort:'ordem', dir:1};
+const F = {mes:null, q:'', setor:'', orgao:'', status:'', alerta:false, pend:false, atraso:false, sel:null, sort:'ordem', dir:1};
 const meses = () => Object.keys(D.meses).sort((a,b) => ordMes(a) - ordMes(b));
 const linhas = () => D.meses[F.mes].empresas.map((e,i) => ({...e, ordem:i}));
 
@@ -627,20 +635,20 @@ function barraStatus(c, total){
 }
 
 function renderMeses(){
-  $('#meses').innerHTML = meses().map(m => `<button type="button" data-m="${m}" aria-pressed="${m===F.mes}">${mesNome(m)}</button>`).join('');
+  $('#meses').innerHTML = meses().map(m => `<button type="button" data-m="${m}" aria-pressed="${m===F.mes}"${D.meses[m].auto ? ' title="Criado automaticamente"' : ''}>${mesNome(m)}${D.meses[m].auto ? ' ✦' : ''}</button>`).join('');
 }
 
 function renderKPIs(arr){
   const c = contar(arr), n = arr.length;
   const comGuia = arr.filter(e => (e.guias||[]).some(g => g.tipo !== 'atraso')).length;
-  const atr = arr.filter(e => (e.guias||[]).some(g => g.tipo === 'atraso')).length;
-  const crit = arr.filter(e => e.alertas.some(a => alertaInfo(a).n === 'c')).length;
+  const atr = arr.filter(emAtraso).length;
+  const crit = arr.filter(e => !emAtraso(e) && e.alertas.some(a => alertaInfo(a).n === 'c')).length;
   const feito = c.Enviado + c.Finalizado, pct = n ? Math.round(feito / n * 100) : 0;
   $('#kpis').innerHTML = [
     [n, 'Empresas no mês', ''],
     [comGuia, 'Guia do mês baixada', n ? Math.round(comGuia / n * 100) + '%' : ''],
     [feito, 'Envio feito ou finalizado', pct + '%'],
-    [atr + crit, 'Atraso ou alerta crítico', atr ? atr + ' com guia em atraso' : '', (atr + crit) ? 'al' : '']
+    [atr, 'Com parcela em atraso', crit ? crit + ' com outro alerta crítico' : '', atr ? 'al' : '']
   ].map(([v,l,x,cl]) => `<div class="kpi ${cl||''}"><b>${v}</b><span>${l} ${x ? `<i>${x}</i>` : ''}</span></div>`).join('');
 }
 
@@ -687,6 +695,7 @@ function renderAtencao(arr){
   const itens = [];
   arr.forEach(e => {
     e.alertas.forEach(a => { const i = alertaInfo(a); if (i.n !== 'i' || a === 'debito_conta') itens.push({e, n:i.n, t:i.t, d:e.obs || e.local}); });
+    if (emAtraso(e)) itens.push({e, n:'c', t:'Parcela em atraso', d:e.local});
     if (e.status === 'Pendente') itens.push({e, n:'w', t:'Sem status no mês', d:e.local});
     if (e.consulta && e.consulta.resumo && /atras|rescind/i.test(e.consulta.resumo) && !e.alertas.length) itens.push({e, n:'c', t:'Ver consulta', d:e.consulta.resumo});
   });
@@ -735,6 +744,7 @@ function filtrar(arr){
     if (F.orgao && !e.orgaos.includes(F.orgao)) return false;
     if (F.status && e.status !== F.status) return false;
     if (F.pend && e.status !== 'Pendente') return false;
+    if (F.atraso && !emAtraso(e)) return false;
     if (F.alerta && !temAlertaReal(e)) return false;
     if (q) {
       const t = [e.empresa, e.local, e.obs, e.responsavel, e.orgaos.join(' '), e.consulta && e.consulta.resumo].join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -756,11 +766,12 @@ function renderTabela(arr){
   if (F.status) at.push(['status', 'Envio: ' + F.status]);
   if (F.alerta) at.push(['alerta', 'Só com alerta']);
   if (F.q) at.push(['q', 'Busca: ' + F.q]);
+  if (F.atraso) at.push(['atraso', 'Só em atraso']);
   $('#ativos').innerHTML = at.map(([k,t]) => `<button type="button" data-limpa="${k}" aria-label="Remover filtro ${esc(t)}">${esc(t)} ✕</button>`).join('') + (at.length > 1 ? '<button type="button" data-limpa="tudo">Limpar tudo</button>' : '');
-  const pillEnvio = st => { const k = ST2C[st] || 'pe'; const x = STATUS.find(y => y.k === st) || {}; return `<span class="pill ${k}"><i style="background:${stCor(st)}"></i>${esc(x.rot || st)}</span>`; };
+  const pillEnvio = st => { const k = ST2C[st] || 'pe'; const x = STATUS.find(y => y.k === st) || {}; return `<span class="pill ${k}" title="${esc(x.rot || st)}"><i style="background:${stCor(st)}"></i>${esc(st)}</span>`; };
   $('#tb').innerHTML = f.length ? f.map(e => {
     const gm = (e.guias||[]).filter(g => g.tipo !== 'atraso').length, ga = (e.guias||[]).filter(g => g.tipo === 'atraso').length;
-    const guia = (gm ? '<span class="pill ok">✓ Baixada</span>' : (ga ? '' : '<span class="pill ne">Não baixada</span>')) + (ga ? ` <span class="pill at">⚠ ${ga} em atraso</span>` : '');
+    const guia = (gm ? '<span class="pill ok">✓ Baixada</span>' : (ga ? '' : '<span class="pill ne">Não baixada</span>')) + (ga ? ` <span class="pill at">⚠ ${ga} em atraso</span>` : (emAtraso(e) ? ' <span class="pill at">⚠ Em atraso</span>' : ''));
     const crit = e.alertas.some(a => alertaInfo(a).n === 'c');
     return `<tr data-row="${esc(e.id)}" class="${F.sel === e.id ? 'sel' : ''}" tabindex="0" aria-label="Abrir ${esc(e.empresa)}">
       <td class="emp" data-l="Empresa" title="${esc(e.empresa)}"><b>${esc(e.empresa)}</b>${crit ? ' <span class="al2 c" title="' + esc(e.alertas.map(a => alertaInfo(a).t).join(', ')) + '">⚠</span>' : ''}</td>
@@ -794,6 +805,8 @@ function renderDrawer(){
       <button type="button" class="btn" data-mst="Enviado" ${e.status === 'Enviado' ? 'disabled' : ''}>${e.status === 'Enviado' ? '✓ Envio feito' : 'Marcar envio feito'}</button>
       <button type="button" class="btn fin" data-mst="Finalizado" ${e.status === 'Finalizado' ? 'disabled' : ''}>${e.status === 'Finalizado' ? '✓ Parcelamento finalizado' : 'Parcelamento finalizado'}</button>
     </div>
+    <div class="lbl">Parcela em atraso</div>
+    <div class="outros"><button type="button" data-atr="${e._atr ? '0' : '1'}" aria-pressed="${!!e._atr}">${e._atr ? '⚠ Marcada em atraso · retirar' : 'Marcar parcela em atraso'}</button></div>
     <div class="lbl">Outro status</div>
     <div class="outros">${['Baixado', 'Avisado', 'Pendente'].map(k => `<button type="button" data-mst="${k}" aria-pressed="${e.status === k}">${k}</button>`).join('')}</div>
     <div class="lbl">Na planilha</div>
@@ -804,12 +817,12 @@ function renderDrawer(){
 
 function render(){
   const arr = linhas();
-  if (!$('#vConf').hidden || !$('#vRes').hidden) $('#hsub').textContent = `${mesLongo(F.mes)} · dados atualizados em ${D.atualizado}`;
+  if (!$('#vConf').hidden || !$('#vRes').hidden) $('#hsub').textContent = D.meses[F.mes].auto ? `${mesLongo(F.mes)} · mês criado automaticamente a partir de ${mesNome(D.meses[F.mes].base)}` : `${mesLongo(F.mes)} · dados atualizados em ${D.atualizado}`;
   renderMeses(); renderKPIs(arr); renderSetTabs(arr); renderSetores(arr); renderOrgaos(arr); renderAtencao(arr); renderMudancas(arr);
   opcoes($('#fo'), [...new Set(arr.flatMap(e => e.orgaos))].sort(), 'Todos os órgãos');
   opcoes($('#ft'), STATUS.map(s => s.k), 'Todos os envios');
   $('#fo').value = F.orgao; $('#ft').value = F.status;
-  renderTabela(arr); renderDrawer();
+  renderTabela(arr); renderDrawer(); renderAtrasos(arr);
   $('#foot').textContent = `Moreira Contabilidade · Painel interno de parcelamentos · ${USER ? 'Conectado como ' + USER.nome : ''}`;
 }
 
@@ -834,22 +847,85 @@ async function hmacEmp(mes, id){
   HK = HK || await crypto.subtle.importKey('raw', RAW, {name:'HMAC', hash:'SHA-256'}, false, ['sign']);
   return hex(await crypto.subtle.sign('HMAC', HK, enc(mes + '|' + id))).slice(0, 16);
 }
+/* ---------- meses automáticos + marcas de atraso ----------
+   Quando vira o mês e a planilha ainda não tem a aba nova, o painel monta o mês sozinho
+   a partir do anterior (mesmo padrão da planilha): saem os finalizados/liquidados, o envio
+   volta para Pendente, as quotas avançam e entram as empresas novas do cadastro. */
+const RXATR = /^2000-01-01-pa-([0-9a-f]{16})-(s|n)-([0-9a-f]+)$/;
+let ATR = {};
+const mesDe = d => String(d.getMonth() + 1).padStart(2, '0') + '-' + d.getFullYear();
+const proxMes = m => { let [mm, aa] = m.split('-').map(Number); mm++; if (mm > 12) { mm = 1; aa++; } return String(mm).padStart(2, '0') + '-' + aa; };
+function hojeTeste(){ try { const q = new URLSearchParams(location.search).get('hoje'); if (q) return new Date(q + 'T12:00:00'); } catch(e){} return new Date(); }
+function avancaQuota(t){
+  return String(t || '').replace(/(\d+)\s*TRIMESTRE EM 3 (QUOTAS|COTAS)\s*(\d{2})\s*-\s*03/i, (x, tr, pal, q) =>
+    +q < 3 ? `${tr} TRIMESTRE EM 3 ${pal.toUpperCase()} ${String(+q + 1).padStart(2, '0')} - 03` : `${(+tr % 4) + 1} TRIMESTRE EM 3 ${pal.toUpperCase()} 01 - 03`);
+}
+const TIPO2ORG = {pgfn:'PGFN', rfb:'Receita (simplificado)', esp:'Simples Nacional', sn:'Simples Nacional', mei:'MEI', prev:'Previdenciário', sefa:'SEFA-PA', irpf:'IRPF', quotas:'IRPJ/CSLL (quotas)', mun:'Municipal'};
+function derivarMes(prev){
+  const out = prev.filter(e => e.status !== 'Finalizado' && !e.alertas.includes('liquidado')).map(e => ({
+    id: e.id, empresa: e.empresa, chave: e.chave, local: avancaQuota(e.local), orgaos: e.orgaos, responsavel: e.responsavel,
+    status: 'Pendente', obs: String(e.obs || '').replace(/\bentregue dia \d{2}\/\d{2}\b/ig, '').trim(),
+    alertas: e.alertas.filter(a => a !== 'em_atraso'), guias: []
+  }));
+  const tem = new Set(out.map(e => normN(e.empresa)));
+  for (const c of (typeof empAtuais === 'function' ? empAtuais() : [])) {
+    if (!c.a || tem.has(normN(c.f)) || tem.has(normN(c.r))) continue;
+    const orgs = [...new Set((c.tp || []).map(t => TIPO2ORG[t]).filter(Boolean))];
+    out.push({id: 'cad-' + c.e, empresa: c.f, chave: normN(c.f), local: (c.tp || []).map(tipoNome).join(', '), orgaos: orgs.length ? orgs : ['Outros'],
+      responsavel: c.s, status: 'Pendente', obs: c.o || '', alertas: [], guias: [], cadastro: true});
+  }
+  return out;
+}
+async function aplicarMarcas(mes){
+  for (const e of D.meses[mes].empresas) {
+    e._h = e._h || await hmacEmp(mes, e.id);
+    if (e._orig === undefined) e._orig = e.status;
+    e.status = STOV[e._h] ? STOV[e._h].s : e._orig;
+    e._atr = ATR[e._h] ? ATR[e._h].v : false;
+  }
+}
 async function aplicarStatus(){
   try {
     const itens = await lerStore(true);
-    STOV = {};
+    STOV = {}; ATR = {};
     for (const [id, v] of Object.entries(itens)) {
-      const m = id.match(RXST); if (!m || !(v && v.cliente === true)) continue;
-      const ts = parseInt(m[3], 16);
-      if (!STOV[m[1]] || ts > STOV[m[1]].ts) STOV[m[1]] = {s: C2ST[m[2]], ts, id};
+      if (!(v && v.cliente === true)) continue;
+      let m = id.match(RXST);
+      if (m) { const ts = parseInt(m[3], 16); if (!STOV[m[1]] || ts > STOV[m[1]].ts) STOV[m[1]] = {s: C2ST[m[2]], ts, id}; continue; }
+      m = id.match(RXATR);
+      if (m) { const ts = parseInt(m[3], 16); if (!ATR[m[1]] || ts > ATR[m[1]].ts) ATR[m[1]] = {v: m[2] === 's', ts, id}; }
     }
-    for (const [mes, md] of Object.entries(D.meses)) for (const e of md.empresas) {
-      e._h = e._h || await hmacEmp(mes, e.id);
-      if (e._orig === undefined) e._orig = e.status;
-      e.status = STOV[e._h] ? STOV[e._h].s : e._orig;
+    try { await carregarEmpresas(true, true); } catch(e){}
+    for (const mes of meses()) if (!D.meses[mes].auto) await aplicarMarcas(mes);
+    const alvo = mesDe(hojeTeste()); let ult = meses().filter(m => !D.meses[m].auto).pop();
+    while (ordMes(ult) < ordMes(alvo)) {
+      const prox = proxMes(ult);
+      D.meses[prox] = {auto: true, base: ult, empresas: derivarMes(D.meses[ult].empresas)};
+      await aplicarMarcas(prox); ult = prox;
     }
+    const ms = meses(); if (!F._escolheu) F.mes = ms[ms.length - 1];
     render();
-  } catch(err){ toast('Não consegui ler os status marcados no painel agora.'); }
+  } catch(err){ toast('Não consegui ler os envios marcados no painel agora.'); }
+}
+const emAtraso = e => (e.guias || []).some(g => g.tipo === 'atraso') || (e.alertas || []).includes('em_atraso') || e._atr === true;
+async function marcarAtraso(e, v){
+  const antes = e._atr; e._atr = v; render();
+  toast(v ? `${e.empresa}: marcada com parcela em atraso.` : `${e.empresa}: marca de atraso retirada.`);
+  try {
+    e._h = e._h || await hmacEmp(F.mes, e.id);
+    const ant = ATR[e._h], ts = Date.now(), id = `${PRE}pa-${e._h}-${v ? 's' : 'n'}-${ts.toString(16)}`;
+    await gravar(id, true); ATR[e._h] = {v, ts, id};
+    if (ant) gravar(ant.id, false).catch(() => {});
+  } catch(err){ e._atr = antes; render(); toast('Não consegui salvar: ' + err.message); }
+}
+function renderAtrasos(arr){
+  const l = arr.filter(emAtraso), box = $('#atrBox');
+  if (!l.length) { box.hidden = true; return; }
+  box.hidden = false;
+  const nomes = l.slice(0, 6).map(e => `<button type="button" data-abre="${esc(e.id)}">${esc(e.empresa)}</button>`).join('');
+  box.innerHTML = `<div><b>⚠ ${l.length} empresa${l.length > 1 ? 's' : ''} com parcela em atraso</b><span>Avise o cliente antes que o parcelamento seja rescindido.</span></div>
+    <div class="nomes">${nomes}${l.length > 6 ? `<em>+${l.length - 6}</em>` : ''}</div>
+    <button type="button" class="ver" data-veratr>${F.atraso ? 'Mostrar todas' : 'Ver só as em atraso'}</button>`;
 }
 async function mudarStatus(e, novo){
   const antes = e.status; if (novo === antes) return;
@@ -874,14 +950,20 @@ $('#drawer').addEventListener('click', ev => {
   if (ev.target.closest('[data-fechar]')) { $('#drawer').classList.remove('open'); return; }
   const b = ev.target.closest('[data-mst]');
   if (b) { const e = D.meses[F.mes].empresas.find(x => x.id === F.sel); if (e) mudarStatus(e, b.dataset.mst); return; }
+  const a = ev.target.closest('[data-atr]');
+  if (a) { const e = D.meses[F.mes].empresas.find(x => x.id === F.sel); if (e) marcarAtraso(e, a.dataset.atr === '1'); return; }
   baixarGuia(ev);
+});
+$('#atrBox').addEventListener('click', ev => {
+  if (ev.target.closest('[data-veratr]')) { F.atraso = !F.atraso; render(); return; }
+  const b = ev.target.closest('[data-abre]'); if (b) { F.sel = b.dataset.abre; render(); $('#drawer').classList.add('open'); }
 });
 $('#setTabs').addEventListener('click', ev => {
   const b = ev.target.closest('[data-tab]'); if (!b) return;
   if (b.dataset.tab === '__pend') F.pend = !F.pend; else { F.setor = b.dataset.tab; F.pend = false; }
   render();
 });
-$('#meses').addEventListener('click', e => { const b = e.target.closest('[data-m]'); if (b) { F.mes = b.dataset.m; render(); } });
+$('#meses').addEventListener('click', e => { const b = e.target.closest('[data-m]'); if (b) { F.mes = b.dataset.m; F._escolheu = true; F.sel = null; render(); } });
 $('#setores').addEventListener('click', e => { const b = e.target.closest('[data-setor]'); if (!b) return; F.setor = b.dataset.setor; F.pend = false; verView('conf'); render(); });
 $('#orgs').addEventListener('click', e => { const b = e.target.closest('[data-org]'); if (!b) return; F.orgao = b.dataset.org; verView('conf'); render(); });
 $('#fq').addEventListener('input', e => { F.q = e.target.value.trim(); renderTabela(linhas()); });
@@ -896,6 +978,7 @@ $('#ativos').addEventListener('click', e => {
   if (v === 'tudo' || v === 'status') F.status = '';
   if (v === 'tudo' || v === 'alerta') { F.alerta = false; $('#fa').checked = false; }
   if (v === 'tudo' || v === 'q') { F.q = ''; $('#fq').value = ''; }
+  if (v === 'tudo' || v === 'atraso') F.atraso = false;
   render();
 });
 document.querySelector('thead').addEventListener('click', e => {
