@@ -178,10 +178,23 @@ def cmd_remover(a):
     salvar_json(ACESSOS, ac)
     print(f"'{a.login}' removido. Para bloquear de vez quem já baixou os dados, gere chave nova e republique.")
 
+RX_MES_ARQ = re.compile(r"(?<!\d)(\d{2})[.\-_/](20\d{2})(?!\d)")
+
 def achar_guias(raiz: Path, meses):
-    """Aceita as duas organizações de pasta:
+    """Aceita três organizações de pasta:
+       RAIZ/<Empresa>/FISCAL/PARCELAMENTO/PARCELAMENTO <TIPO>/PARCELAMENTO <TIPO> MM.AAAA[ - ATRASO].pdf  (padrão do escritório)
        RAIZ/<MM-AAAA>/<Empresa>/*.pdf   ou   RAIZ/<Empresa>/Parcelamentos/<MM-AAAA>/*.pdf"""
     for d in sorted(p for p in raiz.iterdir() if p.is_dir()):
+        fp = next((x for x in [d / "FISCAL" / "PARCELAMENTO", d / "FISCAL" / "PARCELAMENTOS"] if x.is_dir()), None)
+        if fp:
+            por_mes = {}
+            for pdf in sorted(fp.rglob("*.pdf")):
+                m = RX_MES_ARQ.search(pdf.name)
+                if m and f"{m.group(1)}-{m.group(2)}" in meses:
+                    por_mes.setdefault(f"{m.group(1)}-{m.group(2)}", []).append(pdf)
+            for mes, pdfs in por_mes.items():
+                yield mes, d.name, pdfs
+            continue
         if d.name in meses:
             for emp in sorted(p for p in d.iterdir() if p.is_dir()):
                 yield d.name, emp.name, sorted(emp.glob("*.pdf"))
@@ -195,6 +208,9 @@ def info_guia(nome: str, mes: str) -> dict:
        Padrão da rotina: "<ÓRGÃO> - parcela <n> - venc <dd-mm-aaaa>[ - ATRASO].pdf"."""
     t = norm(nome)
     info = {"orgao": nome.split(" - ")[0].strip() if " - " in nome else ""}
+    mo = re.match(r"PARCELAMENTO\s+(.+?)\s+\d{2}[.\-_]\d{4}", nome, re.I)
+    if mo:
+        info["orgao"] = mo.group(1).strip().title().replace("Mei", "MEI").replace("Pgfn", "PGFN").replace("Sefa", "SEFA")
     m = re.search(r"(\d{2})[-.](\d{2})[-.](\d{4})", nome)
     atraso = "ATRASO" in t or "VENCID" in t
     if m:
