@@ -203,6 +203,16 @@ def achar_guias(raiz: Path, meses):
             for mesdir in sorted(p for p in base.iterdir() if p.is_dir() and p.name in meses):
                 yield mesdir.name, d.name, sorted(mesdir.glob("*.pdf"))
 
+def achar_empresa(empresas, pasta):
+    """Casa a pasta da empresa (razão social) com o nome da planilha: igual, ou o nome da planilha no começo da razão social."""
+    limpa = lambda x: re.sub(r"[^A-Z0-9 ]", "", norm(x)).strip()
+    alvo = limpa(pasta)
+    for e in empresas:
+        if limpa(e["empresa"]) == alvo:
+            return e
+    cands = [e for e in empresas if len(limpa(e["empresa"])) >= 5 and alvo.startswith(limpa(e["empresa"]))]
+    return max(cands, key=lambda e: len(limpa(e["empresa"])), default=None)
+
 def info_guia(nome: str, mes: str) -> dict:
     """Lê do nome do arquivo: órgão, vencimento e se é parcela em atraso.
        Padrão da rotina: "<ÓRGÃO> - parcela <n> - venc <dd-mm-aaaa>[ - ATRASO].pdf"."""
@@ -234,8 +244,7 @@ def cmd_publicar(a):
                 e["alertas"] = sorted(set(e["alertas"]) | set(c.get("alertas", [])))
     if a.guias:
         for mes, empnome, pdfs in achar_guias(Path(a.guias), meses):
-            idx = {e["chave"]: e for e in meses[mes]["empresas"]}
-            e = idx.get(norm(empnome))
+            e = achar_empresa(meses[mes]["empresas"], empnome)
             if not e:
                 print(f"aviso: pasta sem empresa na planilha: {mes}/{empnome}")
                 continue
