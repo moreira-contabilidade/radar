@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T10:49:52Z",
+  "gerado_em": "2026-12-04T12:12:22Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -106,6 +106,16 @@
       "fonte_nome": "TCU"
     },
     {
+      "id": "2026-12-15-cooperativas-opcao-ibs-cbs",
+      "data": "2026-12-15",
+      "titulo": "Cooperativas: último dia para optar pelo regime específico do IBS e da CBS (2027)",
+      "tipo": "reforma",
+      "area": "fiscal",
+      "detalhe": "Prazo prorrogado de 30/11/2026 para 15/12/2026 por decisão judicial. A opção é feita no Portal de Serviços da Receita com o envio da lista de associados.",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+      "fonte_nome": "Receita Federal"
+    },
+    {
       "data": "2026-12-16",
       "titulo": "Jornada máxima de 42h e duas folgas semanais (fim da escala 6x1)",
       "id": "2026-12-16-jornada-42h",
@@ -140,6 +150,16 @@
       "detalhe": "Prazo legal até 20 de dezembro, que em 2026 cai num domingo: programe o pagamento com antecedência.",
       "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2025/novembro/decimo-terceiro-salario-entenda-o-direito-regras-e-prazos-de-pagamento",
       "fonte_nome": "Ministério do Trabalho"
+    },
+    {
+      "id": "2026-12-20-pgdas-receitas-anteriores",
+      "data": "2026-12-20",
+      "titulo": "Entra no Simples em 2027: conferir faturamento e folha de dez./2025 a nov./2026 (módulo Receitas Anteriores)",
+      "tipo": "declaracao",
+      "area": "fiscal",
+      "detalhe": "Vale para quem entra no Simples em 01/01/2027 e não ficou no Simples o ano de 2026 inteiro. Sem manifestação, valem os valores pré-preenchidos pela Receita (art. 144-E, § 3º, da Resolução CGSN nº 140/2018). Data confirmada no roteiro oficial do módulo (20/12/2026 cai num domingo; o roteiro não antecipa o prazo).",
+      "fonte_url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf",
+      "fonte_nome": "Portal do Simples Nacional"
     },
     {
       "id": "2026-12-21-das",
@@ -363,6 +383,16 @@
       "detalhe": "Até o dia 20 do mês seguinte.",
       "fonte_url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
       "fonte_nome": "FGTS Digital (gov.br)"
+    },
+    {
+      "id": "2027-01-20-pgdas-receitas-anteriores-dez",
+      "data": "2027-01-20",
+      "titulo": "Entra no Simples em 2027: informar faturamento e folha de dezembro/2026 (módulo Receitas Anteriores)",
+      "tipo": "declaracao",
+      "area": "fiscal",
+      "detalhe": "Último prazo do módulo Receitas Anteriores à Opção do PGDAS-D, para a competência dezembro/2026. Data confirmada no roteiro oficial do módulo.",
+      "fonte_url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf",
+      "fonte_nome": "Portal do Simples Nacional"
     },
     {
       "id": "2027-01-25-ipi-202612",
@@ -2783,6 +2813,161 @@
             "art": "arts. 10-11",
             "antes": "Indicar contador era exigido para quem não cumpria tudo",
             "agora": "Indicação **opcional**, com concordância do contador"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-03-pgdas-receitas-anteriores",
+      "setor": "fiscal",
+      "data": "2026-12-03",
+      "impacto": "alto",
+      "multa": false,
+      "titulo": "Vai entrar no Simples em 2027? Informe o faturamento e a folha de 2026 até 20/12",
+      "orgao": "Receita Federal",
+      "resumo": "Em 03/12/2026 a Receita Federal colocou no ar, no Portal do Simples Nacional, o módulo \"Receitas Anteriores à Opção\" do PGDAS-D (o sistema que calcula a guia do Simples). Quem entra no Simples em 01/01/2027 e não ficou no Simples o ano de 2026 inteiro precisa conferir o faturamento e a folha de salários de dezembro/2025 a novembro/2026 até 20/12/2026 e informar dezembro/2026 até 20/01/2027. Esses números definem a porcentagem de imposto da empresa no Simples e a porcentagem que vai nas notas fiscais. Se a empresa não conferir, a Receita usa os valores que ela mesma preencheu (art. 144-E, § 3º, da Resolução CGSN nº 140/2018). Quem abriu a empresa em 2026 e ficou no Simples desde a abertura está dispensado.",
+      "quem": "Empresas que entram no Simples Nacional em 01/01/2027 (inclusive com opção ainda em discussão) e que em 2026 não estavam no Simples ou ficaram só parte do ano; MEIs desenquadrados do Simei que passam ao Simples em 01/01/2027.",
+      "acao": "Conferir, corrigir ou completar no módulo os valores de faturamento e folha de dez./2025 a nov./2026 até 20/12/2026 e informar dezembro/2026 até 20/01/2027.",
+      "fonte_nome": "Receita Federal (gov.br) e Roteiro do módulo (Portal do Simples Nacional)",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao",
+      "comunicado": "Prezado(a) cliente,\n\nNo dia 03/12/2026 a Receita Federal liberou uma tela nova no Portal do Simples Nacional, chamada \"Receitas Anteriores à Opção\". Ela vale para quem vai entrar no Simples em 1º de janeiro de 2027. Nessa tela ficam o faturamento e a folha de pagamento da empresa nos meses antes de entrar no Simples. É com esses números que a Receita calcula a porcentagem de imposto que a sua empresa vai pagar no Simples e que vai sair nas notas fiscais.\n\n1) Quem precisa fazer\nPrecisa fazer quem entra no Simples em 01/01/2027 e, em 2026, não estava no Simples ou ficou só uma parte do ano. Também entra o MEI que foi desenquadrado e vai para o Simples em 2027. Quem abriu a empresa em 2026 e ficou no Simples desde a abertura não precisa fazer nada.\nExemplo: uma oficina que era do Lucro Presumido em 2026 e pediu para entrar no Simples em janeiro de 2027 precisa preencher.\n\n2) Os números já vêm preenchidos, mas precisam ser conferidos\nA Receita já colocou valores tirados do eSocial, da EFD-Contribuições e de outros sistemas. Mas eles podem estar errados ou faltando. Um campo com R$ 0,00 também precisa ser conferido.\nExemplo: se a folha de março não foi enviada ao eSocial, ela pode aparecer zerada, e isso muda a sua porcentagem de imposto.\n\n3) Dois prazos\nO faturamento e a folha de dezembro/2025 a novembro/2026 devem ser conferidos até 20/12/2026. Os números de dezembro/2026 devem ser informados até 20/01/2027.\n\n4) Se ninguém conferir\nNão há multa prevista. Mas a Receita passa a usar os valores que ela mesma preencheu, inclusive para calcular a porcentagem de imposto. Se estiverem errados, a empresa pode pagar imposto a mais, ou a menos e ter diferença para pagar depois.\n\nO que fazer agora\n• Se a sua empresa vai entrar no Simples em janeiro de 2027, avise a nossa equipe.\n• Envie para nós o faturamento e a folha de pagamento de dezembro/2025 a novembro/2026 o quanto antes.\n• Nós conferimos os números e enviamos a tela até 20/12/2026.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. Quem precisa preencher",
+          "p": [
+            "Precisa preencher a empresa que entra no **Simples Nacional em 01/01/2027** (inclusive se a entrada ainda estiver em discussão) e que, em 2026, **não estava no Simples** ou ficou **só uma parte do ano**.",
+            "Também precisa preencher o **MEI desenquadrado** que passa para o Simples em 01/01/2027."
+          ],
+          "lista": [
+            "Dispensada: empresa que abriu em 2026 e ficou no Simples desde a abertura do CNPJ até 31/12/2026."
+          ],
+          "ex": "Uma loja que era do Lucro Presumido em 2026 e vai para o Simples em janeiro de 2027 precisa preencher. Uma loja aberta em março de 2026 já no Simples não precisa.",
+          "art": "Art. 144-D, inciso I e § 1º, da Resolução CGSN nº 140/2018; art. 2º, inciso VII, da Resolução CGSN nº 196"
+        },
+        {
+          "t": "2. Para que servem esses números",
+          "p": [
+            "O Simples calcula a porcentagem de imposto pelo **faturamento dos últimos 12 meses** e, em algumas atividades, pela **folha de pagamento dos últimos 12 meses**.",
+            "Como a empresa ainda não estava no Simples, a Receita precisa desses números de antes. Eles também definem a porcentagem que vai nas notas fiscais a partir de 2027."
+          ],
+          "art": "Roteiro do Módulo Receitas Anteriores à Opção (Resolução CGSN nº 190/2026)"
+        },
+        {
+          "t": "3. Os valores já vêm preenchidos: confira",
+          "p": [
+            "A Receita já coloca números tirados do **eSocial**, da **EFD-Contribuições** e de outros sistemas. A empresa deve **confirmar, corrigir ou completar**.",
+            "Campo com **R$ 0,00** também precisa ser conferido. Mudar algo nessa tela **não corrige** o eSocial nem a EFD-Contribuições."
+          ],
+          "ex": "Se um mês de folha não foi enviado ao eSocial, ele aparece zerado e pode aumentar a porcentagem de imposto de quem depende do Fator r.",
+          "art": "Roteiro do módulo, itens 6 e 7"
+        },
+        {
+          "t": "4. Se ninguém conferir no prazo",
+          "p": [
+            "Não há multa prevista. Mas a Receita usa os **valores que ela mesma preencheu**, inclusive para calcular a porcentagem de imposto.",
+            "Depois ainda dá para corrigir, mas a diferença de imposto terá de ser paga."
+          ],
+          "art": "Art. 144-E, § 3º, da Resolução CGSN nº 140/2018"
+        },
+        {
+          "t": "5. Quando passa a valer",
+          "p": [
+            "A tela está no ar desde **03/12/2026**, no Portal do Simples Nacional, em \"Cálculo e Declaração\" > \"Receitas Anteriores à Opção - PGDAS-D\", ou no e-CAC.",
+            "**Até 20/12/2026**: conferir faturamento e folha de dezembro/2025 a novembro/2026. **Até 20/01/2027**: informar dezembro/2026."
+          ],
+          "art": "Roteiro do módulo, item 4"
+        }
+      ],
+      "card_tema": "Simples Nacional",
+      "card_titulo": "Vai entrar no Simples?",
+      "card_destaque": "Confira os números de 2026",
+      "card_sub": "A Receita abriu uma tela para quem entra no Simples em janeiro de 2027 conferir o faturamento e a folha de 2026. Esses números definem a porcentagem de imposto da empresa e a que vai nas notas.",
+      "card_pontos": [
+        "Vale para quem entra no Simples em 01/01/2027 e não ficou nele em 2026 todo",
+        "Os valores já vêm preenchidos pela Receita, mas podem estar errados",
+        "Faturamento e folha de dez./2025 a nov./2026: conferir até **20/12/2026**",
+        "Dezembro/2026: informar até **20/01/2027**",
+        "Quem abriu em 2026 já no Simples está dispensado"
+      ],
+      "card_quando": "Prazos: 20/12/2026 e 20/01/2027",
+      "card_acao": "Avise a nossa equipe se vai entrar no Simples em 2027 e envie o faturamento e a folha de 2026.",
+      "fonte_card": "Receita Federal",
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-03-cooperativas-prazo-ibs-cbs",
+      "setor": "fiscal",
+      "data": "2026-12-03",
+      "impacto": "baixo",
+      "multa": false,
+      "titulo": "Cooperativas: prazo para escolher o regime específico do IBS e da CBS vai até 15/12/2026",
+      "orgao": "Receita Federal e Comitê Gestor do IBS",
+      "resumo": "Em 03/12/2026 a Receita Federal e o Comitê Gestor do IBS informaram que, por decisão judicial, o prazo para as cooperativas escolherem o regime específico do IBS e da CBS em 2027 passou de 30/11/2026 para 15/12/2026. A opção é feita no Portal de Serviços da Receita, com o envio da lista de associados (nome e data de entrada de cada um). Mesmo que o sistema da CBS ainda mostre 30/11/2026, vale 15/12/2026. A regra está na Lei Complementar nº 214/2025, no Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026.",
+      "quem": "Cooperativas (de produtores, de transporte, de crédito, de trabalho etc.) que queiram o regime específico do IBS e da CBS em 2027.",
+      "acao": "Cooperativas que ainda não fizeram a opção: enviar a opção e a lista de associados no Portal de Serviços da Receita até 15/12/2026.",
+      "fonte_nome": "Receita Federal (gov.br)",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+      "comunicado": "Prezado(a) cliente,\n\nNo dia 03/12/2026 a Receita Federal e o Comitê Gestor do IBS aumentaram o prazo para as cooperativas escolherem o regime específico dos novos impostos da Reforma Tributária. Esse aviso só interessa a quem é cooperativa ou administra uma.\n\n1) O que são esses impostos\nA CBS é o novo imposto federal que substitui o PIS e a Cofins. O IBS é o novo imposto que vai substituir o ICMS e o ISS. Os dois começam a valer de verdade em 2027.\n\n2) O que mudou\nO prazo para a cooperativa escolher o regime específico, que acabava em 30/11/2026, passou para 15/12/2026, por decisão da Justiça. A escolha vale para 2027.\nExemplo: uma cooperativa de transporte que não fez a opção em novembro ainda pode fazer até 15/12/2026.\n\n3) Como fazer\nA opção é feita no Portal de Serviços da Receita (Negócios > Regimes de Tributação > Outros Regimes > Enviar Arquivos de Dados). Junto vai a lista de associados, com a data de entrada de cada um. Se o sistema ainda mostrar 30/11, vale o novo prazo.\n\nO que fazer agora\n• Se a sua empresa é cooperativa e ainda não fez a opção, fale com a nossa equipe ainda esta semana.\n• Separe a lista de associados com a data de entrada de cada um.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. Prazo maior para as cooperativas",
+          "p": [
+            "O prazo para a cooperativa escolher o regime específico do IBS e da CBS passou de **30/11/2026** para **15/12/2026**, por decisão judicial.",
+            "A escolha vale para o ano de **2027**. Mesmo que o sistema da CBS ainda mostre 30/11/2026, vale o novo prazo."
+          ],
+          "art": "Lei Complementar nº 214/2025; Decreto nº 12.955/2026; Resolução CGIBS nº 6/2026"
+        },
+        {
+          "t": "2. Como fazer a opção",
+          "p": [
+            "A opção é feita no Portal de Serviços da Receita: Negócios > Regimes de Tributação > Outros Regimes > Enviar Arquivos de Dados."
+          ],
+          "lista": [
+            "Formalizar a opção pelo regime específico",
+            "Enviar a lista de associados, com a identificação e a **data de entrada** de cada um"
+          ],
+          "art": "Roteiro de opção das sociedades cooperativas (Receita Federal)"
+        },
+        {
+          "t": "3. Quando passa a valer",
+          "p": [
+            "Prazo final: **15/12/2026**. O regime escolhido vale para **2027**."
+          ],
+          "art": "Notícia da Receita Federal de 03/12/2026"
+        }
+      ],
+      "card_tema": "Reforma Tributária",
+      "card_titulo": "Cooperativas:",
+      "card_destaque": "prazo maior para a opção",
+      "card_sub": "A cooperativa que quer o regime específico dos novos impostos IBS e CBS em 2027 ganhou mais prazo. Agora a opção pode ser feita até 15 de dezembro, no portal da Receita.",
+      "card_pontos": [
+        "O prazo antigo era 30/11/2026",
+        "Novo prazo: **15/12/2026**, por decisão judicial",
+        "É preciso enviar a lista de associados com a data de entrada",
+        "Vale o novo prazo mesmo que o sistema mostre 30/11"
+      ],
+      "card_quando": "Até 15 de dezembro de 2026",
+      "card_acao": "Se a sua empresa é cooperativa e ainda não fez a opção, fale com a nossa equipe esta semana.",
+      "fonte_card": "Receita Federal",
+      "cliente": false,
+      "aguardando": true,
+      "quadro": {
+        "titulo": "Opção das cooperativas",
+        "sub": "IBS e CBS em 2027: o que mudou",
+        "por_parte": 5,
+        "linhas": [
+          {
+            "tema": "Prazo para a opção",
+            "art": "Res. CGIBS 6/2026",
+            "antes": "Opção até **30/11/2026**",
+            "agora": "Opção até **15/12/2026**, por decisão judicial"
+          },
+          {
+            "tema": "Sistema da CBS",
+            "art": "Notícia RFB 03/12",
+            "antes": "Sistema mostrava o prazo de 30/11/2026",
+            "agora": "Vale **15/12/2026** mesmo se o sistema ainda mostrar 30/11"
           }
         ]
       }
