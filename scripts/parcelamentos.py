@@ -29,7 +29,7 @@ from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.primitives import hashes
 
 RAIZ = Path(__file__).resolve().parent.parent
-PASTA = RAIZ / "parcelamentos"
+PASTA = RAIZ / "painel-d86b8e683c4e5a1b3129"
 ACESSOS = PASTA / "acessos.json"
 DADOS = PASTA / "dados.json"
 ITER = 310_000
