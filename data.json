@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-06T10:49:32Z",
+  "gerado_em": "2026-12-06T19:49:50Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -39,6 +39,26 @@
       "detalhe": "O salário do mês trabalhado deve ser pago até o 5º dia útil do mês seguinte. Na contagem, o sábado conta como dia útil; domingos e feriados não contam (se houver feriado municipal na sua cidade, o prazo passa um dia). Atrasar pode gerar multa na fiscalização e cobrança do sindicato.",
       "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
       "fonte_nome": "Planalto · CLT, art. 459 (planalto.gov.br)"
+    },
+    {
+      "id": "2026-12-07-ponto-facultativo-estadual-pa",
+      "data": "2026-12-07",
+      "titulo": "Ponto facultativo estadual no Pará (véspera de Nossa Senhora da Conceição)",
+      "tipo": "feriado",
+      "area": "dp",
+      "detalhe": "Ponto facultativo nas repartições do Governo do Pará, alusivo ao Dia de Nossa Senhora da Conceição (8 de dezembro), conforme o calendário estadual de 2026 publicado no Diário Oficial do Estado de 22/12/2025 e divulgado pela Seplad em 04/12/2026. Órgãos estaduais (como Estações Cidadania) não abrem; os serviços voltam na quarta-feira (09/12). Ponto facultativo NÃO é feriado: para empresas privadas a folga só é obrigatória se houver lei municipal ou convenção coletiva da categoria. Quem der folga e quem trabalhar em feriado de verdade deve seguir a convenção (folga compensatória ou pagamento em dobro).",
+      "fonte_url": "https://www.seplad.pa.gov.br/2026/12/04/estacoes-cidadania-nao-abrem-em-7-e-8-de-dezembro-em-razao-do-feriado-de-nossa-senhora-da-conceicao/",
+      "fonte_nome": "Seplad-PA"
+    },
+    {
+      "id": "2026-12-08-ponto-facultativo-estadual-pa",
+      "data": "2026-12-08",
+      "titulo": "Nossa Senhora da Conceição – ponto facultativo estadual no Pará",
+      "tipo": "feriado",
+      "area": "dp",
+      "detalhe": "Ponto facultativo nas repartições do Governo do Pará, alusivo ao Dia de Nossa Senhora da Conceição (8 de dezembro), conforme o calendário estadual de 2026 publicado no Diário Oficial do Estado de 22/12/2025 e divulgado pela Seplad em 04/12/2026. Órgãos estaduais (como Estações Cidadania) não abrem; os serviços voltam na quarta-feira (09/12). Ponto facultativo NÃO é feriado: para empresas privadas a folga só é obrigatória se houver lei municipal ou convenção coletiva da categoria. Quem der folga e quem trabalhar em feriado de verdade deve seguir a convenção (folga compensatória ou pagamento em dobro).",
+      "fonte_url": "https://www.seplad.pa.gov.br/2026/12/04/estacoes-cidadania-nao-abrem-em-7-e-8-de-dezembro-em-razao-do-feriado-de-nossa-senhora-da-conceicao/",
+      "fonte_nome": "Seplad-PA"
     },
     {
       "id": "2026-12-09-fim-desoneracao-combustiveis",
