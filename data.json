@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-06T19:49:50Z",
+  "gerado_em": "2026-12-07T10:52:21Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -2991,6 +2991,154 @@
           }
         ]
       }
+    },
+    {
+      "id": "2026-12-03-portaria-mte-2141-regimes-especiais",
+      "setor": "dp",
+      "data": "2026-12-03",
+      "impacto": "medio",
+      "multa": true,
+      "titulo": "Fim da 6x1 em regimes especiais: motoristas de longa distância, mineração em local remoto e telemarketing ganham regras próprias (Portaria MTE nº 2.141/2026)",
+      "orgao": "Ministério do Trabalho e Emprego · DOU (edição extra) de 03/12/2026",
+      "resumo": "A Portaria MTE nº 2.141/2026, publicada no Diário Oficial da União de 03/12/2026, completa as regras do fim da escala 6x1 (Decreto nº 13.173/2026 e Portaria MTE nº 2.041/2026) para quem trabalha em regimes especiais. Para quem fica mais de sete dias seguidos longe da base ou de casa (motoristas de cargas ou passageiros em viagens de longa distância, trabalhadores da mineração em locais remotos com alojamento dado pela empresa, petroleiros, aquaviários embarcados e aeronautas), a convenção ou o acordo coletivo pode juntar as folgas e concedê-las logo após a volta, com média de dois dias de folga a cada sete. No telemarketing, a convenção ou acordo pode adotar jornada de até 7h12 por dia e 36 horas por semana de 16/12/2026 a 15/12/2027, e até 6h48 e 34 horas de 16/12/2027 a 15/12/2028, sempre com duas folgas semanais. As folgas devidas, concedidas e pendentes precisam ficar registradas para a fiscalização do trabalho.",
+      "quem": "Empresas com motoristas de viagem longa, mineração em local remoto com alojamento, telemarketing/teleatendimento e demais categorias com lei própria",
+      "acao": "Verificar se a convenção ou acordo coletivo da categoria já trata das folgas por ciclo e manter o registro das folgas devidas, concedidas e pendentes.",
+      "fonte_nome": "Ministério do Trabalho e Emprego (gov.br)",
+      "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais",
+      "comunicado": "Prezado(a) cliente,\n\nO Ministério do Trabalho publicou no Diário Oficial da União de 3 de dezembro de 2026 a Portaria nº 2.141/2026. Ela completa as regras do fim da escala 6x1, que começam a valer em 16/12/2026, para trabalhadores que não conseguem folgar toda semana do jeito comum: quem viaja muitos dias seguidos, quem trabalha em mina longe da cidade e quem atende telefone (telemarketing). Se a sua empresa tem esse tipo de funcionário, é importante conferir.\n\n1) Funcionário que passa mais de 7 dias longe de casa\nVale para motoristas de caminhão ou ônibus em viagens longas, trabalhadores da mineração em locais remotos com alojamento dado pela empresa, petroleiros, trabalhadores embarcados e aeronautas. Para eles, a convenção ou o acordo coletivo pode juntar as folgas da viagem e concedê-las logo que o funcionário voltar. A conta é feita por \"ciclo\": do dia em que ele sai para a viagem até o dia em que volta.\nExemplo: o motorista sai para uma viagem de 14 dias. Se o acordo coletivo permitir, as folgas desse período podem ser tiradas juntas, logo na volta.\n\n2) As regras que o acordo coletivo precisa ter\nNão basta combinar de boca. O acordo ou a convenção deve garantir, na média, duas folgas a cada sete dias, não passar do limite de horas semanais da lei, dizer quanto tempo no máximo o funcionário pode ficar fora, quantas folgas podem ser acumuladas e como elas são anotadas. Folga de uma viagem não pode ser trocada por folga de outra viagem.\n\n3) Tudo anotado para a fiscalização\nA empresa deve guardar o registro das folgas devidas, das já dadas e das que ainda faltam. Esse controle fica à disposição do fiscal do trabalho. Juntar folgas não autoriza cortar intervalos, pausas e descansos que a lei da categoria já garante. Sem registro ou sem acordo, a empresa corre risco de autuação na fiscalização.\n\n4) Telemarketing e atendimento por telefone\nCom convenção ou acordo coletivo, a jornada pode ser de até 7h12 por dia, com limite de 36 horas por semana, de 16/12/2026 a 15/12/2027. De 16/12/2027 a 15/12/2028, até 6h48 por dia e 34 horas por semana. Nos dois períodos, são duas folgas por semana. A partir de 16/12/2028, o tempo de atendimento efetivo fica em no máximo 6 horas por dia e 30 por semana, já contando as pausas, sem reduzir o salário.\n\n5) Categorias com lei própria continuam com suas regras\nTelefonistas, operadores de telemarketing, jornalistas, radialistas, trabalhadores de apoio em aeroportos, trabalhadores de minas de subsolo e artistas e técnicos de espetáculos continuam seguindo as leis específicas de cada profissão.\n\nO que fazer agora\n• Veja se a sua empresa tem motoristas de viagem longa, trabalhadores em mineração remota ou atendentes de telemarketing.\n• Confira com a nossa equipe se a convenção coletiva da categoria já trata das folgas por ciclo.\n• Organize desde já uma planilha ou sistema com as folgas devidas, dadas e pendentes de cada funcionário.\n• Não mude escalas antes de 16/12/2026 sem falar com a gente.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "card_tema": "Departamento Pessoal",
+      "card_titulo": "Viagem longa e mineração:",
+      "card_destaque": "folgas podem ser juntadas",
+      "card_sub": "O Ministério do Trabalho definiu como fica a folga de quem passa mais de 7 dias longe de casa. Com acordo coletivo, as folgas podem ser juntadas e tiradas logo na volta, sempre anotadas.",
+      "card_pontos": [
+        "Vale para motoristas de viagem longa e mineração em local remoto",
+        "Média de 2 folgas a cada 7 dias, apurada por viagem",
+        "Folgas devidas, dadas e pendentes devem ficar registradas",
+        "Telemarketing: até 7h12 por dia e 36h por semana a partir de **16/12/2026**"
+      ],
+      "card_quando": "Regras a partir de 16/12/2026",
+      "card_acao": "Tem motorista, mineração ou telemarketing? Fale com a gente para conferir a convenção e as escalas.",
+      "fonte_card": "Portaria MTE nº 2.141/2026",
+      "secoes": [
+        {
+          "t": "1. Mais de 7 dias longe de casa: folgas por ciclo",
+          "p": [
+            "Para quem fica **mais de sete dias seguidos** longe da base ou de casa, a convenção ou o acordo coletivo pode criar um sistema de compensação: as folgas são contadas por **ciclo de trabalho** (da saída até a volta) e tiradas **logo após o retorno**.",
+            "A regra vale **somente** para estas atividades:"
+          ],
+          "lista": [
+            "Motoristas de cargas ou passageiros em viagens de longa distância",
+            "Trabalhadores da mineração em locais remotos com alojamento fornecido pela empresa",
+            "Petroleiros em plataformas ou locais de difícil acesso",
+            "Aquaviários embarcados",
+            "Aeronautas afastados da base"
+          ],
+          "ex": "Uma mineradora de Parauapebas com equipe alojada em área remota pode, se a convenção permitir, conceder as folgas acumuladas do ciclo logo quando o funcionário volta para casa.",
+          "art": "Portaria MTE nº 2.141/2026"
+        },
+        {
+          "t": "2. O que o acordo coletivo precisa prever",
+          "p": [
+            "O sistema só vale com convenção ou acordo coletivo, que deve garantir:"
+          ],
+          "lista": [
+            "Média de **dois dias de folga a cada sete dias**",
+            "Horas semanais dentro do limite da Constituição, contadas no ciclo",
+            "Tempo máximo fora e de quanto em quanto tempo há folga",
+            "Quantidade máxima de folgas que podem ser acumuladas",
+            "Folga logo após o fim do ciclo",
+            "Forma de anotar as folgas devidas, dadas e pendentes"
+          ],
+          "art": "Portaria MTE nº 2.141/2026"
+        },
+        {
+          "t": "3. Registro e fiscalização",
+          "p": [
+            "Os registros das folgas ficam **à disposição da fiscalização** do Ministério do Trabalho. É **proibido** trocar saldo de folga entre ciclos diferentes.",
+            "Juntar folgas **não** autoriza cortar intervalos, pausas e descansos já garantidos pela lei da categoria. Sem acordo ou sem registro, a empresa fica sujeita a autuação."
+          ],
+          "art": "Portaria MTE nº 2.141/2026"
+        },
+        {
+          "t": "4. Telemarketing: jornada em etapas",
+          "p": [
+            "A portaria altera o Anexo II da NR-17 (norma de ergonomia). Com convenção ou acordo coletivo:"
+          ],
+          "lista": [
+            "De **16/12/2026 a 15/12/2027**: até **7h12 por dia** e **36 horas** por semana",
+            "De **16/12/2027 a 15/12/2028**: até **6h48 por dia** e **34 horas** por semana",
+            "Nos dois períodos: **duas folgas** por semana",
+            "A partir de **16/12/2028**: no máximo **6 horas por dia e 30 por semana** de atendimento efetivo, com as pausas, sem reduzir salário"
+          ],
+          "ex": "Antes de adotar a nova jornada, a empresa precisa revisar a avaliação ergonômica, quando for o caso, e incluir as medidas no PGR (Programa de Gerenciamento de Riscos).",
+          "art": "Portaria MTE nº 2.141/2026 (Anexo II da NR-17)"
+        },
+        {
+          "t": "5. Profissões com lei própria",
+          "p": [
+            "Continuam seguindo suas leis específicas: telefonistas, operadores de telemarketing, jornalistas, radialistas, trabalhadores de serviços auxiliares do transporte aéreo, trabalhadores em **minas de subsolo** e artistas e técnicos de espetáculos. Para essas categorias, a compensação de jornada pode ser feita, excepcionalmente, por convenção ou acordo coletivo, com média dentro do limite semanal e **duas folgas** por semana no mês."
+          ],
+          "art": "Portaria MTE nº 2.141/2026"
+        },
+        {
+          "t": "6. Quando passa a valer",
+          "p": [
+            "A portaria foi publicada no Diário Oficial da União de **03/12/2026** e acompanha o fim da escala 6x1, que vale a partir de **16/12/2026** (Decreto nº 13.173/2026 e Portaria MTE nº 2.041/2026)."
+          ],
+          "art": "Portaria MTE nº 2.141/2026"
+        }
+      ],
+      "quadro": {
+        "titulo": "Portaria MTE nº 2.141/2026",
+        "sub": "Fim da 6x1 em regimes especiais",
+        "por_parte": 5,
+        "linhas": [
+          {
+            "tema": "Mais de 7 dias fora",
+            "art": "Port. 2.141",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Acordo coletivo pode **juntar folgas** do ciclo e dar logo na volta"
+          },
+          {
+            "tema": "Média de folgas",
+            "art": "Port. 2.141",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Média de **2 folgas a cada 7 dias**, apurada por ciclo"
+          },
+          {
+            "tema": "Saldo entre viagens",
+            "art": "Port. 2.141",
+            "antes": "Não havia regra sobre isso",
+            "agora": "**Proibido** compensar saldo de folga entre ciclos diferentes"
+          },
+          {
+            "tema": "Registro das folgas",
+            "art": "Port. 2.141",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Folgas devidas, dadas e pendentes **anotadas** para a fiscalização"
+          },
+          {
+            "tema": "Telemarketing 2027",
+            "art": "NR-17, An. II",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Com acordo: até **7h12/dia** e 36h/semana, de 16/12/2026 a 15/12/2027"
+          },
+          {
+            "tema": "Telemarketing 2028",
+            "art": "NR-17, An. II",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Com acordo: até **6h48/dia** e 34h/semana, de 16/12/2027 a 15/12/2028"
+          },
+          {
+            "tema": "Telemarketing depois",
+            "art": "NR-17, An. II",
+            "antes": "Não havia regra sobre isso",
+            "agora": "A partir de 16/12/2028: no máximo **6h/dia e 30h/semana** com pausas"
+          }
+        ]
+      },
+      "cliente": false,
+      "aguardando": true
     }
   ]
 }
