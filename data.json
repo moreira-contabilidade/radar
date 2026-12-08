@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T10:55:00Z",
+ "gerado_em": "2026-12-08T19:50:28Z",
  "prazos": [
   {
    "data": "2026-11-30",
@@ -3592,6 +3592,111 @@
    "card_quando": "Implantação gradual, ainda sem data oficial",
    "card_acao": "Mantenha as notas com CBS e IBS corretos e planeje o caixa desde já",
    "fonte_card": "Fonte: LC nº 214/2025, arts. 31 a 36, e Manual do Split Payment (CGIBS/RFB)",
+   "cliente": false,
+   "aguardando": true
+  },
+  {
+   "id": "2026-12-07-in-rfb-2352-habilitacao",
+   "setor": "fiscal",
+   "data": "2026-12-07",
+   "impacto": "baixo",
+   "multa": false,
+   "titulo": "Pedidos de regimes especiais e benefícios fiscais na Receita ganham regra única e pedido digital (IN RFB nº 2.352/2026)",
+   "orgao": "Receita Federal",
+   "resumo": "A Receita Federal publicou em 04/12/2026 a Instrução Normativa RFB nº 2.352, de 23/11/2026, e divulgou a novidade em 07/12/2026. A norma cria regras gerais iguais para todos os pedidos de habilitação, coabilitação, concessão, reconhecimento e opção por regimes especiais, benefícios fiscais e créditos financeiros administrados pela Receita. Os pedidos passam a ser feitos de forma digital e podem ser analisados de forma manual ou automática, conforme critérios de risco. A Receita vai aproveitar dados que já tem em bases do governo, pedindo menos documentos à empresa. As regras valem desde a publicação no Diário Oficial e também para benefícios que forem criados no futuro.",
+   "quem": "Empresas que pedem ou vão pedir à Receita Federal um regime especial, benefício fiscal ou crédito financeiro (por exemplo, empresas que investem em obras, máquinas ou exportação). Para a maioria das pequenas empresas do comércio e serviços, nada muda no dia a dia.",
+   "acao": "Se a empresa pretende pedir algum benefício ou regime especial à Receita, fale com a nossa equipe antes: o pedido agora segue a regra nova e é feito de forma digital.",
+   "fonte_nome": "Receita Federal (gov.br)",
+   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais",
+   "comunicado": "Prezado(a) cliente,\n\nNo dia 04/12/2026 a Receita Federal publicou a Instrução Normativa RFB nº 2.352, de 23/11/2026, e divulgou a novidade em 07/12/2026. Ela muda o jeito de pedir à Receita um regime especial ou um benefício fiscal (situações em que a empresa paga menos imposto ou tem um tratamento diferente, desde que a Receita aprove). Isso importa para quem já tem ou pretende pedir um desses benefícios. Para a maioria das pequenas empresas, nada muda no dia a dia.\n\n1) Uma regra só para todos os pedidos\nAntes, cada benefício tinha o seu próprio caminho e as suas próprias normas. Agora existe uma regra geral, igual para todos os pedidos de habilitação, concessão, reconhecimento e opção. Ela vale também para benefícios que forem criados no futuro.\nExemplo: uma empresa que quer comprar máquinas com imposto reduzido dentro de um regime especial segue os mesmos passos gerais que outra empresa que pede um benefício diferente.\n\n2) Pedido feito pela internet\nOs pedidos passam a ser apresentados de forma digital, sem papel.\n\n3) Menos papelada\nA Receita vai usar informações que já tem nos sistemas do governo, e por isso deve pedir menos documentos à empresa.\nExemplo: dados de cadastro e de regularidade que a Receita já conhece não precisam ser reenviados em cópia.\n\n4) Análise pode ser automática\nO pedido pode ser analisado por um servidor ou de forma automática, conforme o risco que a Receita enxergar no pedido. A ideia é dar mais rapidez e previsibilidade.\n\nO que fazer agora\n• Se a sua empresa não usa nenhum regime especial ou benefício da Receita, não precisa fazer nada.\n• Se pretende pedir algum, fale com a nossa equipe antes de começar: o pedido segue a regra nova.\n• Mantenha o cadastro e as certidões da empresa em dia, porque a Receita vai usar esses dados na análise.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+   "secoes": [
+    {
+     "t": "1. Regra única para pedir benefícios à Receita",
+     "p": [
+      "A IN RFB nº 2.352/2026 traz **regras gerais** para os pedidos de **habilitação, coabilitação, concessão, reconhecimento e opção** por regimes especiais, benefícios fiscais e créditos financeiros administrados pela Receita Federal.",
+      "Segundo a Receita, ela **uniformiza os procedimentos** que eram adotados e vale também para **novos benefícios** criados por leis futuras."
+     ],
+     "art": "Instrução Normativa RFB nº 2.352, de 23/11/2026"
+    },
+    {
+     "t": "2. Pedido digital",
+     "p": [
+      "Os pedidos passam a ser apresentados de forma **digital**."
+     ],
+     "art": "IN RFB nº 2.352/2026"
+    },
+    {
+     "t": "3. Menos documentos",
+     "p": [
+      "A Receita vai priorizar informações que **já estão nas bases do governo**, reduzindo os documentos que a empresa precisa entregar."
+     ],
+     "ex": "Uma empresa que pede um regime especial não precisa juntar cópias de dados que a Receita já tem no cadastro.",
+     "art": "IN RFB nº 2.352/2026"
+    },
+    {
+     "t": "4. Análise manual ou automática",
+     "p": [
+      "O pedido pode ser analisado **de forma manual ou automatizada**, com base em **critérios de risco**. O objetivo declarado é mais previsibilidade, segurança e rapidez."
+     ],
+     "art": "IN RFB nº 2.352/2026"
+    },
+    {
+     "t": "Quando passa a valer",
+     "p": [
+      "A norma entrou em vigor na data da publicação no Diário Oficial da União, em **04/12/2026**."
+     ],
+     "lista": [
+      "Não há prazo para as empresas cumprirem.",
+      "Não há multa nova prevista na norma, segundo a Receita."
+     ],
+     "art": "Notícia da Receita Federal de 07/12/2026"
+    }
+   ],
+   "quadro": {
+    "titulo": "IN RFB nº 2.352/2026",
+    "sub": "Pedidos de benefícios: o que mudou",
+    "por_parte": 5,
+    "linhas": [
+     {
+      "tema": "Regras dos pedidos",
+      "art": "IN 2.352",
+      "antes": "Procedimentos diferentes, espalhados em **várias normas**",
+      "agora": "**Regra geral única** para habilitação, concessão, reconhecimento e opção"
+     },
+     {
+      "tema": "Documentos",
+      "art": "IN 2.352",
+      "antes": "Empresa juntava mais documentos ao pedido",
+      "agora": "Receita usa **dados que já tem** e pede menos documentos"
+     },
+     {
+      "tema": "Forma de análise",
+      "art": "IN 2.352",
+      "antes": "Não havia regra geral sobre isso",
+      "agora": "Análise **manual ou automática**, conforme o risco"
+     },
+     {
+      "tema": "Benefícios futuros",
+      "art": "IN 2.352",
+      "antes": "Não havia regra sobre isso",
+      "agora": "A mesma regra vale para **novos benefícios** criados por lei"
+     }
+    ]
+   },
+   "card_tema": "Benefícios fiscais",
+   "card_titulo": "Pedidos de benefício",
+   "card_destaque": "Regra única e pedido digital",
+   "card_sub": "A Receita criou uma regra geral para pedir regimes especiais e benefícios fiscais. O pedido é digital, com menos papelada, e pode ter análise automática.",
+   "card_pontos": [
+    "Norma publicada em **04/12/2026** (IN RFB nº 2.352)",
+    "Uma regra só para todos os pedidos de benefício",
+    "Pedido feito pela internet",
+    "Receita usa dados que já tem e pede menos documentos",
+    "Vale também para benefícios criados no futuro"
+   ],
+   "card_quando": "Já está valendo, desde a publicação no Diário Oficial",
+   "card_acao": "Vai pedir algum benefício à Receita? Fale com a nossa equipe antes de começar",
+   "fonte_card": "Receita Federal · IN RFB nº 2.352/2026",
    "cliente": false,
    "aguardando": true
   }
