@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T19:50:28Z",
+ "gerado_em": "2026-12-09T08:55:15Z",
  "prazos": [
   {
    "data": "2026-11-30",
@@ -3437,12 +3437,12 @@
    "multa": false,
    "titulo": "Split payment: o imposto separado na hora do pagamento. Entenda como vai funcionar",
    "orgao": "Receita Federal · Comitê Gestor do IBS",
-   "resumo": "O split payment (\"pagamento dividido\") é a regra da Reforma Tributária em que o banco ou a maquininha separa a CBS e o IBS no momento em que o pagamento é liquidado e envia esse valor direto ao governo; a empresa recebe o restante (arts. 31 a 36 da Lei Complementar nº 214/2025). Haverá um procedimento padrão, que consulta o sistema do governo e desconta só o imposto ainda não pago, e um simplificado, opcional, com uma porcentagem fixa definida pela Receita e pelo Comitê Gestor do IBS. A implantação será gradual e ainda não tem data para começar a valer: a Lei manda que um ato conjunto da Receita e do Comitê Gestor defina o cronograma (art. 35, § 2º). O Manual de Operações (versão 1.0.1, setembro/2026) prevê uma Fase 1 opcional, só entre empresas, com boleto, Pix e TED; cartões ficam de fora dessa fase. Neste momento o sistema está em testes com os bancos e instituições de pagamento. Cronograma oficial conhecido: testes de integração desde 15/10/2026 (comunicado da Receita de 30/09/2026); CBS cobrada a partir de 2027 com extinção do PIS e da Cofins; ICMS e ISS reduzidos de 2029 a 2032 e extintos em 2033 (ADCT, arts. 125 a 129). Impacto no caixa: hoje o imposto é pago no mês seguinte (o PIS/Cofins de novembro/2026 vence em 24/12/2026); com o split, ele sai no mesmo dia do recebimento, o que exige mais capital de giro.",
+   "resumo": "Atualizado em 09/12/2026: incluído o calendário previsto pelo Banco Central para o split no Pix (Fórum Pix de 26/03/2026): produção assistida escalonada a partir de abril/2027 para Pix por QR Code estático, chave e digitação manual, a partir de junho/2027 para QR Code dinâmico e Pix Automático, e operação entre empresas (opcional) a partir de outubro/2027. É previsão, não norma: as datas oficiais dependem de ato conjunto da Receita e do Comitê Gestor do IBS (art. 35 da LC nº 214/2025). Também foram detalhadas as regras da Fase 1 do Manual de Operações (seis meios de pagamento, quem pode pagar e receber). Calendários com dias exatos que circulam em redes sociais não constam de nenhuma fonte oficial. O split payment (\"pagamento dividido\") é a regra da Reforma Tributária em que o banco ou a maquininha separa a CBS e o IBS no momento em que o pagamento é liquidado e envia esse valor direto ao governo; a empresa recebe o restante (arts. 31 a 36 da Lei Complementar nº 214/2025). Haverá um procedimento padrão, que consulta o sistema do governo e desconta só o imposto ainda não pago, e um simplificado, opcional, com uma porcentagem fixa definida pela Receita e pelo Comitê Gestor do IBS. A implantação será gradual e ainda não tem data para começar a valer: a Lei manda que um ato conjunto da Receita e do Comitê Gestor defina o cronograma (art. 35, § 2º). O Manual de Operações (versão 1.0.1, setembro/2026) prevê uma Fase 1 opcional, só entre empresas, com boleto, Pix e TED; cartões ficam de fora dessa fase. Neste momento o sistema está em testes com os bancos e instituições de pagamento. Cronograma oficial conhecido: testes de integração desde 15/10/2026 (comunicado da Receita de 30/09/2026); CBS cobrada a partir de 2027 com extinção do PIS e da Cofins; ICMS e ISS reduzidos de 2029 a 2032 e extintos em 2033 (ADCT, arts. 125 a 129). Impacto no caixa: hoje o imposto é pago no mês seguinte (o PIS/Cofins de novembro/2026 vence em 24/12/2026); com o split, ele sai no mesmo dia do recebimento, o que exige mais capital de giro.",
    "quem": "Todas as empresas que recebem por Pix, boleto, cartão ou transferência, e especialmente quem vende para outras empresas.",
    "acao": "Por enquanto, nada muda no recebimento. Manter as notas fiscais corretas e com CBS e IBS preenchidos, porque é delas que o sistema vai tirar o valor a separar, e planejar o caixa contando que, no futuro, o imposto não vai passar pela conta da empresa.",
-   "fonte_nome": "Lei Complementar nº 214/2025 (Planalto) e Manual de Operações do Split Payment (CGIBS/Receita Federal)",
+   "fonte_nome": "Lei Complementar nº 214/2025 (Planalto), Manual de Operações do Split Payment (CGIBS/Receita Federal) e Fórum Pix de 26/03/2026 (Banco Central)",
    "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
-   "comunicado": "Prezado(a) cliente,\n\nUma das maiores novidades da Reforma Tributária é o split payment, que quer dizer \"pagamento dividido\". Ele está na Lei Complementar nº 214/2025 (arts. 31 a 36). A ideia é que o imposto da venda seja separado na hora em que o cliente paga, e vá direto para o governo, sem passar pela conta da sua empresa. Isso ainda não começou a valer, mas vai mexer no caixa das empresas. Por isso é bom entender desde já.\n\n1) Como funciona\nQuando o seu cliente paga, o banco ou a instituição de pagamento separa a parte da CBS (o novo imposto federal que substitui o PIS e a Cofins) e do IBS (o novo imposto de estado e município) e manda esse valor para o governo. Na sua conta cai só o restante.\nExemplo: você vende um serviço de R$ 1.000 e, na nota, o imposto é de R$ 100. Com o split, o banco envia os R$ 100 ao governo e você recebe R$ 900, já com o imposto pago.\n\n2) Só desconta o que ainda não foi pago\nNo procedimento padrão, o banco consulta o sistema do governo antes de liberar o dinheiro. Se parte do imposto daquela nota já foi paga de outra forma, ele desconta só a diferença. Se o sistema do governo estiver fora do ar e o banco separar a mais, a sobra volta para a empresa em até 3 dias úteis.\n\n3) Existe também um jeito simplificado\nHaverá um procedimento simplificado, opcional, em que o banco separa uma porcentagem fixa da venda, definida pela Receita e pelo Comitê Gestor do IBS. Essa porcentagem pode mudar por setor. O que for separado a mais é devolvido depois da conta do mês.\n\n4) Venda parcelada\nSe a venda for parcelada, o imposto é separado aos poucos, em cada parcela, na data em que ela é paga. Antecipar os recebíveis da maquininha não muda essa regra.\n\n5) Quando começa\nAinda não há data. A lei diz que a implantação será gradual e que a Receita e o Comitê Gestor vão definir o cronograma. A primeira fase prevista é opcional e só entre empresas, com boleto, Pix e TED. Cartão de crédito e débito ficam para depois. Hoje o sistema está em testes com os bancos.\n\n6) O impacto no seu caixa\nHoje a empresa recebe o valor cheio e paga o imposto só no mês seguinte. Por exemplo, o PIS e a Cofins das vendas de novembro/2026 vencem em 24/12/2026. Com o split, o imposto sai no mesmo dia em que o cliente paga. A empresa perde esse fôlego de caixa e vai precisar de mais capital de giro. Em troca, diminui o risco de ficar devendo imposto.\nExemplo: uma loja que vende R$ 100 mil por mês e hoje fica uns 30 dias com R$ 10 mil de imposto no caixa (número só para o exemplo) vai deixar de ter esse dinheiro disponível.\n\n7) Cronograma\n• 2026: ano de teste da Reforma (CBS de 0,9% e IBS de 0,1%).\n• 15/10/2026: começaram os testes do split com os bancos, sem transações definitivas.\n• Fase 1, ainda sem data: opcional, só entre empresas, por boleto, Pix e TED.\n• Depois, sem data: vendas ao consumidor, inclusive cartão.\n• 2027: a CBS passa a ser cobrada e o PIS e a Cofins acabam.\n• 2029 a 2032: ICMS e ISS diminuem aos poucos.\n• 2033: ICMS e ISS deixam de existir.\n\nO que fazer agora\n• Por enquanto, nada muda no seu recebimento.\n• Mantenha as notas fiscais corretas e com CBS e IBS preenchidos: é delas que o sistema vai tirar o valor a separar.\n• Faça uma reserva de capital de giro e revise prazos com fornecedores: comece a planejar o caixa contando que, no futuro, o dinheiro do imposto não vai passar pela conta da empresa.\n• Assim que sair a data oficial, a nossa equipe avisa.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+   "comunicado": "Prezado(a) cliente,\n\nUma das maiores novidades da Reforma Tributária é o split payment, que quer dizer \"pagamento dividido\". Ele está na Lei Complementar nº 214/2025 (arts. 31 a 36). A ideia é que o imposto da venda seja separado na hora em que o cliente paga, e vá direto para o governo, sem passar pela conta da sua empresa. Isso ainda não começou a valer, mas vai mexer no caixa das empresas. Por isso é bom entender desde já.\n\n1) Como funciona\nQuando o seu cliente paga, o banco ou a instituição de pagamento separa a parte da CBS (o novo imposto federal que substitui o PIS e a Cofins) e do IBS (o novo imposto de estado e município) e manda esse valor para o governo. Na sua conta cai só o restante.\nExemplo: você vende um serviço de R$ 1.000 e, na nota, o imposto é de R$ 100. Com o split, o banco envia os R$ 100 ao governo e você recebe R$ 900, já com o imposto pago.\n\n2) Só desconta o que ainda não foi pago\nNo procedimento padrão, o banco consulta o sistema do governo antes de liberar o dinheiro. Se parte do imposto daquela nota já foi paga de outra forma, ele desconta só a diferença. Se o sistema do governo estiver fora do ar e o banco separar a mais, a sobra volta para a empresa em até 3 dias úteis.\n\n3) Existe também um jeito simplificado\nHaverá um procedimento simplificado, opcional, em que o banco separa uma porcentagem fixa da venda, definida pela Receita e pelo Comitê Gestor do IBS. Essa porcentagem pode mudar por setor. O que for separado a mais é devolvido depois da conta do mês.\n\n4) Venda parcelada\nSe a venda for parcelada, o imposto é separado aos poucos, em cada parcela, na data em que ela é paga. Antecipar os recebíveis da maquininha não muda essa regra.\n\n5) Quando começa\nAinda não há data oficial. A lei diz que a implantação será gradual e que a Receita e o Comitê Gestor do IBS vão definir o cronograma num ato conjunto, que ainda não saiu. O Banco Central já divulgou uma previsão para o Pix: a partir de abril/2027, Pix por chave, QR Code fixo (estático) e digitação manual; a partir de junho/2027, QR Code gerado na hora (dinâmico) e Pix Automático; e, a partir de outubro/2027, a operação entre empresas, opcional. Cartão de crédito e débito ficam para uma fase seguinte. Hoje o sistema está em testes com os bancos.\n\n5-A) Na primeira fase, quem entra?\nO uso é opcional: só vale quando quem emite a cobrança ou o pagamento preenche os dados fiscais. Ele vale para seis meios: boleto, Pix por chave ou QR fixo, Pix com QR dinâmico, Pix Automático, TED e transferência entre contas do mesmo banco. Quem recebe precisa ser empresa. No Pix por chave ou QR fixo, na TED e na transferência no mesmo banco, quem paga também precisa ser empresa; no boleto, no QR dinâmico e no Pix Automático, o manual admite pessoa física pagando.\nExemplo: uma distribuidora que cobra uma oficina por boleto pode, se quiser, já usar o split; um cliente pessoa física que paga um Pix por chave numa loja fica fora dessa fase.\n\n5-B) Cuidado com calendários de redes sociais\nEstão circulando posts com dias exatos (como 03/05, 02/08 ou 04/10/2027) e dizendo que o MEI e o Simples ficam de fora. Conferimos nos sites do Banco Central, da Receita e do Comitê Gestor: esses dias e essas exclusões não aparecem em nenhum documento oficial. Quando a data oficial sair, a nossa equipe avisa.\n\n6) O impacto no seu caixa\nHoje a empresa recebe o valor cheio e paga o imposto só no mês seguinte. Por exemplo, o PIS e a Cofins das vendas de novembro/2026 vencem em 24/12/2026. Com o split, o imposto sai no mesmo dia em que o cliente paga. A empresa perde esse fôlego de caixa e vai precisar de mais capital de giro. Em troca, diminui o risco de ficar devendo imposto.\nExemplo: uma loja que vende R$ 100 mil por mês e hoje fica uns 30 dias com R$ 10 mil de imposto no caixa (número só para o exemplo) vai deixar de ter esse dinheiro disponível.\n\n7) Cronograma\n• 2026: ano de teste da Reforma (CBS de 0,9% e IBS de 0,1%).\n• 15/10/2026: começaram os testes do split com os bancos, sem transações definitivas.\n• A partir de abril/2027 (previsão do Banco Central): Pix por chave, QR fixo e digitação manual.\n• A partir de junho/2027 (previsão): Pix com QR dinâmico e Pix Automático.\n• A partir de outubro/2027 (previsão): operação entre empresas, opcional.\n• Depois, sem data: vendas ao consumidor, inclusive cartão.\n• 2027: a CBS passa a ser cobrada e o PIS e a Cofins acabam.\n• 2029 a 2032: ICMS e ISS diminuem aos poucos.\n• 2033: ICMS e ISS deixam de existir.\n\nO que fazer agora\n• Por enquanto, nada muda no seu recebimento.\n• Mantenha as notas fiscais corretas e com CBS e IBS preenchidos: é delas que o sistema vai tirar o valor a separar.\n• Faça uma reserva de capital de giro e revise prazos com fornecedores: comece a planejar o caixa contando que, no futuro, o dinheiro do imposto não vai passar pela conta da empresa.\n• Assim que sair a data oficial, a nossa equipe avisa.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
    "secoes": [
     {
      "t": "1. O que é o split payment",
@@ -3521,26 +3521,49 @@
      "lista": [
       "**2026**: ano de teste da Reforma: CBS de 0,9% e IBS de 0,1% (art. 125 do ADCT).",
       "**30/09/2026**: Receita e Comitê Gestor anunciam a etapa de testes do split.",
-      "**15/10/2026**: começam os testes de integração dos bancos e instituições de pagamento com a plataforma do governo (nenhuma transação é definitiva).",
+      "**15/10/2026**: começam os testes de integração dos bancos com a plataforma do governo (nenhuma transação é definitiva).",
       "**16/11/2026**: os demais bancos e instituições de pagamento podem se inscrever.",
-      "**Fase 1 (sem data)**: opcional, só entre empresas, com boleto, Pix e TED.",
-      "**Fase seguinte (sem data)**: vendas ao consumidor final, começando ao mesmo tempo nos principais meios de pagamento do varejo, inclusive cartões.",
-      "**2027**: a CBS passa a ser cobrada e o PIS e a Cofins são extintos; IBS de 0,05% estadual e 0,05% municipal em 2027 e 2028 (arts. 126 e 127 do ADCT).",
-      "**2029 a 2032**: ICMS e ISS caem para 9/10, 8/10, 7/10 e 6/10 das alíquotas (art. 128 do ADCT).",
+      "**A partir de abril/2027 (previsão do Banco Central)**: produção assistida no Pix por QR Code estático, chave e digitação manual.",
+      "**A partir de junho/2027 (previsão)**: Pix com QR Code dinâmico e Pix Automático.",
+      "**A partir de outubro/2027 (previsão)**: operação entre empresas (B2B), opcional, integrada à plataforma pública.",
+      "**Fase seguinte (sem data)**: vendas ao consumidor final, inclusive cartões.",
+      "**2027**: a CBS passa a ser cobrada e o PIS e a Cofins são extintos (arts. 126 e 127 do ADCT).",
+      "**2029 a 2032**: ICMS e ISS caem aos poucos (art. 128 do ADCT).",
       "**2033**: ICMS e ISS deixam de existir (art. 129 do ADCT)."
      ],
      "p": [
-      "As datas do split em si ainda dependem de um **ato conjunto** da Receita e do Comitê Gestor do IBS. Assim que sair, o radar avisa."
+      "As datas de 2027 são a **previsão do Banco Central** (apresentação no Fórum Pix de 26/03/2026), em meses e sem dia. As datas oficiais ainda dependem de um **ato conjunto** da Receita e do Comitê Gestor do IBS."
      ],
-     "art": "Comunicado da Receita Federal de 30/09/2026; ADCT arts. 125 a 129 (Emenda Constitucional nº 132/2023); art. 35 da LC nº 214/2025"
+     "art": "Comunicado da Receita de 30/09/2026; Fórum Pix do Banco Central de 26/03/2026; ADCT arts. 125 a 129; art. 35 da LC nº 214/2025"
     },
     {
-     "t": "10. Quando passa a valer",
+     "t": "10. Fase 1: seis meios de pagamento, uso opcional",
      "p": [
-      "**Ainda não há data.** A lei manda que um ato conjunto da Receita e do Comitê Gestor do IBS defina a **implantação gradual** e os casos em que o split será **opcional**. Nas vendas ao consumidor final, ele deve começar **ao mesmo tempo** para os principais meios de pagamento do varejo.",
-      "O Manual de Operações (versão 1.0.1, **setembro/2026**) prevê uma **Fase 1 opcional, só entre empresas**, com boleto, Pix e TED. **Cartões ficam fora** da Fase 1. Hoje a plataforma está em **testes** com as instituições de pagamento."
+      "Segundo o Manual de Operações, a primeira fase se chama **B2B Opcional**: vale só entre empresas e o uso é **facultativo** para quem origina a cobrança ou o pagamento. Se os campos fiscais não forem preenchidos, o pagamento segue normal, sem split.",
+      "Os bancos, porém, são **obrigados** a se adaptar se participam desses meios de pagamento."
      ],
-     "art": "Art. 35, §§ 1º a 3º, da LC nº 214/2025; Manual de Operações do Split Payment v1.0.1 (CGIBS/RFB)"
+     "lista": [
+      "Iniciados por quem **paga**: Pix por chave ou QR Code estático, TED e transferência entre contas do mesmo banco (TEF). Aqui **quem paga e quem recebe** precisam ser empresas.",
+      "Iniciados por quem **recebe**: boleto, Pix com QR Code dinâmico e Pix Automático. Aqui o manual admite **pessoa física** como quem paga."
+     ],
+     "ex": "Uma loja de materiais de construção que cobra uma construtora por boleto pode optar por usar o split já na Fase 1.",
+     "art": "Manual de Operações do Split Payment v1.0.1 (CGIBS/RFB), seções 1.2 e 3.4.1"
+    },
+    {
+     "t": "11. Cuidado com calendários que circulam nas redes",
+     "p": [
+      "Posts em redes sociais trazem **dias exatos** (como 03/05, 01/07, 02/08 e 04/10/2027), falam em obrigatoriedade em 2028 e dizem que MEI e Simples tradicional ficam de fora. Conferimos nos documentos do Banco Central, da Receita e do Comitê Gestor: **nada disso está escrito** em fonte oficial.",
+      "A data de 01/07/2027 aparece num documento do Banco Central (Voto 105/2026), mas trata do **Pix Automático em conta-salário**, não do split."
+     ],
+     "art": "Fórum Pix 26/03/2026; Manual de Operações v1.0.1; Voto BCB 105/2026"
+    },
+    {
+     "t": "12. Quando passa a valer",
+     "p": [
+      "**Ainda não há data oficial.** A lei manda que um ato conjunto da Receita e do Comitê Gestor do IBS defina a **implantação gradual** e os casos em que o split será **opcional**. Nas vendas ao consumidor final, ele deve começar **ao mesmo tempo** para os principais meios de pagamento do varejo.",
+      "O Banco Central prevê começar pelo **Pix em 2027**, em etapas (abril, junho e outubro/2027). O Manual de Operações (v1.0.1, setembro/2026) prevê uma **Fase 1 opcional, só entre empresas**. **Cartões ficam fora** da Fase 1. Hoje a plataforma está em **testes** com os bancos."
+     ],
+     "art": "Art. 35 da LC nº 214/2025; Fórum Pix 26/03/2026 (BCB); Manual de Operações v1.0.1 (CGIBS/RFB)"
     }
    ],
    "quadro": {
@@ -3590,24 +3613,24 @@
       "tema": "Data de início",
       "art": "art. 35",
       "antes": "Não se aplica",
-      "agora": "**Gradual**, ainda sem data; 1ª fase opcional entre empresas"
+      "agora": "Previsão do BC: Pix a partir de **abril/2027**; data oficial depende de ato"
      }
     ]
    },
    "card_tema": "Reforma Tributária",
    "card_titulo": "Split payment",
    "card_destaque": "Imposto separado na hora",
-   "card_sub": "Com a Reforma, o banco vai separar a CBS e o IBS no momento do pagamento e mandar direto ao governo. A empresa recebe o restante. Ainda não há data para começar.",
+   "card_sub": "Com a Reforma, o banco vai separar a CBS e o IBS no pagamento e mandar direto ao governo. O Banco Central prevê começar pelo Pix em 2027, em etapas, de forma opcional e só entre empresas.",
    "card_pontos": [
     "Banco separa a CBS e o IBS e deposita o restante",
-    "Só é descontado o imposto que ainda não foi pago",
-    "Imposto sai no mesmo dia: planeje mais capital de giro",
     "Testes com os bancos desde **15/10/2026**",
-    "1ª fase: opcional, entre empresas, com boleto, Pix e TED"
+    "Previsão do Banco Central: Pix a partir de **abril/2027**",
+    "1ª fase: opcional e só entre empresas (Pix, boleto, TED)",
+    "Imposto sai no mesmo dia: planeje mais capital de giro"
    ],
-   "card_quando": "Implantação gradual, ainda sem data oficial",
+   "card_quando": "Previsão do Banco Central: 2027, em etapas; data oficial ainda depende de ato da Receita e do Comitê Gestor",
    "card_acao": "Mantenha as notas com CBS e IBS corretos e planeje o caixa desde já",
-   "fonte_card": "Fonte: LC nº 214/2025, arts. 31 a 36, e Manual do Split Payment (CGIBS/RFB)",
+   "fonte_card": "Fonte: LC nº 214/2025, Manual do Split Payment (CGIBS/RFB) e Fórum Pix (Banco Central)",
    "cliente": false,
    "aguardando": true
   },
