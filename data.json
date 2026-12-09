@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T08:55:15Z",
+ "gerado_em": "2026-12-09T10:49:58Z",
  "prazos": [
   {
    "data": "2026-11-30",
@@ -2484,26 +2484,27 @@
    "multa": false,
    "titulo": "Receita abre consulta pública sobre as regras do IR mínimo das altas rendas e do IR sobre lucros e dividendos",
    "orgao": "Receita Federal",
-   "resumo": "Em 27/11/2026, a Receita Federal publicou para consulta pública a minuta (rascunho) de Instrução Normativa que vai regulamentar a tributação mínima do Imposto de Renda das pessoas com renda anual acima de R$ 600 mil e a retenção de IR sobre lucros e dividendos, criadas pela Lei nº 15.270/2025. As sugestões podem ser enviadas até 9/12/2026; as regras ainda não são definitivas.",
+   "resumo": "Atualizado em 09/12/2026: a Receita Federal prorrogou o prazo da consulta pública de 9/12 para 13/12/2026 (notícia da Receita de 08/12/2026). Em 27/11/2026, a Receita Federal publicou para consulta pública a minuta (rascunho) de Instrução Normativa que vai regulamentar a tributação mínima do Imposto de Renda das pessoas com renda anual acima de R$ 600 mil e a retenção de IR sobre lucros e dividendos, criadas pela Lei nº 15.270/2025. As sugestões podem ser enviadas até 13/12/2026; as regras ainda não são definitivas.",
    "quem": "Sócios que recebem lucros e dividendos, empresas que distribuem lucros (inclusive do Simples Nacional) e pessoas físicas com renda anual acima de R$ 600 mil",
-   "acao": "Acompanhar a publicação da Instrução Normativa definitiva e revisar com os clientes o planejamento de distribuição de lucros de 2027; quem quiser pode enviar sugestões até 9/12/2026.",
+   "acao": "Acompanhar a publicação da Instrução Normativa definitiva e revisar com os clientes o planejamento de distribuição de lucros de 2027; quem quiser pode enviar sugestões até 13/12/2026.",
    "fonte_nome": "Receita Federal (gov.br)",
    "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos",
-   "comunicado": "Prezado(a) cliente,\n\nA Receita Federal publicou, em 27/11/2026, um rascunho das regras que vão detalhar dois pontos da Lei nº 15.270/2025: (1) o Imposto de Renda mínimo para quem tem renda total acima de R$ 600 mil por ano e (2) a retenção de Imposto de Renda na fonte sobre lucros e dividendos pagos aos sócios.\n\nO rascunho trata, entre outros pontos, de como calcular esse imposto mínimo na declaração anual do Imposto de Renda, de como será feita a retenção na fonte sobre lucros e dividendos e de um redutor que evita que o sócio pague imposto em excesso quando a empresa já pagou tributos sobre o lucro.\n\nPor enquanto nada muda: as regras ainda podem ser alteradas e qualquer pessoa pode enviar sugestões até 9/12/2026. Depois disso, a Receita publicará a norma definitiva.\n\nContinuam valendo as regras já em vigor desde janeiro de 2026, como a retenção de 10% quando uma mesma empresa paga mais de R$ 50 mil por mês em lucros a um mesmo sócio. Nossa equipe vai acompanhar a norma final e, se você distribui lucros ou tem renda alta, vamos revisar juntos o planejamento para 2027.\n\nAtenciosamente,",
+   "comunicado": "Prezado(a) cliente,\n\nA Receita Federal publicou, em 27/11/2026, um rascunho das regras que vão detalhar dois pontos da Lei nº 15.270/2025: (1) o Imposto de Renda mínimo para quem tem renda total acima de R$ 600 mil por ano e (2) a retenção de Imposto de Renda na fonte sobre lucros e dividendos pagos aos sócios.\n\nO rascunho trata, entre outros pontos, de como calcular esse imposto mínimo na declaração anual do Imposto de Renda, de como será feita a retenção na fonte sobre lucros e dividendos e de um redutor que evita que o sócio pague imposto em excesso quando a empresa já pagou tributos sobre o lucro.\n\nPor enquanto nada muda: as regras ainda podem ser alteradas e qualquer pessoa pode enviar sugestões até 13/12/2026. Depois disso, a Receita publicará a norma definitiva.\n\nContinuam valendo as regras já em vigor desde janeiro de 2026, como a retenção de 10% quando uma mesma empresa paga mais de R$ 50 mil por mês em lucros a um mesmo sócio. Nossa equipe vai acompanhar a norma final e, se você distribui lucros ou tem renda alta, vamos revisar juntos o planejamento para 2027.\n\nAtenciosamente,",
    "card_tema": "Imposto de Renda",
    "card_titulo": "Lucros e altas rendas:",
    "card_destaque": "regras em consulta pública",
-   "card_sub": "A Receita publicou o rascunho das regras do Imposto de Renda mínimo para rendas altas e da retenção sobre lucros e dividendos. Qualquer pessoa pode enviar sugestões até **9/12/2026**.",
+   "card_sub": "A Receita publicou o rascunho das regras do Imposto de Renda mínimo para rendas altas e da retenção sobre lucros e dividendos. Qualquer pessoa pode enviar sugestões até **13/12/2026**.",
    "card_pontos": [
     "Vale para quem tem renda anual acima de R$ 600 mil",
     "Detalha a retenção de IR sobre lucros pagos aos sócios",
     "Ainda não é a regra final: a norma definitiva vem depois"
    ],
-   "card_quando": "Sugestões até 9/12/2026",
+   "card_quando": "Sugestões até 13/12/2026",
    "card_acao": "Fale com a gente para revisar a distribuição de lucros de 2027.",
    "fonte_card": "Receita Federal · Lei nº 15.270/2025",
    "cliente": false,
-   "aguardando": true
+   "aguardando": true,
+   "fonte_url_atualizacao": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos"
   },
   {
    "id": "2026-11-27-esocial-jornada-6x1",
