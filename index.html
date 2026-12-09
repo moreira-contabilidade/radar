@@ -513,13 +513,10 @@ html[data-tab="resumo"]:not(.cliente) [data-tab]:not([data-tab~="resumo"]):not(b
 html[data-tab="noticias"]:not(.cliente) [data-tab]:not([data-tab~="noticias"]):not(button){display:none!important}
 html[data-tab="prazos"]:not(.cliente) [data-tab]:not([data-tab~="prazos"]):not(button){display:none!important}
 html[data-tab="cliente"]:not(.cliente) [data-tab]:not([data-tab~="cliente"]):not(button){display:none!important}
-html[data-tab="acessos"]:not(.cliente) [data-tab]:not([data-tab~="acessos"]):not(button){display:none!important}
-html[data-tab="acessos"]:not(.cliente) .foot.interno{display:none}
-html.cliente #acessosSec{display:none!important}
 html:not(.cliente) #decidir[hidden],html[data-tab]:not(.cliente) #week[hidden],html[data-tab]:not(.cliente) #alerta[hidden],html[data-tab]:not(.cliente) #cal[hidden],html[data-tab]:not(.cliente) #areaTabs[hidden]{display:none!important}
 html.cliente .tnav,html.cliente .tajuda,html.cliente #resPrazos,html.cliente #paraCliente{display:none!important}
 .tnav{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid #E1E7EF;box-shadow:0 6px 18px -12px rgba(29,46,70,.3)}
-.tnav .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding-top:8px;padding-bottom:8px}
+.tnav .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding-top:8px;padding-bottom:8px}
 .tnav button{display:flex;align-items:center;gap:10px;text-align:left;border:0;background:none;border-radius:12px;padding:8px 10px;font:inherit;color:#1D2E46;cursor:pointer;position:relative}
 .tnav button:hover{background:#F3F6FA}.tnav button[aria-current]{background:#1D2E46;color:#fff}.tnav button[aria-current] small{color:#C9D3E0}
 .tnav i{font-style:normal;font-size:24px}.tnav b{display:block;font-size:15.5px}.tnav small{display:block;font-size:12.5px;color:#5A6B82}
@@ -556,7 +553,6 @@ html.cliente .msec h3{margin:0 0 6px;font-size:17.5px;color:var(--navy)}html.cli
 html.cliente .mex{background:#FFF8E6;border-left:4px solid #D9B54A;border-radius:8px;padding:9px 12px;margin:8px 0;font-size:15px}
 html.cliente .mart{font-size:13px;color:#5B6B80;margin:6px 0 0}
 </style>
-<script src="acessos.js?v=20261202b"></script>
 </head>
 <body>
 <header class="band hero"><div class="wrap">
@@ -572,7 +568,6 @@ html.cliente .mart{font-size:13px;color:#5B6B80;margin:6px 0 0}
   <button data-tab="noticias"><i aria-hidden="true">📰</i><span><b>Notícias</b><small>Todas, com busca e filtros</small></span></button>
   <button data-tab="prazos"><i aria-hidden="true">📅</i><span><b>Prazos</b><small>Calendário de obrigações</small></span></button>
   <button data-tab="cliente"><i aria-hidden="true">📣</i><span><b>Para o cliente</b><small>Links, prévia e PDF</small></span></button>
-  <button data-tab="acessos"><i aria-hidden="true">🔑</i><span><b>Acessos</b><small>Senhas dos clientes</small></span></button>
 </div></nav>
 
 <section class="alerta" id="alerta" data-tab="nenhuma" hidden><div class="wrap" id="alertaIn"></div></section>
@@ -638,7 +633,6 @@ html.cliente .mart{font-size:13px;color:#5B6B80;margin:6px 0 0}
       <div class="pcard"><h3>⏰ Atualização automática</h3><p>A busca roda às <b>7h43</b> e às <b>16h43</b>, só em sites oficiais do governo. O horário da última verificação aparece no alto do painel.</p></div>
     </div>
   </section>
-  <section id="acessosSec" data-tab="acessos"></section>
   <p class="foot interno">Todas as fontes são órgãos oficiais do governo; o link de cada uma está na própria atualização. Confira a norma publicada antes de orientar o cliente. Atualizado automaticamente todos os dias.</p>
 </div></main>
 <footer class="site-foot"><div class="gold"></div><div class="band"><div class="wrap">
@@ -790,7 +784,7 @@ function abrirPrevia(){const o=document.createElement('div');o.className='pvovl'
     const b=e.target.closest('[data-dec]');if(b){decidirVis([b.dataset.dec],b.dataset.val==='1');return}
     const a=e.target.closest('[data-dec-all]');if(a){const ids=items.filter(i=>i.cliente===false&&i.aguardando).map(i=>i.id);if(ids.length)decidirVis(ids,a.dataset.decAll==='1')}});
 })();
-let TAB=(()=>{const h=location.hash.slice(1);if(['resumo','noticias','prazos','cliente','acessos'].includes(h))return h;try{return localStorage.getItem('radar_tab')||'resumo'}catch(e){return 'resumo'}})();
+let TAB=(()=>{try{return localStorage.getItem('radar_tab')||'resumo'}catch(e){return 'resumo'}})();
 function setTab(t){TAB=t;document.documentElement.dataset.tab=t;document.querySelectorAll('#tnav button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.tab===t));
   if(t==='prazos'){const d=$('#calAll');if(d)d.open=true}try{localStorage.setItem('radar_tab',t)}catch(e){}}
 function renderResPrazos(){const el=$('#resPrazos');if(!el||CLIENTE)return;const t=hoje();const ps=allP().filter(p=>p.data>=t&&ddiff(p.data)<=10);const seen=new Set();const u=ps.filter(p=>{const k=p.data+amigo(p);if(seen.has(k))return false;seen.add(k);return true}).slice(0,8);
