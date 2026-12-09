@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T19:49:18Z",
+  "gerado_em": "2026-12-09T19:59:52Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -118,12 +118,13 @@
     },
     {
       "data": "2026-12-15",
-      "titulo": "Prazo do Senado para fixar a alíquota de referência da CBS",
+      "titulo": "Senado: votação da alíquota de referência da CBS (comissão aprovou 10,5%)",
       "id": "2026-12-15-senado",
       "tipo": "reforma",
-      "detalhe": "O Senado fixa a alíquota de referência da CBS para 2027 (o TCU calculou 11,3%).",
-      "fonte_url": "https://portal.tcu.gov.br/imprensa/noticias/presidente-do-tcu-entrega-ao-senado-acordao-sobre-aliquota-de-referencia-da-cbs",
-      "fonte_nome": "TCU"
+      "detalhe": "Atualizado em 09/12/2026: a Comissão de Assuntos Econômicos aprovou CBS de 10,5% para 2027 (AVS 1/2026); falta o Plenário, que vai analisar pedido de urgência. Segundo a Agência Senado, se a resolução não for aprovada até 22/12/2026, vale o percentual calculado pelo TCU (11,3%).",
+      "fonte_url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027",
+      "fonte_nome": "Agência Senado",
+      "area": "fiscal"
     },
     {
       "id": "2026-12-15-cooperativas-opcao-ibs-cbs",
@@ -2151,8 +2152,8 @@
       "titulo": "IFI do Senado estima alíquota da CBS de 2027 entre 11,03% e 11,42%",
       "orgao": "Senado Federal · Instituição Fiscal Independente",
       "quem": "Todas as empresas fora do Simples Nacional (e quem compra delas)",
-      "resumo": "Em 26/11/2026, a Instituição Fiscal Independente (IFI) do Senado entregou nota técnica sobre a alíquota da CBS, que substitui PIS e Cofins em janeiro de 2027. A IFI estima a alíquota entre 11,03% e 11,42% e não propõe número diferente dos 11,3% calculados pelo TCU. O Senado tem até 15/12/2026 para fixar a alíquota por resolução; se não decidir, vale provisoriamente a proposta do TCU.",
-      "acao": "Acompanhar a decisão do Senado até 15/12 para ajustar preços e sistemas de nota fiscal.",
+      "resumo": "Atualizado em 09/12/2026: a Comissão de Assuntos Econômicos do Senado aprovou CBS de 10,5% para 2027 (AVS 1/2026); falta o Plenário, e, segundo o Senado, se a resolução não for aprovada até 22/12/2026 vale o percentual do TCU. Em 26/11/2026, a Instituição Fiscal Independente (IFI) do Senado entregou nota técnica sobre a alíquota da CBS, que substitui PIS e Cofins em janeiro de 2027. A IFI estima a alíquota entre 11,03% e 11,42% e não propõe número diferente dos 11,3% calculados pelo TCU. O Senado tem até 15/12/2026 para fixar a alíquota por resolução; se não decidir, vale provisoriamente a proposta do TCU.",
+      "acao": "Acompanhar a votação da CBS no Plenário do Senado (a comissão aprovou 10,5% em 09/12/2026).",
       "fonte_nome": "Agência Senado (senado.leg.br)",
       "fonte_url": "https://www12.senado.leg.br/noticias/materias/2026/11/26/ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga",
       "comunicado": "Prezado(a) cliente,\n\nA partir de janeiro de 2027, a CBS (Contribuição sobre Bens e Serviços), novo tributo federal da Reforma Tributária, começa a substituir o PIS e a Cofins.\n\nEm 26 de novembro, um órgão técnico do Senado, a Instituição Fiscal Independente, apresentou um estudo que estima a alíquota da CBS entre 11,03% e 11,42%. O Tribunal de Contas da União já havia calculado 11,3%. O estudo não muda nada por enquanto: ele serve para ajudar os senadores a decidir.\n\nO Senado precisa definir a alíquota oficial até 15 de dezembro de 2026. Se não decidir, vale provisoriamente o número do TCU. Assim que a alíquota for fixada, avisaremos o que muda nos seus preços e nas suas notas fiscais.\n\nNenhuma providência é necessária agora.\n\nAtenciosamente,",
@@ -3851,6 +3852,82 @@
         }
       ],
       "comunicado": "Prezado(a) cliente,\n\nA partir de 2027, com a Reforma Tributária, quem vende ou presta serviço pelo CPF vai precisar escolher o melhor caminho. Também mudou o limite do MEI, que sobe para R$ 110 mil em 2027 e R$ 140 mil em 2028 (Lei Complementar nº 238/2026). Explicamos abaixo as quatro opções, de forma simples.\n\n1) Nanoempreendedor: para quem fatura pouco\nÉ quem fatura menos de R$ 55 mil por ano pelo CPF e não é MEI. Não paga os novos impostos (CBS e IBS) e não precisa de CNPJ nem de nota fiscal até o fim de 2028.\nExemplo: uma manicure que atende em casa e fatura R$ 30 mil por ano.\nAtenção: para motorista e entregador de aplicativo, conta só 25% do que recebem.\n\n2) CNPJ técnico: continua pessoa física, mas paga os novos impostos\nÉ para quem passa desse limite e continua trabalhando pelo CPF, inclusive profissões como médico, dentista e engenheiro. A pessoa ganha um número de CNPJ só para a CBS e o IBS, emite nota e continua pessoa física no Imposto de Renda.\n\n3) MEI: a empresa mais simples\nPara quem fatura até R$ 110 mil por ano em 2027, numa atividade da lista do MEI. Paga um valor fixo por mês, que já inclui o INSS, e poderá ter até 2 empregados.\nExemplo: um eletricista que fatura R$ 90 mil por ano.\n\n4) Empresa no Simples Nacional\nPara quem fatura mais ou tem uma atividade que não cabe no MEI (até R$ 4,8 milhões por ano). Os impostos saem numa guia única, e dá para escolher pagar a CBS e o IBS por fora, se compensar.\n\nQual é o melhor?\nDepende da sua atividade, do quanto você fatura, de quem são os seus clientes e se tem funcionários. Por isso, o ideal é fazer a conta com os seus números.\n\nO que fazer agora\n• Some tudo o que você recebeu pelo CPF em 2026.\n• Fale com a Moreira ainda em dezembro: vamos comparar quanto você pagaria em cada caminho.\n• Se já é MEI e faturou mais de R$ 81 mil, converse com a gente: o novo limite de R$ 110 mil pode permitir que você continue MEI em 2027.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,"
+    },
+    {
+      "id": "2026-12-09-cae-aprova-cbs-10-5",
+      "setor": "fiscal",
+      "data": "2026-12-09",
+      "impacto": "alto",
+      "multa": false,
+      "titulo": "Comissão do Senado aprova CBS de 10,5% para 2027; falta a votação no Plenário",
+      "orgao": "Senado Federal · Comissão de Assuntos Econômicos (CAE)",
+      "resumo": "Em 09/12/2026, a Comissão de Assuntos Econômicos (CAE) do Senado aprovou a alíquota de referência de 10,5% para a CBS, o novo imposto federal que substitui o PIS e a Cofins a partir de janeiro de 2027 (AVS 1/2026, relator senador Eduardo Braga). O número é menor que os 11,3% calculados pelo TCU e foi acertado com o Ministério da Fazenda e a Receita Federal. Em 2027 e 2028, a CBS terá redução de 0,1 ponto percentual por causa da cobrança de teste de 0,1% do IBS. A decisão ainda precisa ser confirmada pelo Plenário do Senado, que vai analisar pedido de urgência; segundo o Senado, se a resolução não for aprovada até 22/12/2026, vale o percentual do TCU.",
+      "quem": "Todas as empresas fora do Simples Nacional, e quem compra delas (no Simples, valem as regras próprias do Simples)",
+      "acao": "Acompanhar a votação no Plenário e, depois dela, revisar preços, contratos de 2027 e o cadastro de produtos e serviços no sistema de notas fiscais.",
+      "fonte_nome": "Agência Senado (senado.leg.br)",
+      "fonte_url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027",
+      "comunicado": "Prezado(a) cliente,\n\nNesta quarta-feira, 9 de dezembro de 2026, uma comissão do Senado (a Comissão de Assuntos Econômicos, CAE) aprovou o percentual da CBS para 2027: 10,5%. A CBS é o novo imposto federal da Reforma Tributária que substitui o PIS e a Cofins a partir de janeiro de 2027. Isso importa porque é esse número que vai servir de base para o imposto federal sobre as suas vendas e os seus serviços no ano que vem.\n\n1) Qual é o número aprovado\nA comissão aprovou 10,5%. É menos do que os 11,3% calculados pelo Tribunal de Contas da União (TCU). O percentual foi combinado com o Ministério da Fazenda e a Receita Federal.\nExemplo: em R$ 10.000 vendidos, a diferença de 0,8 ponto entre 11,3% e 10,5% dá cerca de R$ 80 a menos de CBS, antes dos descontos e créditos de cada caso.\n\n2) Ainda não é a palavra final\nO texto agora vai para o Plenário, onde votam todos os senadores. Já foi pedida urgência, mas ainda não há data marcada. Segundo o Senado, se a decisão não for aprovada até 22 de dezembro, vale o número do TCU (11,3%).\n\n3) Os 10,5% são uma referência, não o valor da sua nota\nO próprio Senado explica que 10,5% é um parâmetro: o valor que cada empresa paga depende das reduções previstas para cada produto ou serviço. A cesta básica, por exemplo, terá CBS zerada, e cultura e arte terão redução de 60%. Em 2027 e 2028, a CBS ainda terá um desconto de 0,1 ponto, porque começa a cobrança de teste de 0,1% do IBS, o novo imposto de estados e municípios.\nExemplo: uma loja que vende arroz e feijão da cesta básica não cobra CBS sobre esses itens, mesmo com a alíquota de referência em 10,5%.\n\n4) E quem é do Simples Nacional?\nQuem está no Simples continua com as regras próprias do Simples, que já explicamos em outro comunicado. Mas, se você compra de empresas fora do Simples ou vende para elas, esse número pode mexer nos preços e nos créditos da negociação.\n\nO que fazer agora\n• Não é preciso mudar nada hoje: aguarde a votação no Plenário, que nós vamos acompanhar.\n• Se você fecha contratos ou orçamentos para 2027, deixe escrito que o preço pode ser ajustado conforme a CBS oficial.\n• Confira com quem cuida do seu sistema de notas fiscais se ele já está preparado para a CBS em janeiro.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. CBS de 10,5% aprovada na comissão",
+          "p": [
+            "Em **9 de dezembro de 2026**, a Comissão de Assuntos Econômicos (CAE) do Senado aprovou a alíquota de referência da CBS para 2027: **10,5%**.",
+            "O número é menor que os **11,3%** calculados pelo TCU e foi acertado com o Ministério da Fazenda e a Receita Federal. O relator foi o senador Eduardo Braga."
+          ],
+          "ex": "Em R$ 10.000 vendidos, a diferença de 0,8 ponto entre 11,3% e 10,5% dá cerca de R$ 80 a menos de CBS, antes de reduções e créditos.",
+          "art": "AVS 1/2026 · Senado Federal"
+        },
+        {
+          "t": "2. Ainda falta o Plenário",
+          "p": [
+            "A decisão precisa ser confirmada pelo **Plenário do Senado**, que vai analisar um pedido de urgência. Ainda não há data marcada.",
+            "Segundo o Senado, se a resolução não for aprovada até **22/12/2026**, vale o percentual calculado pelo TCU."
+          ],
+          "art": "AVS 1/2026 · Senado Federal"
+        },
+        {
+          "t": "3. 10,5% é referência, não o valor final de cada venda",
+          "p": [
+            "O valor que cada empresa paga depende das **reduções** previstas para cada tipo de produto ou serviço. A alíquota efetiva média estimada é de **7,1%**."
+          ],
+          "lista": [
+            "Cesta básica: CBS **zerada**",
+            "Cultura e arte: redução de **60%**",
+            "2027 e 2028: desconto de **0,1 ponto** na CBS por causa do teste de 0,1% do IBS",
+            "A arrecadação da CBS em 2027 será acompanhada a cada trimestre para possíveis ajustes"
+          ],
+          "ex": "Uma loja que vende arroz e feijão da cesta básica não cobra CBS sobre esses itens.",
+          "art": "AVS 1/2026 · Senado Federal"
+        },
+        {
+          "t": "4. Simples Nacional",
+          "p": [
+            "Quem está no Simples Nacional segue as **regras próprias do Simples**. Mas o número aprovado pode mexer nos preços e nos créditos de quem compra de empresas fora do Simples ou vende para elas."
+          ]
+        },
+        {
+          "t": "5. Quando passa a valer",
+          "p": [
+            "A CBS começa a ser cobrada em **janeiro de 2027**. O percentual só fica oficial depois da votação no Plenário e da publicação da resolução do Senado. Se isso não acontecer até **22/12/2026**, vale o número do TCU (11,3%)."
+          ]
+        }
+      ],
+      "card_tema": "Reforma Tributária",
+      "card_titulo": "CBS de 2027: 10,5%",
+      "card_destaque": "Aprovado na comissão",
+      "card_sub": "Uma comissão do Senado aprovou **10,5%** para a CBS, o imposto federal que substitui PIS e Cofins em 2027. Ainda falta a votação de todos os senadores no Plenário, que deve sair até 22/12.",
+      "card_pontos": [
+        "O TCU tinha calculado **11,3%**; a comissão aprovou menos",
+        "Se o Plenário não votar até 22/12, vale o número do TCU",
+        "10,5% é referência: cesta básica tem CBS zerada",
+        "Em 2027 e 2028 a CBS tem desconto de 0,1 ponto (teste do IBS)",
+        "Quem é do Simples segue as regras próprias do Simples"
+      ],
+      "card_quando": "Cobrança a partir de janeiro de 2027",
+      "card_acao": "Nada a fazer hoje. Em contratos para 2027, preveja ajuste de preço conforme a CBS oficial.",
+      "fonte_card": "Agência Senado · 09/12/2026",
+      "cliente": false,
+      "aguardando": true
     }
   ]
 }
