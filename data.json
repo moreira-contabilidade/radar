@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T19:59:52Z",
+ "gerado_em": "2026-12-10T10:52:24Z",
  "prazos": [
   {
    "data": "2026-11-30",
@@ -71,6 +71,16 @@
    "fonte_nome": "Casa Civil (gov.br)"
   },
   {
+   "data": "2026-12-09",
+   "titulo": "Senado aprovou a alíquota de referência da CBS de 10,5% para 2027 (segue para promulgação)",
+   "id": "2026-12-15-senado",
+   "tipo": "reforma",
+   "detalhe": "Atualizado em 10/12/2026: o Plenário do Senado aprovou em 09/12/2026 a CBS de 10,5% para 2027 (PRS nº 76/2026), depois da aprovação na Comissão de Assuntos Econômicos no mesmo dia. O texto segue para promulgação. Prazo alterado por PRS nº 76/2026 (votação concluída antes da data prevista).",
+   "fonte_url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+   "fonte_nome": "Agência Senado",
+   "area": "fiscal"
+  },
+  {
    "id": "2026-12-14-efd-contribuicoes-202610",
    "data": "2026-12-14",
    "titulo": "EFD-Contribuições (competência outubro/2026): entrega",
@@ -78,6 +88,16 @@
    "detalhe": "Empresas do Lucro Presumido e do Lucro Real enviam a escrituração de PIS/Cofins até o 10º dia útil do segundo mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
    "fonte_url": "https://www.gov.br/receitafederal/pt-br/portais-relacionados/sped/migracao/efd-contribuicoes/o-que-e-1",
    "fonte_nome": "Receita Federal / Sped (gov.br)"
+  },
+  {
+   "id": "2026-12-15-cooperativas-opcao-ibs-cbs",
+   "data": "2026-12-15",
+   "titulo": "Cooperativas: último dia para optar pelo regime específico do IBS e da CBS (2027)",
+   "tipo": "reforma",
+   "area": "fiscal",
+   "detalhe": "Prazo prorrogado de 30/11/2026 para 15/12/2026 por decisão judicial. A opção é feita no Portal de Serviços da Receita com o envio da lista de associados.",
+   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+   "fonte_nome": "Receita Federal"
   },
   {
    "data": "2026-12-15",
@@ -115,26 +135,6 @@
    "detalhe": "Último dia para quitar débitos de ICMS, IPVA, ITCD, TFRM e TFRH (fatos ou vencimentos até 30/06/2026) com redução de até 100% das multas e juros à vista, ou 80% no parcelamento com 50% de entrada (Lei estadual nº 11.797/2026). As adesões dependem de decreto estadual.",
    "fonte_url": "https://www.sefa.pa.gov.br/post/bbgfb",
    "fonte_nome": "Sefa-PA (sefa.pa.gov.br)"
-  },
-  {
-   "data": "2026-12-15",
-   "titulo": "Senado: votação da alíquota de referência da CBS (comissão aprovou 10,5%)",
-   "id": "2026-12-15-senado",
-   "tipo": "reforma",
-   "detalhe": "Atualizado em 09/12/2026: a Comissão de Assuntos Econômicos aprovou CBS de 10,5% para 2027 (AVS 1/2026); falta o Plenário, que vai analisar pedido de urgência. Segundo a Agência Senado, se a resolução não for aprovada até 22/12/2026, vale o percentual calculado pelo TCU (11,3%).",
-   "fonte_url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027",
-   "fonte_nome": "Agência Senado",
-   "area": "fiscal"
-  },
-  {
-   "id": "2026-12-15-cooperativas-opcao-ibs-cbs",
-   "data": "2026-12-15",
-   "titulo": "Cooperativas: último dia para optar pelo regime específico do IBS e da CBS (2027)",
-   "tipo": "reforma",
-   "area": "fiscal",
-   "detalhe": "Prazo prorrogado de 30/11/2026 para 15/12/2026 por decisão judicial. A opção é feita no Portal de Serviços da Receita com o envio da lista de associados.",
-   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
-   "fonte_nome": "Receita Federal"
   },
   {
    "data": "2026-12-16",
@@ -2303,26 +2303,26 @@
    "multa": false,
    "cliente": false,
    "aguardando": true,
-   "titulo": "Gasolina e etanol: PIS/Cofins e Cide zerados até 9/12/2026 (Decreto nº 13.159/2026)",
+   "titulo": "Gasolina e etanol: PIS/Cofins e Cide zerados (prorrogado até 31/12/2026 pelo Decreto nº 13.200/2026)",
    "orgao": "Presidência da República · Casa Civil",
-   "resumo": "O Decreto nº 13.159/2026, publicado em edição extra do Diário Oficial da União de 09/11/2026, prorrogou até 9 de dezembro de 2026 a redução a zero do PIS/Pasep e da Cofins (contribuições federais sobre o faturamento) na importação e na venda de gasolina e suas correntes (não vale para gasolina de aviação) e de etanol hidratado combustível. A Cide-Combustíveis (contribuição federal sobre combustíveis) sobre a gasolina continua zerada, e segue a subvenção (ajuda do governo) de R$ 0,428 por litro de etanol hidratado para produtores e cooperativas.",
+   "resumo": "Atualizado em 10/12/2026: o Decreto nº 13.200/2026 (DOU de 10/12/2026) prorrogou a alíquota zero até 31/12/2026, sem intervalo. O Decreto nº 13.159/2026, publicado em edição extra do Diário Oficial da União de 09/11/2026, prorrogou até 9 de dezembro de 2026 a redução a zero do PIS/Pasep e da Cofins (contribuições federais sobre o faturamento) na importação e na venda de gasolina e suas correntes (não vale para gasolina de aviação) e de etanol hidratado combustível. A Cide-Combustíveis (contribuição federal sobre combustíveis) sobre a gasolina continua zerada, e segue a subvenção (ajuda do governo) de R$ 0,428 por litro de etanol hidratado para produtores e cooperativas.",
    "quem": "Postos de combustíveis, distribuidoras, importadores, produtores e cooperativas de etanol, e empresas que compram combustível em volume (transportadoras, frotas).",
-   "acao": "Postos e revendas: conferir a tributação do PIS/Cofins nas notas e na EFD-Contribuições até 9/12/2026 e acompanhar se haverá nova prorrogação; a partir de 10/12, sem nova norma, as alíquotas normais voltam.",
+   "acao": "Postos e revendas: manter alíquota zero de PIS/Cofins nas notas e na EFD-Contribuições até 31/12/2026 (Decreto nº 13.200/2026).",
    "fonte_nome": "Casa Civil da Presidência da República (gov.br)",
    "fonte_url": "https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/novembro/governo-federal-prorroga-por-mais-30-dias-medidas-de-desoneracao-de-tributos-sobre-gasolina-e-etanol",
-   "comunicado": "Prezado(a) cliente,\n\nO Governo Federal prorrogou, pelo Decreto nº 13.159/2026 (Diário Oficial da União de 09/11/2026), até 9 de dezembro de 2026 a redução a zero de dois tributos federais sobre combustíveis:\n\n• PIS/Pasep e Cofins (contribuições federais cobradas sobre o faturamento) ficam zerados na importação e na venda de gasolina e de etanol hidratado combustível. A medida não vale para a gasolina de aviação.\n• A Cide-Combustíveis (contribuição federal sobre combustíveis) sobre a gasolina também continua zerada.\n• Produtores e cooperativas de etanol hidratado seguem recebendo a ajuda do governo de R$ 0,428 por litro.\n\nO que isso significa para você: se a sua empresa vende combustível, as notas fiscais e a apuração do PIS/Cofins devem continuar com alíquota zero até 9/12/2026. Se não sair nova prorrogação, a partir de 10/12/2026 voltam as alíquotas normais, o que pode mudar preços e a forma de emitir as notas. Se a sua empresa apenas compra combustível (frotas, transporte), vale acompanhar o possível aumento de custo a partir dessa data.\n\nNós acompanharemos se o governo vai prorrogar novamente e avisaremos você.\n\nAtenciosamente,\nMoreira Contabilidade",
+   "comunicado": "Prezado(a) cliente,\n\nAtualização de 10/12/2026: o Decreto nº 13.200/2026 prorrogou a alíquota zero até 31/12/2026. O texto abaixo é o comunicado original.\n\nO Governo Federal prorrogou, pelo Decreto nº 13.159/2026 (Diário Oficial da União de 09/11/2026), até 9 de dezembro de 2026 a redução a zero de dois tributos federais sobre combustíveis:\n\n• PIS/Pasep e Cofins (contribuições federais cobradas sobre o faturamento) ficam zerados na importação e na venda de gasolina e de etanol hidratado combustível. A medida não vale para a gasolina de aviação.\n• A Cide-Combustíveis (contribuição federal sobre combustíveis) sobre a gasolina também continua zerada.\n• Produtores e cooperativas de etanol hidratado seguem recebendo a ajuda do governo de R$ 0,428 por litro.\n\nO que isso significa para você: se a sua empresa vende combustível, as notas fiscais e a apuração do PIS/Cofins devem continuar com alíquota zero até 9/12/2026. Se não sair nova prorrogação, a partir de 10/12/2026 voltam as alíquotas normais, o que pode mudar preços e a forma de emitir as notas. Se a sua empresa apenas compra combustível (frotas, transporte), vale acompanhar o possível aumento de custo a partir dessa data.\n\nNós acompanharemos se o governo vai prorrogar novamente e avisaremos você.\n\nAtenciosamente,\nMoreira Contabilidade",
    "card_tema": "Combustíveis",
    "card_titulo": "Gasolina e etanol",
    "card_destaque": "PIS/Cofins e Cide zerados",
-   "card_sub": "O Decreto nº 13.159/2026 manteve zerados o PIS/Cofins da gasolina e do etanol e a Cide da gasolina até **9/12/2026**. Sem nova prorrogação, as alíquotas normais voltam no dia seguinte.",
+   "card_sub": "O PIS/Cofins da gasolina e do etanol e a Cide da gasolina seguem zerados até **31/12/2026**. O Decreto nº 13.200/2026 prorrogou o prazo que acabava em 9/12.",
    "card_pontos": [
     "Vale para importação e venda de gasolina e de etanol hidratado.",
     "Não vale para a gasolina de aviação.",
     "Produtores de etanol seguem com ajuda de **R$ 0,428** por litro."
    ],
-   "card_quando": "Até 9 de dezembro de 2026",
-   "card_acao": "Postos e revendas: manter alíquota zero nas notas e na apuração até 9/12 e acompanhar nova prorrogação.",
-   "fonte_card": "Casa Civil · Decreto nº 13.159/2026"
+   "card_quando": "Até 31 de dezembro de 2026",
+   "card_acao": "Postos e revendas: manter alíquota zero nas notas e na apuração até 31/12.",
+   "fonte_card": "Casa Civil · Decretos nº 13.159 e 13.200/2026"
   },
   {
    "id": "2026-11-30-cnpj-alfanumerico",
@@ -3859,14 +3859,14 @@
    "data": "2026-12-09",
    "impacto": "alto",
    "multa": false,
-   "titulo": "Comissão do Senado aprova CBS de 10,5% para 2027; falta a votação no Plenário",
+   "titulo": "Comissão do Senado aprova CBS de 10,5% para 2027 (Plenário confirmou no mesmo dia)",
    "orgao": "Senado Federal · Comissão de Assuntos Econômicos (CAE)",
-   "resumo": "Em 09/12/2026, a Comissão de Assuntos Econômicos (CAE) do Senado aprovou a alíquota de referência de 10,5% para a CBS, o novo imposto federal que substitui o PIS e a Cofins a partir de janeiro de 2027 (AVS 1/2026, relator senador Eduardo Braga). O número é menor que os 11,3% calculados pelo TCU e foi acertado com o Ministério da Fazenda e a Receita Federal. Em 2027 e 2028, a CBS terá redução de 0,1 ponto percentual por causa da cobrança de teste de 0,1% do IBS. A decisão ainda precisa ser confirmada pelo Plenário do Senado, que vai analisar pedido de urgência; segundo o Senado, se a resolução não for aprovada até 22/12/2026, vale o percentual do TCU.",
+   "resumo": "Atualizado em 10/12/2026: na noite de 09/12/2026 o Plenário do Senado confirmou os 10,5% (PRS nº 76/2026); o texto segue para promulgação. Em 09/12/2026, a Comissão de Assuntos Econômicos (CAE) do Senado aprovou a alíquota de referência de 10,5% para a CBS, o novo imposto federal que substitui o PIS e a Cofins a partir de janeiro de 2027 (AVS 1/2026, relator senador Eduardo Braga). O número é menor que os 11,3% calculados pelo TCU e foi acertado com o Ministério da Fazenda e a Receita Federal. Em 2027 e 2028, a CBS terá redução de 0,1 ponto percentual por causa da cobrança de teste de 0,1% do IBS. A decisão ainda precisa ser confirmada pelo Plenário do Senado, que vai analisar pedido de urgência; segundo o Senado, se a resolução não for aprovada até 22/12/2026, vale o percentual do TCU.",
    "quem": "Todas as empresas fora do Simples Nacional, e quem compra delas (no Simples, valem as regras próprias do Simples)",
-   "acao": "Acompanhar a votação no Plenário e, depois dela, revisar preços, contratos de 2027 e o cadastro de produtos e serviços no sistema de notas fiscais.",
+   "acao": "O Plenário já confirmou os 10,5%: revisar preços, contratos de 2027 e o cadastro de produtos e serviços no sistema de notas fiscais.",
    "fonte_nome": "Agência Senado (senado.leg.br)",
    "fonte_url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027",
-   "comunicado": "Prezado(a) cliente,\n\nNesta quarta-feira, 9 de dezembro de 2026, uma comissão do Senado (a Comissão de Assuntos Econômicos, CAE) aprovou o percentual da CBS para 2027: 10,5%. A CBS é o novo imposto federal da Reforma Tributária que substitui o PIS e a Cofins a partir de janeiro de 2027. Isso importa porque é esse número que vai servir de base para o imposto federal sobre as suas vendas e os seus serviços no ano que vem.\n\n1) Qual é o número aprovado\nA comissão aprovou 10,5%. É menos do que os 11,3% calculados pelo Tribunal de Contas da União (TCU). O percentual foi combinado com o Ministério da Fazenda e a Receita Federal.\nExemplo: em R$ 10.000 vendidos, a diferença de 0,8 ponto entre 11,3% e 10,5% dá cerca de R$ 80 a menos de CBS, antes dos descontos e créditos de cada caso.\n\n2) Ainda não é a palavra final\nO texto agora vai para o Plenário, onde votam todos os senadores. Já foi pedida urgência, mas ainda não há data marcada. Segundo o Senado, se a decisão não for aprovada até 22 de dezembro, vale o número do TCU (11,3%).\n\n3) Os 10,5% são uma referência, não o valor da sua nota\nO próprio Senado explica que 10,5% é um parâmetro: o valor que cada empresa paga depende das reduções previstas para cada produto ou serviço. A cesta básica, por exemplo, terá CBS zerada, e cultura e arte terão redução de 60%. Em 2027 e 2028, a CBS ainda terá um desconto de 0,1 ponto, porque começa a cobrança de teste de 0,1% do IBS, o novo imposto de estados e municípios.\nExemplo: uma loja que vende arroz e feijão da cesta básica não cobra CBS sobre esses itens, mesmo com a alíquota de referência em 10,5%.\n\n4) E quem é do Simples Nacional?\nQuem está no Simples continua com as regras próprias do Simples, que já explicamos em outro comunicado. Mas, se você compra de empresas fora do Simples ou vende para elas, esse número pode mexer nos preços e nos créditos da negociação.\n\nO que fazer agora\n• Não é preciso mudar nada hoje: aguarde a votação no Plenário, que nós vamos acompanhar.\n• Se você fecha contratos ou orçamentos para 2027, deixe escrito que o preço pode ser ajustado conforme a CBS oficial.\n• Confira com quem cuida do seu sistema de notas fiscais se ele já está preparado para a CBS em janeiro.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+   "comunicado": "Prezado(a) cliente,\n\nAtualização de 10/12/2026: na noite de 9/12, o Plenário do Senado confirmou a CBS de 10,5% para 2027. O texto segue para promulgação. Abaixo, o comunicado original.\n\nNesta quarta-feira, 9 de dezembro de 2026, uma comissão do Senado (a Comissão de Assuntos Econômicos, CAE) aprovou o percentual da CBS para 2027: 10,5%. A CBS é o novo imposto federal da Reforma Tributária que substitui o PIS e a Cofins a partir de janeiro de 2027. Isso importa porque é esse número que vai servir de base para o imposto federal sobre as suas vendas e os seus serviços no ano que vem.\n\n1) Qual é o número aprovado\nA comissão aprovou 10,5%. É menos do que os 11,3% calculados pelo Tribunal de Contas da União (TCU). O percentual foi combinado com o Ministério da Fazenda e a Receita Federal.\nExemplo: em R$ 10.000 vendidos, a diferença de 0,8 ponto entre 11,3% e 10,5% dá cerca de R$ 80 a menos de CBS, antes dos descontos e créditos de cada caso.\n\n2) Ainda não é a palavra final\nO texto agora vai para o Plenário, onde votam todos os senadores. Já foi pedida urgência, mas ainda não há data marcada. Segundo o Senado, se a decisão não for aprovada até 22 de dezembro, vale o número do TCU (11,3%).\n\n3) Os 10,5% são uma referência, não o valor da sua nota\nO próprio Senado explica que 10,5% é um parâmetro: o valor que cada empresa paga depende das reduções previstas para cada produto ou serviço. A cesta básica, por exemplo, terá CBS zerada, e cultura e arte terão redução de 60%. Em 2027 e 2028, a CBS ainda terá um desconto de 0,1 ponto, porque começa a cobrança de teste de 0,1% do IBS, o novo imposto de estados e municípios.\nExemplo: uma loja que vende arroz e feijão da cesta básica não cobra CBS sobre esses itens, mesmo com a alíquota de referência em 10,5%.\n\n4) E quem é do Simples Nacional?\nQuem está no Simples continua com as regras próprias do Simples, que já explicamos em outro comunicado. Mas, se você compra de empresas fora do Simples ou vende para elas, esse número pode mexer nos preços e nos créditos da negociação.\n\nO que fazer agora\n• Não é preciso mudar nada hoje: aguarde a votação no Plenário, que nós vamos acompanhar.\n• Se você fecha contratos ou orçamentos para 2027, deixe escrito que o preço pode ser ajustado conforme a CBS oficial.\n• Confira com quem cuida do seu sistema de notas fiscais se ele já está preparado para a CBS em janeiro.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
    "secoes": [
     {
      "t": "1. CBS de 10,5% aprovada na comissão",
@@ -3878,12 +3878,11 @@
      "art": "AVS 1/2026 · Senado Federal"
     },
     {
-     "t": "2. Ainda falta o Plenário",
+     "t": "2. Plenário confirmou",
      "p": [
-      "A decisão precisa ser confirmada pelo **Plenário do Senado**, que vai analisar um pedido de urgência. Ainda não há data marcada.",
-      "Segundo o Senado, se a resolução não for aprovada até **22/12/2026**, vale o percentual calculado pelo TCU."
+      "Na noite de **9/12/2026**, o **Plenário do Senado** confirmou os 10,5% (PRS nº 76/2026). O texto segue para promulgação."
      ],
-     "art": "AVS 1/2026 · Senado Federal"
+     "art": "PRS nº 76/2026 · Senado Federal"
     },
     {
      "t": "3. 10,5% é referência, não o valor final de cada venda",
@@ -3908,23 +3907,196 @@
     {
      "t": "5. Quando passa a valer",
      "p": [
-      "A CBS começa a ser cobrada em **janeiro de 2027**. O percentual só fica oficial depois da votação no Plenário e da publicação da resolução do Senado. Se isso não acontecer até **22/12/2026**, vale o número do TCU (11,3%)."
+      "A CBS começa a ser cobrada em **janeiro de 2027**, com os 10,5% aprovados pelo Senado, depois da promulgação da resolução."
      ]
     }
    ],
    "card_tema": "Reforma Tributária",
    "card_titulo": "CBS de 2027: 10,5%",
-   "card_destaque": "Aprovado na comissão",
-   "card_sub": "Uma comissão do Senado aprovou **10,5%** para a CBS, o imposto federal que substitui PIS e Cofins em 2027. Ainda falta a votação de todos os senadores no Plenário, que deve sair até 22/12.",
+   "card_destaque": "Aprovado no Senado",
+   "card_sub": "O Senado aprovou **10,5%** para a CBS, o imposto federal que substitui PIS e Cofins em 2027. A comissão e o Plenário votaram no mesmo dia; o texto segue para promulgação.",
    "card_pontos": [
-    "O TCU tinha calculado **11,3%**; a comissão aprovou menos",
-    "Se o Plenário não votar até 22/12, vale o número do TCU",
+    "O TCU tinha calculado **11,3%**; o Senado aprovou menos",
+    "Comissão e Plenário aprovaram em 9/12; falta a promulgação",
     "10,5% é referência: cesta básica tem CBS zerada",
     "Em 2027 e 2028 a CBS tem desconto de 0,1 ponto (teste do IBS)",
     "Quem é do Simples segue as regras próprias do Simples"
    ],
    "card_quando": "Cobrança a partir de janeiro de 2027",
-   "card_acao": "Nada a fazer hoje. Em contratos para 2027, preveja ajuste de preço conforme a CBS oficial.",
+   "card_acao": "Em contratos para 2027, use 10,5% como referência e preveja ajuste conforme a CBS oficial.",
+   "fonte_card": "Agência Senado · 09/12/2026",
+   "cliente": false,
+   "aguardando": true
+  },
+  {
+   "id": "2026-12-10-decreto-13200-combustiveis",
+   "setor": "fiscal",
+   "data": "2026-12-10",
+   "impacto": "medio",
+   "multa": false,
+   "titulo": "Gasolina e etanol: PIS/Cofins e Cide continuam zerados até 31/12/2026 (Decreto nº 13.200/2026)",
+   "orgao": "Presidência da República",
+   "resumo": "O Decreto nº 13.200, de 9 de dezembro de 2026, publicado no Diário Oficial da União de 10/12/2026, prorrogou até 31 de dezembro de 2026 a alíquota zero do PIS/Pasep e da Cofins sobre a gasolina e o etanol hidratado combustível e a alíquota zero da Cide sobre a gasolina. A medida anterior (Decreto nº 13.159/2026) valia só até 9/12/2026; com o novo decreto não houve interrupção, porque o período vai de 10 de outubro a 31 de dezembro de 2026. A ajuda do governo aos produtores de etanol também foi estendida até 31/12/2026. O decreto vale desde a publicação.",
+   "quem": "Postos de combustíveis, distribuidoras, importadores, produtores e cooperativas de etanol, e empresas que gastam muito com combustível (transportadoras, frotas, entregas).",
+   "acao": "Postos e revendas: manter alíquota zero de PIS/Cofins nas notas e na EFD-Contribuições até 31/12/2026 e se preparar para a possível volta da cobrança em 1º/01/2027.",
+   "fonte_nome": "Planalto · Decreto nº 13.200/2026",
+   "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13200.htm",
+   "comunicado": "Prezado(a) cliente,\n\nO Governo Federal publicou no Diário Oficial de 10/12/2026 o Decreto nº 13.200/2026. Ele mantém zerados até 31 de dezembro de 2026 dois tributos federais sobre a gasolina e o etanol. A regra anterior acabava em 9 de dezembro, então quem vende ou compra combustível precisava saber se a cobrança ia voltar. Não voltou: continua tudo zerado até o fim do ano.\n\n1) PIS e Cofins zerados até 31/12\nPIS e Cofins são contribuições federais cobradas sobre o faturamento. Na venda e na importação de gasolina e de etanol hidratado combustível, elas continuam com alíquota zero até 31/12/2026.\nExemplo: o posto que emitiu nota de gasolina no dia 10/12 continua usando a alíquota zero de PIS/Cofins, como vinha fazendo.\n\n2) Cide da gasolina também zerada\nA Cide é uma contribuição federal cobrada sobre combustíveis. Na gasolina, ela segue zerada no mesmo período.\n\n3) Não houve 'buraco' entre um decreto e outro\nO novo decreto fixa o período de 10 de outubro a 31 de dezembro de 2026. Assim, os dias 10 e 11 de dezembro também ficam cobertos pela alíquota zero.\n\n4) Ajuda aos produtores de etanol continua\nA ajuda do governo (subvenção) aos produtores de etanol também foi estendida até 31/12/2026.\n\nO que fazer agora\n• Postos e revendas: manter as notas e o cálculo do PIS/Cofins com alíquota zero até 31/12/2026.\n• Se alguma nota foi emitida com cobrança nos dias 10 ou 11/12, fale com a gente para corrigir.\n• Frotas e transportadoras: planejar o orçamento de janeiro, porque, sem nova prorrogação, a cobrança pode voltar em 1º/01/2027.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+   "secoes": [
+    {
+     "t": "1. PIS e Cofins zerados até 31/12",
+     "p": [
+      "Na venda e na importação de **gasolina** e de **etanol hidratado combustível**, o PIS/Pasep e a Cofins continuam com alíquota zero até **31 de dezembro de 2026**.",
+      "A gasolina de aviação não entra nessa regra."
+     ],
+     "ex": "O posto que emitiu nota de gasolina em 10/12 continua com PIS/Cofins zerados.",
+     "art": "arts. 1º e 4º · Decreto nº 13.200/2026"
+    },
+    {
+     "t": "2. Cide da gasolina zerada",
+     "p": [
+      "A Cide-Combustíveis sobre a gasolina também segue **zerada** até **31/12/2026**."
+     ],
+     "art": "art. 2º · Decreto nº 13.200/2026"
+    },
+    {
+     "t": "3. Sem intervalo entre os decretos",
+     "p": [
+      "O novo decreto fixa o período de **10 de outubro a 31 de dezembro de 2026**. Por isso, os dias depois de 9/12 também ficam cobertos."
+     ],
+     "art": "arts. 1º, 2º e 4º · Decreto nº 13.200/2026"
+    },
+    {
+     "t": "4. Ajuda aos produtores de etanol",
+     "p": [
+      "A subvenção (ajuda do governo) aos produtores de etanol foi estendida até **31/12/2026**."
+     ],
+     "art": "art. 3º · Decreto nº 13.200/2026"
+    },
+    {
+     "t": "5. Quando passa a valer",
+     "p": [
+      "O decreto vale desde a publicação, em **10/12/2026**, e cobre até **31/12/2026**. Sem nova prorrogação, a cobrança normal pode voltar em **1º/01/2027**."
+     ]
+    }
+   ],
+   "quadro": {
+    "titulo": "Decreto nº 13.200/2026",
+    "sub": "Combustíveis: alíquota zero prorrogada",
+    "por_parte": 5,
+    "linhas": [
+     {
+      "tema": "PIS/Cofins da gasolina",
+      "art": "art. 1º",
+      "antes": "Zerados só até **9/12/2026** (Decreto nº 13.159/2026).",
+      "agora": "Zerados até **31/12/2026**."
+     },
+     {
+      "tema": "Cide da gasolina",
+      "art": "art. 2º",
+      "antes": "Zerada só até **9/12/2026**.",
+      "agora": "Zerada até **31/12/2026**."
+     },
+     {
+      "tema": "PIS/Cofins do etanol",
+      "art": "art. 4º",
+      "antes": "Zerados só até **9/12/2026**.",
+      "agora": "Zerados até **31/12/2026**."
+     },
+     {
+      "tema": "Ajuda ao etanol",
+      "art": "art. 3º",
+      "antes": "Valia só até **9/12/2026**.",
+      "agora": "Vale até **31/12/2026**."
+     }
+    ]
+   },
+   "card_tema": "Combustíveis",
+   "card_titulo": "Gasolina e etanol",
+   "card_destaque": "Tributos zerados até 31/12",
+   "card_sub": "O Decreto nº 13.200/2026 manteve zerados o PIS/Cofins da gasolina e do etanol e a Cide da gasolina até **31/12/2026**. A regra anterior acabava em 9/12 e não houve intervalo.",
+   "card_pontos": [
+    "Vale para venda e importação de gasolina e etanol hidratado",
+    "Não vale para a gasolina de aviação",
+    "Ajuda aos produtores de etanol também segue até o fim do ano",
+    "Sem nova prorrogação, a cobrança pode voltar em janeiro"
+   ],
+   "card_quando": "De 10/12 a 31 de dezembro de 2026",
+   "card_acao": "Postos: manter alíquota zero nas notas até 31/12. Frotas: planejar o custo de janeiro.",
+   "fonte_card": "Planalto · Decreto nº 13.200/2026",
+   "cliente": false,
+   "aguardando": true
+  },
+  {
+   "id": "2026-12-09-senado-aprova-cbs-10-5",
+   "setor": "fiscal",
+   "data": "2026-12-09",
+   "impacto": "alto",
+   "multa": false,
+   "titulo": "Senado aprova em Plenário CBS de 10,5% para 2027; texto vai à promulgação",
+   "orgao": "Senado Federal",
+   "resumo": "Na noite de 09/12/2026, o Plenário do Senado aprovou a alíquota de referência de 10,5% para a CBS em 2027 (Projeto de Resolução do Senado nº 76/2026, relator senador Eduardo Braga), confirmando o que a Comissão de Assuntos Econômicos tinha aprovado de manhã. A CBS é o novo imposto federal que substitui o PIS e a Cofins a partir de janeiro de 2027. O percentual fica 0,8 ponto abaixo dos 11,3% calculados pelo TCU. Em 2027 e 2028, a alíquota-padrão da CBS será de 10,4%, porque cai 0,1 ponto para compensar o teste de 0,1% do IBS. O texto segue para promulgação.",
+   "quem": "Todas as empresas fora do Simples Nacional e quem compra delas (no Simples, valem as regras próprias do Simples).",
+   "acao": "Revisar preços, orçamentos e contratos de 2027 com a CBS de 10,5% como referência e confirmar se o sistema de notas fiscais está pronto para janeiro.",
+   "fonte_nome": "Agência Senado (senado.leg.br)",
+   "fonte_url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+   "comunicado": "Prezado(a) cliente,\n\nNa noite de 9 de dezembro de 2026, o Senado aprovou, em votação no Plenário, o percentual da CBS para 2027: 10,5%. A CBS é o novo imposto federal da Reforma Tributária que substitui o PIS e a Cofins a partir de janeiro de 2027. De manhã, a comissão já tinha aprovado esse número; agora ele foi confirmado por todos os senadores e segue para promulgação (assinatura e publicação oficial).\n\n1) O número de 2027 está definido: 10,5%\nO Senado aprovou 10,5%. É 0,8 ponto a menos que os 11,3% calculados pelo Tribunal de Contas da União (TCU).\nExemplo: em R$ 10.000 em vendas, 0,8 ponto a menos representa cerca de R$ 80 a menos de CBS, antes dos descontos e créditos de cada caso.\n\n2) Na prática, em 2027 e 2028 a CBS-padrão é 10,4%\nNesses dois anos, a CBS cai 0,1 ponto porque começa a cobrança de teste de 0,1% do IBS, o novo imposto de estados e municípios. Somando os dois, continua dando 10,5%.\n\n3) 10,5% é uma referência, não o valor de toda venda\nO valor que cada empresa paga depende das reduções previstas para cada produto ou serviço. A cesta básica, por exemplo, terá CBS zerada, e algumas atividades culturais terão redução de 60%.\nExemplo: o mercadinho que vende arroz e feijão da cesta básica não cobra CBS sobre esses itens.\n\n4) Quem é do Simples Nacional\nQuem está no Simples segue as regras próprias do Simples. Mas, se você compra de empresas fora do Simples ou vende para elas, esse número pode mexer nos preços e nos créditos da negociação.\n\nO que fazer agora\n• Use 10,5% como referência nos orçamentos e contratos que valem para 2027.\n• Deixe escrito nos contratos longos que o preço pode ser ajustado conforme os impostos oficiais.\n• Confirme com quem cuida do seu sistema de notas fiscais se ele já está preparado para a CBS em janeiro.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+   "secoes": [
+    {
+     "t": "1. Plenário aprovou 10,5%",
+     "p": [
+      "Em **9 de dezembro de 2026**, o Plenário do Senado aprovou a alíquota de referência da CBS para 2027: **10,5%**.",
+      "A votação confirmou o parecer do senador Eduardo Braga aprovado de manhã na Comissão de Assuntos Econômicos. O texto segue para **promulgação**."
+     ],
+     "art": "PRS nº 76/2026 · Senado Federal"
+    },
+    {
+     "t": "2. Comparação com o TCU",
+     "p": [
+      "O número aprovado fica **0,8 ponto** abaixo dos **11,3%** calculados pelo TCU. A diferença vem de premissas diferentes, como o ano-base usado e a estimativa de imposto que deixa de ser pago."
+     ],
+     "ex": "Em R$ 10.000 em vendas, 0,8 ponto a menos dá cerca de R$ 80 a menos de CBS, antes de reduções e créditos.",
+     "art": "PRS nº 76/2026 · Senado Federal"
+    },
+    {
+     "t": "3. 10,4% em 2027 e 2028",
+     "p": [
+      "Nesses dois anos, a CBS-padrão será de **10,4%**, porque cai 0,1 ponto para compensar o teste de **0,1%** do IBS."
+     ],
+     "art": "PRS nº 76/2026 · Senado Federal"
+    },
+    {
+     "t": "4. Referência, não valor final",
+     "p": [
+      "O valor que cada empresa paga depende das **reduções** de cada produto ou serviço. A alíquota média estimada para a cesta de consumo das famílias é de **7,1%**."
+     ],
+     "lista": [
+      "Cesta básica: CBS **zerada**",
+      "Algumas atividades culturais: redução de **60%**",
+      "Simples Nacional: regras próprias do Simples"
+     ],
+     "ex": "O mercadinho não cobra CBS sobre o arroz e o feijão da cesta básica.",
+     "art": "PRS nº 76/2026 · Senado Federal"
+    },
+    {
+     "t": "5. Quando passa a valer",
+     "p": [
+      "A CBS começa a ser cobrada em **janeiro de 2027**. O percentual fica oficial com a promulgação e publicação da resolução do Senado."
+     ]
+    }
+   ],
+   "card_tema": "Reforma Tributária",
+   "card_titulo": "CBS de 2027 definida",
+   "card_destaque": "Senado aprovou 10,5%",
+   "card_sub": "O Plenário do Senado aprovou **10,5%** para a CBS, o imposto federal que substitui PIS e Cofins em 2027. O texto agora segue para promulgação.",
+   "card_pontos": [
+    "O TCU tinha calculado **11,3%**; o Senado aprovou menos",
+    "Em 2027 e 2028 a CBS-padrão é 10,4% por causa do teste do IBS",
+    "10,5% é referência: cesta básica tem CBS zerada",
+    "Quem é do Simples segue as regras próprias do Simples"
+   ],
+   "card_quando": "Cobrança a partir de janeiro de 2027",
+   "card_acao": "Use 10,5% como referência nos orçamentos e contratos de 2027 e confira o sistema de notas.",
    "fonte_card": "Agência Senado · 09/12/2026",
    "cliente": false,
    "aguardando": true
