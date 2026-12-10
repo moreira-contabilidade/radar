@@ -185,13 +185,23 @@ def achar_guias(raiz: Path, meses):
        RAIZ/<Empresa>/FISCAL/PARCELAMENTO/PARCELAMENTO <TIPO>/PARCELAMENTO <TIPO> MM.AAAA[ - ATRASO].pdf  (padrão do escritório)
        RAIZ/<MM-AAAA>/<Empresa>/*.pdf   ou   RAIZ/<Empresa>/Parcelamentos/<MM-AAAA>/*.pdf"""
     for d in sorted(p for p in raiz.iterdir() if p.is_dir()):
+        # padrão atual: <Empresa>/PARCELAMENTOS AAAA/<MM-AAAA>/*.pdf (a guia em atraso fica na pasta da sua competência,
+        # mas o nome traz o mês da emissão: "PARCELAMENTO <TIPO> 12.2026 - ATRASO ref 11.2026 ...")
+        novas = [x for x in d.iterdir() if x.is_dir() and re.fullmatch(r"PARCELAMENTOS \d{4}", x.name, re.I)]
         fp = next((x for x in [d / "FISCAL" / "PARCELAMENTO", d / "FISCAL" / "PARCELAMENTOS"] if x.is_dir()), None)
-        if fp:
-            por_mes = {}
-            for pdf in sorted(fp.rglob("*.pdf")):
+        if novas or fp:
+            por_mes, vistos = {}, set()
+            fontes = [pdf for n in sorted(novas) for pdf in sorted(n.rglob("*.pdf"))]
+            if fp:
+                fontes += sorted(fp.rglob("*.pdf"))   # cópias antigas: entram só se não houver o mesmo arquivo no padrão novo
+            for pdf in fontes:
+                if pdf.name.upper() in vistos:
+                    continue
                 m = RX_MES_ARQ.search(pdf.name)
-                if m and f"{m.group(1)}-{m.group(2)}" in meses:
-                    por_mes.setdefault(f"{m.group(1)}-{m.group(2)}", []).append(pdf)
+                mes = f"{m.group(1)}-{m.group(2)}" if m else pdf.parent.name
+                if mes in meses:
+                    vistos.add(pdf.name.upper())
+                    por_mes.setdefault(mes, []).append(pdf)
             for mes, pdfs in por_mes.items():
                 yield mes, d.name, pdfs
             continue
@@ -203,10 +213,20 @@ def achar_guias(raiz: Path, meses):
             for mesdir in sorted(p for p in base.iterdir() if p.is_dir() and p.name in meses):
                 yield mesdir.name, d.name, sorted(mesdir.glob("*.pdf"))
 
+# pasta (razão social) -> nome usado na planilha, quando um não começa pelo outro
+APELIDOS = {
+    "CLINICA CONCEITO CORREA LTDA": "CLINICA CONCETO",
+    "COLOMBO MACEDO LTDA": "COLOMBO E MACEDO",
+    "G7 COMERCIO E SERVICOS DE INFORMATICA E CELULARES LTDA": "G7",
+    "MERCADO PEG PAG POUCO LTDA": "MERCADO PEGUE PAGUE POUCO",
+    "WEENDES L DA SILVA GRAFICA E COMUNICACAO VISUAL LTDA": "WEENDES L. DA SILVA COMUNICAÇÃO VISUAL LTDA",
+    "MANUTENCAO AUTOMOTIVA GAMMA LTDA": "MANUTENÇÃO A. GAMMA",
+}
+
 def achar_empresa(empresas, pasta):
     """Casa a pasta da empresa (razão social) com o nome da planilha: igual, ou o nome da planilha no começo da razão social."""
-    limpa = lambda x: re.sub(r"[^A-Z0-9 ]", "", norm(x)).strip()
-    alvo = limpa(pasta)
+    limpa = lambda x: re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9 ]", "", re.sub(r"\(.*?\)", "", norm(x)))).strip()
+    alvo = limpa(APELIDOS.get(limpa(pasta), pasta))
     for e in empresas:
         if limpa(e["empresa"]) == alvo:
             return e
@@ -220,7 +240,9 @@ def info_guia(nome: str, mes: str) -> dict:
     info = {"orgao": nome.split(" - ")[0].strip() if " - " in nome else ""}
     mo = re.match(r"PARCELAMENTO\s+(.+?)\s+\d{2}[.\-_]\d{4}", nome, re.I)
     if mo:
-        info["orgao"] = mo.group(1).strip().title().replace("Mei", "MEI").replace("Pgfn", "PGFN").replace("Sefa", "SEFA")
+        o = mo.group(1).strip().upper()
+        info["orgao"] = {"SN": "Simples Nacional", "MEI": "MEI", "RELP": "RELP (Simples)", "PGFN": "PGFN", "SEFA": "SEFA",
+                         "SIMPLIFICADO": "Simplificado (RFB)", "PERT": "PERT"}.get(o, o.title())
     m = re.search(r"(\d{2})[-.](\d{2})[-.](\d{4})", nome)
     atraso = "ATRASO" in t or "VENCID" in t
     if m:
