@@ -263,10 +263,11 @@ def cmd_publicar(a):
     meses = ler_planilha(a.planilha)
     consulta = json.loads(Path(a.consulta).read_text(encoding="utf-8")) if a.consulta else {}
     for mes, por_emp in consulta.items():
-        idx = {e["chave"]: e for e in meses.get(mes, {}).get("empresas", [])}
+        idx = {}
+        for e in meses.get(mes, {}).get("empresas", []):
+            idx.setdefault(e["chave"], []).append(e)   # a mesma empresa pode ter mais de uma linha na planilha
         for nome, c in por_emp.items():
-            e = idx.get(norm(nome))
-            if e:
+            for e in idx.get(norm(nome), []):
                 e["consulta"] = c
                 e["alertas"] = sorted(set(e["alertas"]) | set(c.get("alertas", [])))
     if a.guias:

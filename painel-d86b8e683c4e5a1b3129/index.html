@@ -778,7 +778,7 @@ function renderTabela(arr){
       <td class="emp" data-l="Empresa" title="${esc(e.empresa)}"><b>${esc(e.empresa)}</b>${crit ? ' <span class="al2 c" title="' + esc(e.alertas.map(a => alertaInfo(a).t).join(', ')) + '">⚠</span>' : ''}</td>
       <td data-l="Parcelamentos" title="${esc(e.orgaos.join(', ') + ' — ' + e.local)}"><span class="lin">${e.orgaos.map(o => `<span class="tag">${esc(CURTO[o] || o)}</span>`).join('')}</span></td>
       <td data-l="Setor">${esc(e.responsavel)}</td>
-      <td data-l="Guia"><span class="lin">${guia}</span>${!gm && !ga && e.consulta && e.consulta.motivo ? `<div class="motivo" title="${esc(e.consulta.resumo || e.consulta.motivo)}">${esc(e.consulta.motivo)}</div>` : ''}</td>
+      <td data-l="Guia"><span class="lin">${guia}</span>${e.consulta && e.consulta.motivo ? `<div class="motivo" title="${esc(e.consulta.resumo || e.consulta.motivo)}">${esc(e.consulta.motivo)}</div>` : ''}</td>
       <td data-l="Envio">${pillEnvio(e.status)}</td></tr>`;
   }).join('') : '<tr><td colspan="5" class="vazio">Nenhuma empresa com esses filtros.</td></tr>';
 }
@@ -813,7 +813,7 @@ function renderDrawer(){
     <div class="lbl">Na planilha</div>
     <p class="obs" style="margin:0">${esc(e.local)}</p>
     ${e.obs ? `<p class="obs" style="margin:6px 0 0"><b>Obs.:</b> ${esc(e.obs)}</p>` : ''}
-    ${e.consulta && e.consulta.motivo && !(e.guias||[]).length ? `<p class="obs" style="margin:6px 0 0"><b>Por que não baixou:</b> ${esc(e.consulta.motivo)}</p>` : ''}${e.consulta && e.consulta.resumo ? `<p class="obs" style="margin:6px 0 0"><b>Consulta:</b> ${esc(e.consulta.resumo)}</p>` : ''}`;
+    ${e.consulta && e.consulta.motivo ? `<p class="obs" style="margin:6px 0 0"><b>${(e.guias||[]).length ? 'O que falta' : 'Por que não baixou'}:</b> ${esc(e.consulta.motivo)}</p>` : ''}${e.consulta && e.consulta.resumo ? `<p class="obs" style="margin:6px 0 0"><b>Consulta:</b> ${esc(e.consulta.resumo)}</p>` : ''}`;
 }
 
 function render(){
