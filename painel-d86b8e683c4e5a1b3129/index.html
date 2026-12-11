@@ -302,6 +302,7 @@ legend{font-weight:700;font-size:13px;padding:0 6px}
 .tbl.lista tbody tr.sel td:first-child{box-shadow:inset 3px 0 0 var(--navy)}
 .pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;white-space:nowrap}
 .pill i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.motivo{font-size:11.5px;line-height:1.35;color:var(--mute);margin-top:4px;max-width:340px;white-space:normal}
 .pill.ok{background:#EAF7EC;color:var(--okT)}.pill.at{background:#FDECEC;color:var(--critT)}.pill.ne{background:var(--soft);color:var(--mute)}
 .pill.en{background:#EAF7EC;color:var(--okT)}.pill.fi{background:#E3E8F0;color:var(--navy)}.pill.ba{background:#E7EEF8;color:var(--azul)}.pill.av{background:#FFF5DC;color:#7A5300}.pill.pe{background:var(--soft);color:var(--mute)}
 .drawer{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
@@ -777,7 +778,7 @@ function renderTabela(arr){
       <td class="emp" data-l="Empresa" title="${esc(e.empresa)}"><b>${esc(e.empresa)}</b>${crit ? ' <span class="al2 c" title="' + esc(e.alertas.map(a => alertaInfo(a).t).join(', ')) + '">⚠</span>' : ''}</td>
       <td data-l="Parcelamentos" title="${esc(e.orgaos.join(', ') + ' — ' + e.local)}"><span class="lin">${e.orgaos.map(o => `<span class="tag">${esc(CURTO[o] || o)}</span>`).join('')}</span></td>
       <td data-l="Setor">${esc(e.responsavel)}</td>
-      <td data-l="Guia"><span class="lin">${guia}</span></td>
+      <td data-l="Guia"><span class="lin">${guia}</span>${!gm && !ga && e.consulta && e.consulta.motivo ? `<div class="motivo" title="${esc(e.consulta.resumo || e.consulta.motivo)}">${esc(e.consulta.motivo)}</div>` : ''}</td>
       <td data-l="Envio">${pillEnvio(e.status)}</td></tr>`;
   }).join('') : '<tr><td colspan="5" class="vazio">Nenhuma empresa com esses filtros.</td></tr>';
 }
@@ -812,7 +813,7 @@ function renderDrawer(){
     <div class="lbl">Na planilha</div>
     <p class="obs" style="margin:0">${esc(e.local)}</p>
     ${e.obs ? `<p class="obs" style="margin:6px 0 0"><b>Obs.:</b> ${esc(e.obs)}</p>` : ''}
-    ${e.consulta && e.consulta.resumo ? `<p class="obs" style="margin:6px 0 0"><b>Consulta:</b> ${esc(e.consulta.resumo)}</p>` : ''}`;
+    ${e.consulta && e.consulta.motivo && !(e.guias||[]).length ? `<p class="obs" style="margin:6px 0 0"><b>Por que não baixou:</b> ${esc(e.consulta.motivo)}</p>` : ''}${e.consulta && e.consulta.resumo ? `<p class="obs" style="margin:6px 0 0"><b>Consulta:</b> ${esc(e.consulta.resumo)}</p>` : ''}`;
 }
 
 function render(){
