@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T19:49:49Z",
+  "gerado_em": "2026-12-12T10:55:00Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -4150,6 +4150,128 @@
           }
         ]
       }
+    },
+    {
+      "id": "2026-12-08-portaria-rfb-767-transacao",
+      "setor": "fiscal",
+      "data": "2026-12-08",
+      "impacto": "baixo",
+      "multa": false,
+      "titulo": "Negociação de dívidas em discussão na Receita: créditos de ação judicial ganha podem abater a dívida (Portaria RFB nº 767/2026)",
+      "orgao": "Receita Federal",
+      "resumo": "A Portaria RFB nº 767, de 3 de dezembro de 2026, divulgada pela Receita em 08/12/2026, altera a Portaria RFB nº 555/2025, que regula a transação (acordo para negociar dívidas) de débitos que ainda estão em discussão administrativa na Receita. Créditos reconhecidos por decisão judicial definitiva passam a poder ser usados para reduzir a dívida negociada, incluindo valor principal, multas e juros. A negociação simplificada da transação individual passa a alcançar empresas com débitos em discussão entre R$ 1 milhão e R$ 10 milhões. A norma também traz critérios mais claros para a Receita analisar os créditos usados e regras para quando eles forem insuficientes ou tiverem inconsistências.",
+      "quem": "Empresas que contestam cobranças da Receita (defesa ou recurso administrativo), principalmente as que têm créditos ganhos na Justiça ou débitos em discussão entre R$ 1 milhão e R$ 10 milhões.",
+      "acao": "Se a empresa tem débito em discussão na Receita ou crédito ganho na Justiça, fale com a equipe para avaliar se vale negociar.",
+      "fonte_nome": "Receita Federal · notícia sobre a Portaria RFB nº 767/2026",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos",
+      "comunicado": "Prezado(a) cliente,\n\nA Receita Federal divulgou em 08/12/2026 a Portaria RFB nº 767/2026. Ela muda as regras do acordo para negociar dívidas que ainda estão em discussão na própria Receita (quando a empresa apresentou defesa ou recurso contra uma cobrança). Para a maioria das pequenas empresas não muda nada no dia a dia, mas pode ajudar quem tem uma briga antiga com a Receita.\n\n1) Ganhou na Justiça? O crédito pode abater a dívida\nSe a empresa tem um crédito reconhecido por decisão judicial definitiva (aquela que não cabe mais recurso), ele pode ser usado para diminuir a dívida negociada, inclusive multas e juros.\nExemplo: a empresa ganhou na Justiça o direito de receber de volta um imposto pago a mais e, ao mesmo tempo, discute uma autuação na Receita. Esse crédito pode entrar no acordo e reduzir o que falta pagar.\n\n2) Negociação mais simples para débitos de R$ 1 milhão a R$ 10 milhões\nQuem tem débitos em discussão nessa faixa pode apresentar proposta por um caminho mais rápido e com menos papelada.\n\n3) Regras mais claras para conferir os créditos\nA Receita passa a ter critérios mais claros para analisar os créditos usados e diz o que acontece quando eles não bastam ou têm erro.\n\nO que fazer agora\n• Se a sua empresa tem defesa ou recurso aberto na Receita, avise a nossa equipe para avaliarmos o acordo.\n• Se a empresa tem ação judicial ganha contra a União, separe a decisão para análise.\n• Não há prazo novo nem multa nova nesta norma.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. Créditos ganhos na Justiça abatem a dívida",
+          "p": [
+            "Créditos reconhecidos por **decisão judicial definitiva** podem ser usados para reduzir a dívida incluída no acordo, inclusive **principal, multas e juros**."
+          ],
+          "ex": "A empresa ganhou na Justiça a devolução de um tributo e discute uma autuação na Receita: o crédito pode entrar no acordo.",
+          "art": "Portaria RFB nº 767/2026 (altera a Portaria RFB nº 555/2025)"
+        },
+        {
+          "t": "2. Negociação simplificada maior",
+          "p": [
+            "A modalidade simplificada da transação individual passa a alcançar débitos em discussão entre **R$ 1 milhão e R$ 10 milhões**, com procedimento mais ágil."
+          ],
+          "art": "Portaria RFB nº 767/2026"
+        },
+        {
+          "t": "3. Mais controle na análise dos créditos",
+          "p": [
+            "A norma traz critérios mais claros para a Receita conferir os créditos usados, seguindo orientações do TCU (Tribunal de Contas da União), e trata dos casos em que os créditos forem **insuficientes** ou tiverem **inconsistências**."
+          ],
+          "art": "Portaria RFB nº 767/2026"
+        },
+        {
+          "t": "4. Quando passa a valer",
+          "p": [
+            "A Portaria RFB nº 767 é de **3 de dezembro de 2026** e foi divulgada pela Receita em **08/12/2026**. Não cria prazo nem multa nova."
+          ]
+        }
+      ],
+      "card_tema": "Negociação de dívidas",
+      "card_titulo": "Acordo com a Receita",
+      "card_destaque": "Crédito judicial abate dívida",
+      "card_sub": "A Portaria RFB nº 767/2026 permite usar créditos ganhos na Justiça para reduzir dívidas em discussão na Receita. A negociação simplificada passa a valer para débitos de R$ 1 milhão a **R$ 10 milhões**.",
+      "card_pontos": [
+        "Vale para débitos em defesa ou recurso na Receita",
+        "Crédito de decisão judicial definitiva pode abater multas e juros",
+        "Regras mais claras para a Receita conferir os créditos",
+        "Não cria prazo nem multa nova"
+      ],
+      "card_quando": "Portaria de 3 de dezembro de 2026",
+      "card_acao": "Tem defesa aberta na Receita ou ação ganha? Fale com a equipe para avaliar o acordo.",
+      "fonte_card": "Receita Federal · Portaria RFB nº 767/2026",
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-11-cbs-ambiente-beta-fecha",
+      "setor": "fiscal",
+      "data": "2026-12-11",
+      "impacto": "baixo",
+      "multa": false,
+      "titulo": "CBS: ambiente de testes Beta fecha em 14/12 para a entrada em produção; Piloto continua aberto",
+      "orgao": "Receita Federal",
+      "resumo": "A Receita Federal informou em 11/12/2026 que fechará a partir de 14/12/2026 o Ambiente de Produção Beta da CBS (Contribuição sobre Bens e Serviços, o novo imposto federal que substitui o PIS e a Cofins), aberto em 12/01/2026 para testes. O fechamento serve para limpar as bases e montar a operação oficial, prevista para o início de 2027. O Ambiente de Produção Restrita (Piloto) continua disponível para testes em todo o país, com simulador, pagamento e APIs. No mesmo dia a Receita liberou novas APIs (ligações entre sistemas) de apuração assistida da CBS, incluindo emissão de DARF, e atualizou a documentação técnica.",
+      "quem": "Empresas e fornecedores de sistema (ERP, emissor de nota) que testam a CBS; quem envia DeRE ou documentos fiscais no ambiente de testes.",
+      "acao": "Peça ao fornecedor do sistema para seguir os testes no ambiente Piloto e conferir o novo leiaute de geração de DARF.",
+      "fonte_nome": "Receita Federal · notícia de 11/12/2026",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
+      "comunicado": "Prezado(a) cliente,\n\nEm 11/12/2026 a Receita Federal avisou que vai fechar, a partir de 14/12/2026, o ambiente de testes \"Beta\" da CBS, o novo imposto federal que substitui o PIS e a Cofins. É uma etapa de preparação para a CBS começar de verdade no início de 2027. Para a empresa, nada muda nas obrigações de hoje; o aviso interessa principalmente a quem cuida do sistema de notas e de gestão.\n\n1) O ambiente Beta fecha em 14/12\nA Receita vai limpar os dados de teste e montar a estrutura oficial. As empresas deixam de ver as atualizações desse ambiente até a virada do ano.\n\n2) O ambiente Piloto continua aberto\nOs testes podem continuar no ambiente Piloto, com simulador, pagamento e ligação entre sistemas.\nExemplo: se o seu fornecedor de sistema estava testando a nota com CBS no Beta, ele passa a testar no Piloto.\n\n3) Declarações já enviadas continuam valendo no teste\nA DeRE (declaração de regimes específicos) e os documentos fiscais já enviados continuam sendo recebidos.\n\n4) Novas ferramentas para calcular a CBS e gerar a guia\nA Receita liberou novas APIs (ligações entre o sistema da empresa e o da Receita) para consultar débitos, créditos e pagamentos da CBS e para emitir DARF. O formato de envio para gerar o DARF mudou.\n\nO que fazer agora\n• Avise o fornecedor do seu sistema sobre o fechamento do Beta em 14/12.\n• Peça para ele seguir os testes no ambiente Piloto e ajustar o novo formato do DARF.\n• Não há multa nem prazo novo para a empresa neste aviso.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. Ambiente Beta fecha em 14/12",
+          "p": [
+            "A partir de **14/12/2026**, o Ambiente de Produção Beta da CBS, aberto em 12/01/2026, será fechado para limpar as bases e montar a **operação oficial**, prevista para o início de 2027."
+          ],
+          "art": "Notícia da Receita Federal de 11/12/2026"
+        },
+        {
+          "t": "2. Piloto continua disponível",
+          "p": [
+            "O Ambiente de Produção Restrita (**Piloto**) segue aberto em todo o país, com simulador, recursos de pagamento e APIs de integração.",
+            "DeRE e documentos fiscais já enviados continuam sendo recebidos; as atualizações do Beta só não aparecem até a virada do ano."
+          ],
+          "ex": "O fornecedor do sistema que testava a nota com CBS no Beta passa a testar no Piloto.",
+          "art": "Notícia da Receita Federal de 11/12/2026"
+        },
+        {
+          "t": "3. Novas APIs de apuração da CBS",
+          "p": [
+            "A Receita liberou APIs de apuração assistida da CBS para consultar débitos, créditos, pagamentos e recolhimentos, e para **emitir DARF** (como contribuinte e como adquirente).",
+            "A documentação técnica foi atualizada; a principal mudança é o **leiaute de entrada** para gerar o DARF."
+          ],
+          "art": "Notícia da Receita Federal de 11/12/2026 (APIs de apuração da CBS)"
+        },
+        {
+          "t": "4. Quando passa a valer",
+          "p": [
+            "O Beta fecha a partir de **14/12/2026**. A CBS entra em operação oficial no **início de 2027**."
+          ]
+        }
+      ],
+      "card_tema": "Reforma Tributária",
+      "card_titulo": "Testes da CBS",
+      "card_destaque": "Ambiente Beta fecha em 14/12",
+      "card_sub": "A Receita fecha o ambiente de testes Beta da CBS a partir de **14/12/2026** para preparar a operação oficial de 2027. Os testes continuam no ambiente Piloto, com simulador e novas APIs.",
+      "card_pontos": [
+        "Piloto segue aberto em todo o país",
+        "DeRE e notas já enviadas continuam sendo recebidas",
+        "Novas APIs permitem consultar a CBS e emitir DARF",
+        "Não há multa nem prazo novo para a empresa"
+      ],
+      "card_quando": "A partir de 14 de dezembro de 2026",
+      "card_acao": "Avise o fornecedor do sistema para continuar os testes no ambiente Piloto.",
+      "fonte_card": "Receita Federal · notícias de 11/12/2026",
+      "cliente": false,
+      "aguardando": true
     }
   ]
 }
