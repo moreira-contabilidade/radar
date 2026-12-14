@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-13T19:49:44Z",
+  "gerado_em": "2026-12-14T10:50:16Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -228,6 +228,16 @@
       "fonte_nome": "Planalto (Lei nº 10.637/2002)"
     },
     {
+      "id": "2026-12-24-ponto-facultativo-estadual-pa",
+      "data": "2026-12-24",
+      "titulo": "Véspera de Natal – ponto facultativo estadual no Pará",
+      "tipo": "feriado",
+      "area": "dp",
+      "detalhe": "Ponto facultativo (dia inteiro, sem horário indicado no calendário oficial) nas repartições do Governo do Pará na véspera de Natal, conforme o Decreto estadual nº 5.122 (calendário de 2026, publicado no Diário Oficial do Estado nº 36.475, de 22/12/2025, e divulgado pela Seplad). Ponto facultativo NÃO é feriado: vale para as repartições do Governo do Pará. Para empresas privadas, a folga só é obrigatória se houver lei municipal ou convenção coletiva da categoria. Se a empresa abrir normalmente, o dia é de trabalho comum; se der folga por conta própria, pode combinar compensação de horas dentro das regras da convenção.",
+      "fonte_url": "https://www.seplad.pa.gov.br/2025/12/22/governo-do-para-divulga-datas-de-feriados-e-pontos-facultativos-para-2026/",
+      "fonte_nome": "Seplad-PA"
+    },
+    {
       "id": "2026-12-25-feriado-natal",
       "data": "2026-12-25",
       "titulo": "Natal (feriado nacional)",
@@ -291,6 +301,16 @@
       "detalhe": "Toda empresa contribuinte do ICMS (comércio e indústria), inclusive do Simples Nacional, conta e avalia os estoques existentes no fim do ano e registra no Livro Registro de Inventário. Faça a contagem física no último dia do ano.",
       "fonte_url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=92278",
       "fonte_nome": "Resolução CGSN nº 140/2018 (normas.receita.fazenda.gov.br)"
+    },
+    {
+      "id": "2026-12-31-ponto-facultativo-estadual-pa",
+      "data": "2026-12-31",
+      "titulo": "Véspera de Ano-Novo – ponto facultativo estadual no Pará",
+      "tipo": "feriado",
+      "area": "dp",
+      "detalhe": "Ponto facultativo (dia inteiro, sem horário indicado no calendário oficial) nas repartições do Governo do Pará na véspera de Ano-Novo, conforme o Decreto estadual nº 5.122 (calendário de 2026, publicado no Diário Oficial do Estado nº 36.475, de 22/12/2025, e divulgado pela Seplad). Ponto facultativo NÃO é feriado: vale para as repartições do Governo do Pará. Para empresas privadas, a folga só é obrigatória se houver lei municipal ou convenção coletiva da categoria. Se a empresa abrir normalmente, o dia é de trabalho comum; se der folga por conta própria, pode combinar compensação de horas dentro das regras da convenção.",
+      "fonte_url": "https://www.seplad.pa.gov.br/2025/12/22/governo-do-para-divulga-datas-de-feriados-e-pontos-facultativos-para-2026/",
+      "fonte_nome": "Seplad-PA"
     },
     {
       "data": "2027-01-01",
