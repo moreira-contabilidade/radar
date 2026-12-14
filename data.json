@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-14T10:50:16Z",
+  "gerado_em": "2026-12-14T19:51:47Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -4290,6 +4290,239 @@
       "card_quando": "A partir de 14 de dezembro de 2026",
       "card_acao": "Avise o fornecedor do sistema para continuar os testes no ambiente Piloto.",
       "fonte_card": "Receita Federal · notícias de 11/12/2026",
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-14-in-rfb-2355-puc-creditos-pis-cofins",
+      "setor": "fiscal",
+      "data": "2026-12-14",
+      "impacto": "medio",
+      "multa": false,
+      "titulo": "Sobrou crédito de PIS/Cofins em 31/12/2026? Ele poderá abater a CBS, mas só com o pedido PUC (IN RFB nº 2.355/2026)",
+      "orgao": "Receita Federal",
+      "resumo": "A Receita Federal publicou em 14/12/2026 a notícia da Instrução Normativa RFB nº 2.355, de 4 de dezembro de 2026, que cria o Pedido de Utilização de Créditos (PUC). Empresas que tiverem, em 31/12/2026, saldo de crédito de PIS e Cofins (do regime não cumulativo, usado no Lucro Real) poderão usar esse saldo para abater a CBS, o novo imposto federal que substitui o PIS e a Cofins a partir de 2027 (art. 378 da Lei Complementar nº 214/2025). Para isso é preciso enviar o PUC pelo PER/DCOMP, ligado aos créditos informados na EFD-Contribuições, inclusive a de dezembro de 2026. Depois de aprovado, o abatimento é automático no cálculo da CBS. Quem preferir pode continuar pedindo o ressarcimento desses créditos pelas regras válidas até 31/12/2026.",
+      "quem": "Empresas do Lucro Real (PIS/Cofins não cumulativo) que terão saldo de crédito em 31/12/2026.",
+      "acao": "Conferir o saldo de crédito de PIS/Cofins na EFD-Contribuições de dezembro/2026 e decidir entre o PUC (abater a CBS) ou o ressarcimento.",
+      "fonte_nome": "Receita Federal · notícia de 14/12/2026 (IN RFB nº 2.355/2026)",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+      "comunicado": "Prezado(a) cliente,\n\nEm 14/12/2026 a Receita Federal divulgou a Instrução Normativa nº 2.355, de 4 de dezembro de 2026. Ela explica o que fazer com o crédito de PIS e Cofins que sobrar na virada do ano, quando esses dois impostos começam a ser trocados pela CBS, o novo imposto federal. Isso interessa principalmente às empresas do Lucro Real, que acumulam crédito de PIS e Cofins nas compras.\n\n1) Sobrou crédito? Ele não se perde\nSe a empresa tiver saldo de crédito de PIS e Cofins em 31/12/2026, esse valor poderá ser usado para pagar menos CBS a partir de 2027.\nExemplo: uma loja do Lucro Real que termina 2026 com R$ 8.000 de crédito de PIS/Cofins pode usar esse valor para abater a CBS dos meses seguintes.\n\n2) Precisa pedir: o PUC\nO uso não é automático no começo. A empresa precisa enviar o Pedido de Utilização de Créditos (PUC) pelo programa PER/DCOMP da Receita. O valor pedido tem de bater com o crédito informado na EFD-Contribuições, inclusive a de dezembro de 2026.\n\n3) Aprovado o pedido, o abatimento é automático\nDepois que a Receita aprovar o PUC, o crédito entra sozinho no cálculo da CBS. Não é preciso fazer um pedido novo a cada mês.\n\n4) Ainda dá para pedir o dinheiro de volta\nOs créditos que hoje podem ser ressarcidos continuam podendo ser pedidos em ressarcimento, pelas regras válidas até 31/12/2026. Se a Receita negar o PUC, a empresa pode recorrer (manifestação de inconformidade).\n\nO que fazer agora\n• Se a sua empresa é do Lucro Real, separe as notas de compra de dezembro para fechar corretamente a EFD-Contribuições.\n• Vamos calcular o saldo de crédito em 31/12/2026 e indicar o melhor caminho: PUC ou ressarcimento.\n• Empresas do Simples Nacional e do Lucro Presumido não acumulam esse tipo de crédito e não precisam fazer nada.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. Crédito de PIS/Cofins pode abater a CBS",
+          "p": [
+            "Empresas que tiverem, em **31/12/2026**, saldo de crédito de PIS e Cofins do regime não cumulativo (Lucro Real) poderão usá-lo para pagar a **CBS** própria a partir de 2027.",
+            "Vale o saldo que sobrou de cada trimestre, no valor **efetivamente disponível**."
+          ],
+          "ex": "Empresa do Lucro Real termina 2026 com R$ 8.000 de crédito: depois de aprovado o PUC, esse valor reduz a CBS a pagar.",
+          "art": "IN RFB nº 2.355/2026; art. 378 da LC nº 214/2025"
+        },
+        {
+          "t": "2. O pedido: PUC pelo PER/DCOMP",
+          "p": [
+            "É obrigatório enviar o **Pedido de Utilização de Créditos (PUC)**, pelo programa PER/DCOMP.",
+            "O pedido fica ligado aos créditos informados na **EFD-Contribuições**, inclusive a de dezembro de 2026."
+          ],
+          "art": "IN RFB nº 2.355/2026"
+        },
+        {
+          "t": "3. Depois de aprovado, uso automático",
+          "p": [
+            "Com o PUC deferido, o crédito é usado **automaticamente** na apuração assistida da CBS, sem novo pedido a cada compensação.",
+            "O PUC não cria crédito novo nem reabre prazos que já venceram."
+          ],
+          "art": "IN RFB nº 2.355/2026"
+        },
+        {
+          "t": "4. Ressarcimento continua possível",
+          "p": [
+            "Os créditos que hoje podem ser ressarcidos continuam podendo ser objeto de **pedido de ressarcimento**, pelas regras válidas até 31/12/2026.",
+            "Se o PUC for negado, cabe **manifestação de inconformidade** (recurso)."
+          ],
+          "art": "IN RFB nº 2.355/2026"
+        },
+        {
+          "t": "5. Quando passa a valer",
+          "p": [
+            "Vale para o saldo existente em **31/12/2026**, usado contra a CBS a partir de **2027**. A notícia oficial não traz prazo final para enviar o PUC; o manual do PUC está no site da Receita."
+          ]
+        }
+      ],
+      "quadro": {
+        "titulo": "IN RFB nº 2.355/2026",
+        "sub": "Crédito de PIS/Cofins na CBS: o que muda",
+        "por_parte": 5,
+        "linhas": [
+          {
+            "tema": "Usar crédito na CBS",
+            "art": "IN 2.355",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Saldo de **31/12/2026** pode abater a CBS própria"
+          },
+          {
+            "tema": "Como pedir",
+            "art": "IN 2.355",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Envio do **PUC** pelo PER/DCOMP, ligado à EFD-Contribuições"
+          },
+          {
+            "tema": "Uso no dia a dia",
+            "art": "IN 2.355",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Após aprovado, abatimento **automático** no cálculo da CBS"
+          },
+          {
+            "tema": "Ressarcimento",
+            "art": "IN 2.355",
+            "antes": "Crédito podia ser pedido em **ressarcimento** (regra até 31/12/2026)",
+            "agora": "Pedido de ressarcimento **continua** possível para esses créditos"
+          },
+          {
+            "tema": "Pedido negado",
+            "art": "IN 2.355",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Cabe **manifestação de inconformidade** (recurso)"
+          }
+        ]
+      },
+      "card_tema": "Reforma Tributária",
+      "card_titulo": "Crédito de PIS/Cofins",
+      "card_destaque": "Pode abater a CBS em 2027",
+      "card_sub": "Quem tiver crédito de PIS/Cofins sobrando em **31/12/2026** poderá usá-lo para pagar menos CBS. Mas precisa enviar um pedido à Receita, o PUC, antes de começar a abater.",
+      "card_pontos": [
+        "Vale para empresas do Lucro Real",
+        "Pedido feito pelo PER/DCOMP da Receita",
+        "Depois de aprovado, o abatimento é automático",
+        "Ressarcimento continua sendo uma opção",
+        "Simples e Presumido não precisam fazer nada"
+      ],
+      "card_quando": "Saldo de 31/12/2026, usado a partir de 2027",
+      "card_acao": "Feche a EFD-Contribuições de dezembro e fale conosco sobre o PUC",
+      "fonte_card": "Receita Federal · IN RFB nº 2.355/2026",
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-14-ato-conjunto-12-documentos-fiscais",
+      "setor": "fiscal",
+      "data": "2026-12-14",
+      "impacto": "medio",
+      "multa": false,
+      "titulo": "Notas fiscais na Reforma: Receita e Comitê do IBS juntam num só ato as regras de 18 documentos (Ato Conjunto RFB/CGIBS nº 12/2026)",
+      "orgao": "Receita Federal e Comitê Gestor do IBS",
+      "resumo": "Em 14/12/2026 a Receita Federal divulgou o Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro de 2026, assinado com o Comitê Gestor do IBS (o novo imposto estadual e municipal que vai substituir o ICMS e o ISS). O ato junta e padroniza as regras de emissão de 18 documentos fiscais eletrônicos da Reforma, entre eles NF-e, NFC-e, NFS-e e CT-e: quando emitir, quem emite e como registrar cancelamentos, confirmações e ajustes. Ele não muda alíquotas, cálculo nem quem paga o imposto. Para nove tipos de documentos, os prazos nacionais padronizados só valem a partir de 1º/01/2028; 2027 fica para adaptação.",
+      "quem": "Todas as empresas que emitem nota fiscal (produto, consumidor ou serviço) e seus fornecedores de sistema.",
+      "acao": "Pedir ao fornecedor do emissor de notas que confira o Ato Conjunto nº 12 e ajuste cancelamentos e eventos até 2028.",
+      "fonte_nome": "Receita Federal · notícia de 14/12/2026 (Ato Conjunto RFB/CGIBS nº 12/2026)",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+      "comunicado": "Prezado(a) cliente,\n\nEm 14/12/2026 a Receita Federal e o Comitê Gestor do IBS divulgaram o Ato Conjunto nº 12, de 9 de dezembro de 2026. Ele reúne num só lugar as regras de emissão das notas fiscais eletrônicas na Reforma Tributária. O IBS é o novo imposto que vai substituir o ICMS (estadual) e o ISS (municipal). Para a empresa, o principal recado é: o imposto não muda com esse ato, mas o jeito de emitir, cancelar e corrigir notas vai ficar igual em todo o país.\n\n1) Uma regra só para 18 tipos de nota\nO ato organiza as regras de 18 documentos fiscais, como a nota de venda (NF-e), a nota do consumidor (NFC-e), a nota de serviço (NFS-e) e o conhecimento de transporte (CT-e). Para cada um, diz quando emitir, quem emite e como registrar os eventos.\n\n2) Cancelar, confirmar e corrigir: passos padronizados\nOs registros de cancelamento, confirmação e ajuste da nota passam a seguir o mesmo padrão nacional.\nExemplo: a loja que vende em Marabá e a oficina que presta serviço em Parauapebas vão seguir as mesmas regras de cancelamento, sem diferença entre estado e município.\n\n3) Imposto não muda\nO ato não altera alíquotas, cálculo nem quem paga o imposto. É uma regra de organização das notas.\n\n4) Tempo para se adaptar\nPara nove tipos de documentos, os prazos nacionais padronizados só começam a valer em 1º/01/2028. O ano de 2027 fica para ajustes.\n\nO que fazer agora\n• Avise o fornecedor do seu emissor de notas sobre o Ato Conjunto nº 12/2026.\n• Continue emitindo e cancelando notas como hoje; nada muda de imediato.\n• Fique atento aos avisos do sistema sobre novos prazos de cancelamento a partir de 2028.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. Regras de 18 documentos fiscais reunidas",
+          "p": [
+            "O ato consolida, detalha e padroniza as regras de emissão e uso de **18 documentos fiscais eletrônicos** da Reforma Tributária, entre eles NF-e, NFC-e, NFS-e e CT-e.",
+            "Para cada documento: quando emitir, quem emite, procedimentos e registros de eventos."
+          ],
+          "art": "Ato Conjunto RFB/CGIBS nº 12/2026"
+        },
+        {
+          "t": "2. Cancelamentos, confirmações e ajustes",
+          "p": [
+            "Os eventos de **cancelamento**, confirmação e ajuste passam a seguir padrão nacional.",
+            "Cada empresa só precisa observar as regras ligadas às suas atividades."
+          ],
+          "ex": "Uma loja que emite NFC-e só segue as regras da NFC-e; uma prestadora de serviço, as da NFS-e.",
+          "art": "Ato Conjunto RFB/CGIBS nº 12/2026"
+        },
+        {
+          "t": "3. O imposto não muda",
+          "p": [
+            "O ato **não altera** alíquotas, base de cálculo nem quem paga o imposto."
+          ],
+          "art": "Ato Conjunto RFB/CGIBS nº 12/2026"
+        },
+        {
+          "t": "4. Quando passa a valer",
+          "p": [
+            "Para **nove tipos** de documentos, os prazos nacionais padronizados só produzem efeitos a partir de **1º/01/2028**; 2027 fica para adaptação dos sistemas."
+          ]
+        }
+      ],
+      "card_tema": "Reforma Tributária",
+      "card_titulo": "Regras das notas fiscais",
+      "card_destaque": "18 documentos, regra única",
+      "card_sub": "Receita e Comitê do IBS juntaram num só ato as regras de emissão, cancelamento e correção de 18 notas fiscais eletrônicas. O imposto não muda; parte dos prazos só vale em **1º/01/2028**.",
+      "card_pontos": [
+        "Vale para NF-e, NFC-e, NFS-e, CT-e e outras",
+        "Padrão nacional para cancelar e corrigir notas",
+        "Alíquotas e cálculo continuam iguais",
+        "2027 fica para ajustar os sistemas"
+      ],
+      "card_quando": "Prazos padronizados de nove documentos a partir de 1º/01/2028",
+      "card_acao": "Avise o fornecedor do seu emissor de notas sobre o novo ato",
+      "fonte_card": "Receita Federal · Ato Conjunto RFB/CGIBS nº 12/2026",
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-14-cashback-desconto-cbs-contas",
+      "setor": "fiscal",
+      "data": "2026-12-14",
+      "impacto": "baixo",
+      "multa": false,
+      "titulo": "Cashback da CBS: famílias de baixa renda terão desconto direto na conta de luz, água, gás e telefone a partir de 2027",
+      "orgao": "Receita Federal / Ministério da Fazenda",
+      "resumo": "Em 14/12/2026 a Receita Federal divulgou comunicado (nota técnica) sobre o Cashback Desconto da CBS, o novo imposto federal que substitui o PIS e a Cofins, com base no art. 114 da Lei Complementar nº 214/2025 e nos arts. 494 e 495 do Decreto nº 12.955/2026. Nas faturas emitidas a partir de 1º/01/2027, as empresas de energia elétrica, água e esgoto, gás canalizado e telecomunicações vão dar desconto direto na conta das famílias com direito ao cashback, identificadas por consulta à Receita. O desconto é limitado a R$ 37,00 por documento fiscal, para cada serviço. A obrigação de calcular e aplicar o desconto é das prestadoras desses serviços, não do comércio em geral.",
+      "quem": "Concessionárias de energia, água e esgoto, gás canalizado e telecomunicações; famílias de baixa renda com direito ao cashback.",
+      "acao": "Nenhuma ação para comércio e serviços em geral; só informar funcionários e clientes que o desconto aparece na própria conta.",
+      "fonte_nome": "Ministério da Fazenda · notícia de 14/12/2026",
+      "fonte_url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+      "comunicado": "Prezado(a) cliente,\n\nEm 14/12/2026 a Receita Federal publicou orientações sobre o Cashback Desconto da CBS. A CBS é o novo imposto federal que substitui o PIS e a Cofins. O cashback é a devolução de parte desse imposto para famílias de baixa renda. Para a maioria das empresas que atendemos não há nenhuma obrigação nova; o aviso serve para entender o que vai aparecer nas contas a partir de 2027.\n\n1) Desconto direto na conta\nNas contas emitidas a partir de 1º/01/2027, as famílias com direito ao cashback terão desconto direto na fatura de luz, água e esgoto, gás canalizado e telefone/internet.\n\n2) Limite de R$ 37 por conta\nO desconto é limitado a R$ 37,00 por documento fiscal, para cada serviço.\nExemplo: numa conta de luz de R$ 180,00 com R$ 21,60 de CBS, uma família com direito ao desconto integral teria R$ 21,60 abatidos.\n\n3) Quem faz o cálculo é a concessionária\nQuem identifica a família e aplica o desconto é a empresa de energia, água, gás ou telefonia, consultando a base da Receita. Celular pré-pago fica de fora desse desconto e segue outra forma de devolução.\n\nO que fazer agora\n• Comércio e prestadores de serviço em geral: nenhuma ação necessária.\n• Se um funcionário perguntar, explique que o desconto vem na própria conta, se a família tiver direito.\n• Empresas de telecomunicações ou provedores de internet: fale conosco para avaliar se a regra se aplica.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. Desconto na fatura de serviços essenciais",
+          "p": [
+            "Nas faturas emitidas a partir de **1º/01/2027**, prestadores de **energia elétrica, água e esgoto, gás canalizado e telecomunicações** aplicam o Cashback Desconto da CBS às famílias com direito.",
+            "Telefonia móvel pré-paga e serviços fora dos códigos permitidos ficam de fora e seguem o Cashback Devolução."
+          ],
+          "art": "Comunicado RFB de 14/12/2026; art. 114, § 1º, da LC nº 214/2025; arts. 494 e 495 do Decreto nº 12.955/2026"
+        },
+        {
+          "t": "2. Limite de R$ 37 por conta",
+          "p": [
+            "O desconto tem limite de **R$ 37,00** por documento fiscal, para cada serviço essencial.",
+            "O valor é a CBS dos itens permitidos multiplicada pelo percentual informado pela Receita."
+          ],
+          "ex": "Conta de luz de R$ 180,00 com CBS de R$ 21,60 e percentual de 100%: desconto de R$ 21,60.",
+          "art": "Comunicado RFB, itens 6.2 e 8.1 e Anexo II"
+        },
+        {
+          "t": "3. Quem identifica as famílias",
+          "p": [
+            "As concessionárias consultam a base da Receita (API TabMestre/Integra), atualizada **a partir do dia 20** de cada mês."
+          ],
+          "art": "Comunicado RFB, itens 4.1 e 4.3"
+        },
+        {
+          "t": "4. Quando passa a valer",
+          "p": [
+            "Vale para faturas emitidas a partir de **1º/01/2027**, até a Receita publicar ato normativo definitivo."
+          ]
+        }
+      ],
+      "card_tema": "Reforma Tributária",
+      "card_titulo": "Cashback da CBS",
+      "card_destaque": "Desconto direto na conta",
+      "card_sub": "Famílias de baixa renda terão desconto da CBS direto na conta de luz, água, gás e telefone emitida a partir de 1º de janeiro de 2027. O limite é de **R$ 37,00** por conta, para cada serviço.",
+      "card_pontos": [
+        "Quem aplica o desconto é a concessionária",
+        "Vale para luz, água, esgoto, gás e telecom",
+        "Celular pré-pago segue outra forma de devolução",
+        "Comércio em geral não precisa fazer nada"
+      ],
+      "card_quando": "Faturas emitidas a partir de 1º/01/2027",
+      "card_acao": "Nenhuma ação para a sua empresa; só fique informado",
+      "fonte_card": "Receita Federal · Comunicado Cashback Desconto da CBS",
       "cliente": false,
       "aguardando": true
     }
