@@ -4525,6 +4525,473 @@
       "fonte_card": "Receita Federal · Comunicado Cashback Desconto da CBS",
       "cliente": false,
       "aguardando": true
+    },
+    {
+      "id": "2026-12-15-advogado-cnpj-tecnico-x-simples",
+      "setor": "fiscal",
+      "data": "2026-12-15",
+      "impacto": "alto",
+      "multa": false,
+      "cliente": false,
+      "aguardando": true,
+      "titulo": "Advogado em 2027: pessoa física com CNPJ técnico ou sociedade no Simples (Anexo IV)? Simulação com R$ 5 mil e R$ 10 mil por mês",
+      "orgao": "Receita Federal · Comitê Gestor do IBS",
+      "resumo": "A partir de 1º/01/2027, o advogado que atende pelo CPF e fatura acima do limite do nanoempreendedor (menos de R$ 55 mil por ano em 2027) passa a pagar CBS e IBS e precisa do chamado CNPJ técnico (art. 21 da LC nº 214/2025). A advocacia tem redução de 30% na CBS e no IBS (art. 127 da LC nº 214/2025). Simulação mensal: com R$ 5 mil, pessoa física paga R$ 795,81 (IR R$ 0, CBS/IBS R$ 367,50, ISS 5% R$ 250, INSS R$ 178,31) e a sociedade no Simples, Anexo IV, R$ 727,51 (DAS 4,5% R$ 225, INSS do sócio R$ 178,31, CPP de 20% sobre o pró-labore R$ 324,20). Com R$ 10 mil, pessoa física R$ 3.087,60 (IR R$ 1.674,29 pelo carnê-leão com desconto simplificado) contra R$ 952,51 no Simples. Premissas: CBS 10,4% e IBS 0,1% de 2027 com redução de 30% (7,35%), ISS de 5% sobre o faturamento, pró-labore e INSS sobre 1 salário mínimo de R$ 1.621 (valor de 2026), tabela do IR de 2026 e primeira faixa do Anexo IV. Em municípios que cobram ISS fixo do autônomo, a conta da pessoa física muda.",
+      "quem": "Advogados e outros profissionais de profissão regulamentada (Anexo IV ou com redução de 30%) que atendem pelo CPF.",
+      "acao": "Levantar o faturamento de 2026 pelo CPF dos advogados clientes e simular CNPJ técnico x sociedade unipessoal no Simples antes de janeiro.",
+      "fonte_nome": "Lei Complementar nº 214/2025 e Lei Complementar nº 123/2006 (simulação Moreira)",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "comunicado": "Prezado(a) cliente,\n\nSe você é advogado(a) e atende pelo CPF, 2027 traz uma conta nova. Com a Reforma Tributária, quem presta serviço pelo CPF e fatura mais que o limite do nanoempreendedor (menos de R$ 55 mil por ano em 2027) passa a pagar os novos impostos, CBS e IBS, e precisa de um cadastro chamado \"CNPJ técnico\". A advocacia tem desconto de 30% nesses impostos, mas, mesmo assim, para muitos advogados uma sociedade no Simples Nacional pode sair bem mais barata.\n\n1) Faturando R$ 5 mil por mês\n• Pessoa física com CNPJ técnico: Imposto de Renda R$ 0 (isento até R$ 5 mil), CBS e IBS R$ 367,50, ISS R$ 250,00 e INSS R$ 178,31. Total: R$ 795,81 por mês.\n• Sociedade no Simples (Anexo IV): DAS de 4,5% R$ 225,00, INSS do sócio R$ 178,31 e INSS da empresa (20% sobre o pró-labore, pago fora do DAS) R$ 324,20. Total: R$ 727,51 por mês.\nDiferença: R$ 68,30 por mês (cerca de 9% a menos no Simples).\n\n2) Faturando R$ 10 mil por mês\n• Pessoa física com CNPJ técnico: Imposto de Renda R$ 1.674,29, CBS e IBS R$ 735,00, ISS R$ 500,00 e INSS R$ 178,31. Total: R$ 3.087,60 por mês.\n• Sociedade no Simples (Anexo IV): DAS R$ 450,00, INSS do sócio R$ 178,31 e INSS da empresa R$ 324,20. Total: R$ 952,51 por mês.\nDiferença: R$ 2.135,09 por mês (cerca de 69% a menos no Simples).\n\n3) Por que a diferença cresce\nNa pessoa física, o Imposto de Renda sobe rápido acima de R$ 5 mil por mês (chega a 27,5%). Na sociedade do Simples, o lucro distribuído ao sócio é isento, e o imposto fica concentrado no DAS.\n\n4) Premissas da simulação\nCBS de 10,4% e IBS de 0,1% em 2027, com a redução de 30% da advocacia; ISS de 5% sobre o faturamento; pró-labore e INSS sobre 1 salário mínimo (R$ 1.621, valor de 2026); tabela do Imposto de Renda de 2026 com desconto simplificado; primeira faixa do Anexo IV. Se o seu município cobra ISS fixo do autônomo, ou se você tem despesas do escritório para lançar no livro-caixa, a conta muda.\n\nO que fazer agora\n• Some o que você recebeu pelo CPF em 2026.\n• Fale com a Moreira ainda em dezembro: fazemos a simulação com os seus números e, se compensar, abrimos a sociedade unipessoal de advocacia no Simples.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. O que muda em 2027 para o advogado pessoa física",
+          "p": [
+            "Quem presta serviço pelo CPF de forma habitual passa a ser cobrado da **CBS** e do **IBS** a partir de **1º/01/2027** e precisa se cadastrar no CNPJ (o \"CNPJ técnico\"), continuando pessoa física no Imposto de Renda.",
+            "Fica de fora só o **nanoempreendedor**: quem fatura menos de R$ 55 mil por ano em 2027 e não é MEI."
+          ],
+          "art": "LC nº 214/2025, arts. 21 e 26, IV"
+        },
+        {
+          "t": "2. Redução de 30% para a advocacia",
+          "p": [
+            "Os serviços de profissões regulamentadas, como a advocacia, têm **redução de 30%** na CBS e no IBS. Em 2027: CBS de 10,4% e IBS de 0,1%, com redução, dão **7,35%** sobre o faturamento."
+          ],
+          "art": "LC nº 214/2025, art. 127; PRS nº 76/2026"
+        },
+        {
+          "t": "3. Simulação: R$ 5 mil por mês",
+          "lista": [
+            "**Pessoa física (CNPJ técnico):** IR R$ 0 + CBS/IBS R$ 367,50 + ISS R$ 250,00 + INSS R$ 178,31 = **R$ 795,81**",
+            "**Simples (Anexo IV):** DAS R$ 225,00 + INSS do sócio R$ 178,31 + CPP R$ 324,20 = **R$ 727,51**",
+            "Economia no Simples: **R$ 68,30 por mês** (cerca de 9%)"
+          ]
+        },
+        {
+          "t": "4. Simulação: R$ 10 mil por mês",
+          "lista": [
+            "**Pessoa física (CNPJ técnico):** IR R$ 1.674,29 + CBS/IBS R$ 735,00 + ISS R$ 500,00 + INSS R$ 178,31 = **R$ 3.087,60**",
+            "**Simples (Anexo IV):** DAS R$ 450,00 + INSS do sócio R$ 178,31 + CPP R$ 324,20 = **R$ 952,51**",
+            "Economia no Simples: **R$ 2.135,09 por mês** (cerca de 69%)"
+          ]
+        },
+        {
+          "t": "5. Premissas e cuidados",
+          "lista": [
+            "IR da pessoa física pelo **carnê-leão** com desconto simplificado (R$ 607,20) e tabela de 2026 (isenção até R$ 5 mil)",
+            "INSS da pessoa física de **11%** sobre 1 salário mínimo (plano simplificado)",
+            "Simples: **Anexo IV**, 1ª faixa (4,5%), com a **CPP de 20%** sobre o pró-labore paga fora do DAS",
+            "Salário mínimo de **R$ 1.621** (2026); o de 2027 ainda será confirmado",
+            "**ISS fixo:** muitos municípios cobram do advogado autônomo um ISS anual fixo, o que reduz a conta da pessoa física",
+            "Despesas do escritório no **livro-caixa** também podem reduzir o IR da pessoa física"
+          ],
+          "art": "LC nº 123/2006, art. 18, § 5º-C; Lei nº 15.270/2025"
+        }
+      ],
+      "quadro": {
+        "titulo": "Advogado: CPF ou Simples?",
+        "sub": "Impostos por mês em 2027",
+        "por_parte": 6,
+        "col_tema": "Item",
+        "col_antes": "Pessoa física",
+        "col_agora": "Simples (Anexo IV)",
+        "linhas": [
+          {
+            "tema": "Fatura R$ 5 mil",
+            "antes": "Total **R$ 795,81** por mês",
+            "agora": "Total **R$ 727,51**: R$ 68 a menos (9%)"
+          },
+          {
+            "tema": "Fatura R$ 10 mil",
+            "antes": "Total **R$ 3.087,60** por mês",
+            "agora": "Total **R$ 952,51**: R$ 2.135 a menos (69%)"
+          },
+          {
+            "tema": "Imposto de Renda",
+            "antes": "Carnê-leão: **R$ 0** (5 mil) e **R$ 1.674,29** (10 mil)",
+            "agora": "Dentro do DAS; lucro distribuído **isento**"
+          },
+          {
+            "tema": "CBS e IBS",
+            "antes": "**7,35%** do faturamento (com redução de 30%)",
+            "agora": "Dentro do DAS de **4,5%**"
+          },
+          {
+            "tema": "ISS",
+            "antes": "**5%** (ou ISS fixo, se o município cobrar)",
+            "agora": "Dentro do DAS"
+          },
+          {
+            "tema": "INSS",
+            "antes": "**R$ 178,31** (11% do mínimo)",
+            "agora": "Sócio **R$ 178,31** + empresa **R$ 324,20** (20%)"
+          }
+        ]
+      },
+      "card_tema": "Reforma Tributária",
+      "card_titulo": "Advogado pelo CPF?",
+      "card_destaque": "O Simples pode sair 69% mais barato",
+      "card_sub": "Em 2027 o advogado que atende pelo CPF passa a pagar CBS e IBS. Na simulação com **R$ 10 mil por mês**, a pessoa física paga **R$ 3.087,60** e a sociedade no Simples, **R$ 952,51**.",
+      "card_pontos": [
+        "Com R$ 5 mil por mês, a diferença é pequena: **R$ 68,30**",
+        "Acima de R$ 5 mil, o IR da pessoa física pesa muito mais",
+        "A advocacia tem **30% de redução** na CBS e no IBS"
+      ],
+      "card_quando": "Vale a partir de 01/01/2027",
+      "card_acao": "Some o que recebeu pelo CPF em 2026 e peça a sua simulação à Moreira.",
+      "fonte_card": "LC 214/2025 e LC 123/2006 (simulação)"
+    },
+    {
+      "id": "2026-12-15-lc239-presumido-acrescimo-20",
+      "setor": "fiscal",
+      "data": "2026-12-15",
+      "impacto": "alto",
+      "multa": false,
+      "cliente": false,
+      "aguardando": true,
+      "titulo": "Lucro Presumido: LC nº 239/2026 dobra o acréscimo na presunção do IRPJ e da CSLL (de 10% para 20%) sobre a receita acima de R$ 5 milhões",
+      "orgao": "Congresso Nacional · Receita Federal",
+      "resumo": "A Lei Complementar nº 239/2026 (originada do PLP 299/2026, sancionada em 24/11/2026) elevou de 10% para 20% o acréscimo nos percentuais de presunção do IRPJ e da CSLL no Lucro Presumido criado pela LC nº 224/2025. O acréscimo continua valendo só sobre a parcela da receita bruta que passar de R$ 5 milhões por ano (R$ 1,25 milhão por trimestre). Serviços: 32% até o limite; acima dele, 35,2% em 2026 e 38,4% a partir de 2027. Comércio e indústria (IRPJ): 8% até o limite; acima, 8,8% em 2026 e 9,6% em 2027. Vigência: IRPJ a partir de 1º/01/2027; CSLL a partir de 1º/03/2027 (noventena). Exemplo de prestadora de serviço com R$ 1,75 milhão no trimestre: IRPJ de R$ 134.000 (regra antiga), R$ 138.000 (2026) e R$ 142.000 (2027).",
+      "quem": "Empresas do Lucro Presumido com receita bruta acima de R$ 5 milhões por ano (R$ 1,25 milhão por trimestre).",
+      "acao": "Recalcular IRPJ e CSLL de 2027 dos clientes do Presumido acima de R$ 5 milhões e comparar com o Lucro Real antes do primeiro pagamento do ano.",
+      "fonte_nome": "Lei Complementar nº 239/2026 (conferida em fontes especializadas: Contadores.cnt.br, Contábeis)",
+      "fonte_url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/lc-239-2026-no-lucro-presumido-acrescimo-de-20-a-partir-de-janeiro-no-irpj-e-de-marco-na-csll-no-meio-do-trimestre.html",
+      "comunicado": "Prezado(a) cliente,\n\nUma nova lei, a Lei Complementar nº 239/2026, aumentou de novo o imposto sobre o lucro das empresas do Lucro Presumido que faturam mais de R$ 5 milhões por ano. Em 2026, a base do IRPJ e da CSLL já tinha ficado 10% maior na parte do faturamento acima desse valor (LC nº 224/2025). A partir de 2027, esse acréscimo passa a ser de 20%.\n\n1) Quem é afetado\nSó quem fatura mais de R$ 5 milhões por ano (R$ 1,25 milhão por trimestre). E o aumento vale apenas sobre a parte que passar desse limite. Quem fatura até R$ 5 milhões não muda nada.\n\n2) Como fica o percentual\n• Serviços: 32% até o limite; acima dele, 35,2% em 2026 e 38,4% a partir de 2027.\n• Comércio e indústria (IRPJ): 8% até o limite; acima dele, 8,8% em 2026 e 9,6% a partir de 2027.\nAs alíquotas (IRPJ 15% + adicional de 10% e CSLL 9%) não mudaram: o que cresce é a base de cálculo.\n\n3) Exemplo: prestadora de serviço com R$ 1,75 milhão no trimestre\n• Regra antiga: base de R$ 560.000 e IRPJ de R$ 134.000.\n• 2026 (acréscimo de 10%): base de R$ 576.000 e IRPJ de R$ 138.000.\n• 2027 (acréscimo de 20%): base de R$ 592.000 e IRPJ de R$ 142.000.\nSomando a CSLL, o custo do trimestre sobe cerca de R$ 5.440 em relação a 2026.\n\n4) Quando começa\nIRPJ: a partir de 1º/01/2027. CSLL: a partir de 1º/03/2027 (por ser contribuição, precisa esperar 90 dias).\n\nO que fazer agora\n• Se a sua empresa fatura mais de R$ 5 milhões por ano, vamos refazer a conta de 2027 e comparar com o Lucro Real.\n• A escolha do regime vale para o ano todo e é feita no primeiro pagamento de 2027: por isso, a hora de decidir é agora.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. O acréscimo dobrou: de 10% para 20%",
+          "p": [
+            "A **LC nº 239/2026** aumentou o acréscimo nos percentuais de presunção do IRPJ e da CSLL criado pela LC nº 224/2025, de **10%** para **20%**.",
+            "As alíquotas não mudaram; cresce apenas a **base de cálculo**."
+          ],
+          "art": "LC nº 239/2026 (PLP nº 299/2026); LC nº 224/2025"
+        },
+        {
+          "t": "2. Só sobre a receita acima de R$ 5 milhões",
+          "p": [
+            "O acréscimo vale apenas sobre a parcela da receita bruta que passar de **R$ 5 milhões por ano**, ou **R$ 1,25 milhão por trimestre**."
+          ],
+          "lista": [
+            "Serviços: **32%** até o limite; acima, **35,2%** (2026) e **38,4%** (2027)",
+            "Comércio e indústria (IRPJ): **8%** até o limite; acima, **8,8%** (2026) e **9,6%** (2027)"
+          ]
+        },
+        {
+          "t": "3. Exemplo: R$ 1,75 milhão no trimestre (serviços)",
+          "lista": [
+            "**Regra antiga:** 32% × 1.750.000 = base de **R$ 560.000**; IRPJ 84.000 + adicional 50.000 = **R$ 134.000**",
+            "**2026:** 32% × 1.250.000 + 35,2% × 500.000 = **R$ 576.000**; IRPJ 86.400 + 51.600 = **R$ 138.000**",
+            "**2027:** 32% × 1.250.000 + 38,4% × 500.000 = **R$ 592.000**; IRPJ 88.800 + 53.200 = **R$ 142.000**",
+            "CSLL (9%): R$ 50.400 → R$ 51.840 → **R$ 53.280**"
+          ],
+          "ex": "Somando IRPJ e CSLL, a empresa do exemplo paga cerca de R$ 5.440 a mais por trimestre em 2027 do que em 2026."
+        },
+        {
+          "t": "4. Quando passa a valer",
+          "p": [
+            "IRPJ: a partir de **1º/01/2027**.",
+            "CSLL: a partir de **1º/03/2027** (noventena). No 1º trimestre de 2027, janeiro e fevereiro ainda seguem o acréscimo de 10% na CSLL."
+          ]
+        }
+      ],
+      "quadro": {
+        "titulo": "Presumido: 10% vira 20%",
+        "sub": "Serviços com R$ 1,75 milhão no trimestre",
+        "por_parte": 5,
+        "col_tema": "Item",
+        "col_antes": "2026 (LC nº 224)",
+        "col_agora": "2027 (LC nº 239)",
+        "linhas": [
+          {
+            "tema": "Acréscimo",
+            "antes": "**10%** na presunção",
+            "agora": "**20%** na presunção"
+          },
+          {
+            "tema": "Presunção acima do limite",
+            "antes": "Serviços **35,2%**; comércio **8,8%**",
+            "agora": "Serviços **38,4%**; comércio **9,6%**"
+          },
+          {
+            "tema": "Base do trimestre",
+            "antes": "**R$ 576.000**",
+            "agora": "**R$ 592.000**"
+          },
+          {
+            "tema": "IRPJ + adicional",
+            "antes": "**R$ 138.000**",
+            "agora": "**R$ 142.000**"
+          },
+          {
+            "tema": "CSLL (9%)",
+            "antes": "**R$ 51.840**",
+            "agora": "**R$ 53.280** (a partir de março)"
+          }
+        ]
+      },
+      "card_tema": "IRPJ e CSLL",
+      "card_titulo": "Lucro Presumido:",
+      "card_destaque": "o acréscimo sobe para 20%",
+      "card_sub": "A **LC nº 239/2026** dobrou o aumento na base do IRPJ e da CSLL. Na parte do faturamento acima de **R$ 5 milhões por ano**, serviços passam de 35,2% para **38,4%** de presunção.",
+      "card_pontos": [
+        "Quem fatura até **R$ 5 milhões** por ano não é afetado",
+        "IRPJ muda em janeiro; CSLL só em **março de 2027**",
+        "Exemplo: IRPJ do trimestre sobe de R$ 138 mil para **R$ 142 mil**"
+      ],
+      "card_quando": "IRPJ desde 01/01/2027 · CSLL desde 01/03/2027",
+      "card_acao": "Fatura mais de R$ 5 milhões? Vamos comparar Presumido e Real antes do 1º pagamento de 2027.",
+      "fonte_card": "Lei Complementar nº 239/2026"
+    },
+    {
+      "id": "2026-12-15-lucro-real-x-presumido-2027",
+      "setor": "fiscal",
+      "data": "2026-12-15",
+      "impacto": "medio",
+      "multa": false,
+      "cliente": false,
+      "aguardando": true,
+      "titulo": "Lucro Real ou Presumido em 2027? Mesmo negócio, bases diferentes: exemplo com IRPJ e CSLL e o que muda com o fim do PIS e da Cofins",
+      "orgao": "Receita Federal",
+      "resumo": "Exemplo de prestadora de serviço com receita de R$ 1,5 milhão no trimestre e lucro de R$ 600 mil (margem de 40%). Lucro Real: base de R$ 600 mil, IRPJ R$ 144 mil e CSLL R$ 54 mil, total de R$ 198 mil. Lucro Presumido em 2026: base de R$ 488 mil (32% × 1,25 milhão + 35,2% × 250 mil), IRPJ R$ 116 mil e CSLL R$ 43,92 mil, total de R$ 159,92 mil (R$ 38,08 mil a menos). Em 2027, com o acréscimo de 20% da LC nº 239/2026, a base presumida vai a R$ 496 mil e o total a R$ 162,64 mil (R$ 35,36 mil a menos que o Real). Regra prática para serviços: se o lucro de verdade ficar abaixo de cerca de 32% a 33% do faturamento, o Real tende a pagar menos IRPJ e CSLL. Em 2027 o PIS e a Cofins acabam e a CBS é a mesma nos dois regimes, então a escolha passa a depender sobretudo do IRPJ e da CSLL.",
+      "quem": "Empresas do Lucro Presumido ou do Lucro Real, especialmente prestadoras de serviço.",
+      "acao": "Fazer a comparação Real x Presumido de 2027 de cada cliente com a margem real dele, antes do primeiro pagamento do ano.",
+      "fonte_nome": "Lei nº 9.249/1995, Lei nº 9.430/1996, LC nº 224/2025 e LC nº 239/2026 (simulação Moreira)",
+      "fonte_url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/lc-239-2026-no-lucro-presumido-acrescimo-de-20-a-partir-de-janeiro-no-irpj-e-de-marco-na-csll-no-meio-do-trimestre.html",
+      "comunicado": "Prezado(a) cliente,\n\nTodo fim de ano surge a mesma pergunta: Lucro Real ou Lucro Presumido? A resposta depende de quanto a sua empresa lucra de verdade. Veja um exemplo simples, só com o IRPJ e a CSLL (os impostos sobre o lucro).\n\n1) O exemplo\nUma prestadora de serviço fatura R$ 500 mil por mês (R$ 1,5 milhão no trimestre) e gasta R$ 300 mil por mês. O lucro do trimestre é de R$ 600 mil, uma margem de 40%.\n\n2) No Lucro Real\nO imposto é calculado sobre o lucro de verdade: R$ 600 mil. IRPJ de R$ 144 mil e CSLL de R$ 54 mil. Total: R$ 198 mil no trimestre.\n\n3) No Lucro Presumido\nO imposto é calculado sobre um lucro \"presumido\" pela lei, um percentual do faturamento: 32% até R$ 1,25 milhão no trimestre e um pouco mais acima disso.\n• Em 2026: base de R$ 488 mil; IRPJ de R$ 116 mil e CSLL de R$ 43,92 mil. Total: R$ 159,92 mil (R$ 38,08 mil a menos que o Real).\n• Em 2027 (a nova lei aumentou o percentual acima do limite): base de R$ 496 mil; total de R$ 162,64 mil (R$ 35,36 mil a menos que o Real).\n\n4) A regra prática\nPara serviços, se o seu lucro de verdade for maior que cerca de 32% a 33% do faturamento, o Presumido costuma pagar menos IRPJ e CSLL. Se o lucro for menor, ou se a empresa tiver prejuízo, o Real tende a ser melhor.\n\n5) O que muda em 2027\nO PIS e a Cofins acabam e entra a CBS, que é igual para as empresas do Real e do Presumido. Ou seja, aquela vantagem do PIS/Cofins menor no Presumido deixa de existir, e a decisão passa a depender quase só do IRPJ e da CSLL.\n\nO que fazer agora\n• A escolha do regime vale para o ano inteiro e é feita no primeiro pagamento de 2027.\n• Fale com a Moreira: fazemos a comparação com os números reais da sua empresa, incluindo folha, despesas e créditos.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. Os números do exemplo (em R$ mil)",
+          "lista": [
+            "Receita de **500** por mês (**1.500** no trimestre)",
+            "Custos e despesas de **300** por mês",
+            "Lucro antes dos tributos: **600** no trimestre (margem de **40%**)"
+          ]
+        },
+        {
+          "t": "2. Lucro Real",
+          "lista": [
+            "Base: **600**",
+            "IRPJ: 15% × 600 + 10% × (600 − 60) = **144,00**",
+            "CSLL: 9% × 600 = **54,00**",
+            "Total: **198,00**"
+          ]
+        },
+        {
+          "t": "3. Lucro Presumido em 2026",
+          "lista": [
+            "Base: 32% × 1.250 + 35,2% × 250 = **488**",
+            "IRPJ: 15% × 488 + 10% × (488 − 60) = **116,00**",
+            "CSLL: 9% × 488 = **43,92**",
+            "Total: **159,92**: R$ 38,08 mil a menos que o Real"
+          ],
+          "art": "LC nº 224/2025"
+        },
+        {
+          "t": "4. Lucro Presumido em 2027",
+          "lista": [
+            "Base: 32% × 1.250 + **38,4%** × 250 = **496**",
+            "IRPJ: 15% × 496 + 10% × (496 − 60) = **118,00**",
+            "CSLL: 9% × 496 = **44,64** (acréscimo de 20% na CSLL a partir de março)",
+            "Total: **162,64**: R$ 35,36 mil a menos que o Real"
+          ],
+          "art": "LC nº 239/2026"
+        },
+        {
+          "t": "5. Ponto de equilíbrio",
+          "p": [
+            "Os dois regimes usam as mesmas alíquotas; muda só a base. Então o Real paga menos quando o **lucro de verdade** é menor que o **lucro presumido**. Em serviços, isso acontece com margem abaixo de cerca de **32% a 33%** do faturamento (no exemplo de 2027, 496 ÷ 1.500 = 33,1%)."
+          ],
+          "ex": "Com o mesmo faturamento e lucro de R$ 400 mil no trimestre, o Real pagaria R$ 130 mil de IRPJ e CSLL, contra R$ 162,64 mil no Presumido."
+        },
+        {
+          "t": "6. Fim do PIS e da Cofins em 2027",
+          "p": [
+            "A partir de **2027**, o PIS e a Cofins são substituídos pela **CBS**, com as mesmas regras para empresas do Real e do Presumido. A diferença entre os regimes fica concentrada no **IRPJ** e na **CSLL**."
+          ]
+        }
+      ],
+      "quadro": {
+        "titulo": "Lucro Real ou Presumido?",
+        "sub": "Serviços · R$ mil por trimestre · IRPJ e CSLL",
+        "por_parte": 5,
+        "col_tema": "Item",
+        "col_antes": "Lucro Real",
+        "col_agora": "Lucro Presumido",
+        "linhas": [
+          {
+            "tema": "Base de cálculo",
+            "antes": "Lucro de verdade: **600**",
+            "agora": "**488** (2026) e **496** (2027)"
+          },
+          {
+            "tema": "IRPJ (15% + 10%)",
+            "antes": "**144,00**",
+            "agora": "**116,00** (2026) e **118,00** (2027)"
+          },
+          {
+            "tema": "CSLL (9%)",
+            "antes": "**54,00**",
+            "agora": "**43,92** (2026) e **44,64** (2027)"
+          },
+          {
+            "tema": "Total",
+            "antes": "**198,00**",
+            "agora": "**159,92** (2026) e **162,64** (2027)"
+          },
+          {
+            "tema": "Quando compensa",
+            "antes": "Margem abaixo de **~33%** ou prejuízo",
+            "agora": "Margem acima de **~33%**"
+          }
+        ]
+      },
+      "card_tema": "Planejamento 2027",
+      "card_titulo": "Lucro Real ou Presumido?",
+      "card_destaque": "Depende da sua margem",
+      "card_sub": "Mesmo negócio, bases diferentes. Com faturamento de R$ 1,5 milhão e lucro de R$ 600 mil no trimestre, o Presumido paga **R$ 35 mil a menos** de IRPJ e CSLL em 2027.",
+      "card_pontos": [
+        "Serviços: margem acima de **~33%** favorece o Presumido",
+        "Margem menor ou prejuízo: o **Real** tende a ganhar",
+        "Em 2027 o PIS e a Cofins acabam: a **CBS** é igual nos dois"
+      ],
+      "card_quando": "Escolha feita no 1º pagamento de 2027",
+      "card_acao": "Vamos comparar os dois regimes com os números reais da sua empresa.",
+      "fonte_card": "LC 224/2025 e LC 239/2026 (simulação)"
+    },
+    {
+      "id": "2026-12-15-ato-conjunto-12-prazos-cancelamento",
+      "setor": "fiscal",
+      "data": "2026-12-15",
+      "impacto": "medio",
+      "multa": true,
+      "cliente": false,
+      "aguardando": true,
+      "titulo": "Prazos de cancelamento das notas fiscais na Reforma: o que vale em 2028 e o que já vale (Ato Conjunto RFB/CGIBS nº 12/2026)",
+      "orgao": "Receita Federal e Comitê Gestor do IBS",
+      "resumo": "O Ato Conjunto RFB/CGIBS nº 12, de 9/12/2026, publicado em 14/12/2026, fixa prazos nacionais para cancelar os documentos fiscais eletrônicos. Para nove documentos, os prazos só produzem efeitos a partir de 1º/01/2028 (art. 208): NF-e 24 horas; NFC-e 30 minutos; NFS-e até o 5º dia do mês seguinte; CT-e e CT-e OS 168 horas; BP-e até o embarque; MDF-e 24 horas; NF3e e NFCom até o 5º dia do mês seguinte. Até lá, continuam os prazos atuais. Já valem desde a publicação: GTV-e 45 dias (antes da autorização do CT-e OS), DC-e 24 horas (15 dias por plataforma digital ou Correios), NFS-e Via, NFGas, NFAg e NF-e ABI até o 5º dia do mês seguinte. DUIMP, DIR e DeRE não têm prazo fixo. Nenhum documento pode ser cancelado, substituído ou complementado depois que o crédito for inscrito em dívida ativa (art. 204).",
+      "quem": "Todas as empresas que emitem nota fiscal e seus fornecedores de sistema.",
+      "acao": "Orientar os clientes a corrigir notas erradas dentro do prazo e pedir ao fornecedor do emissor que prepare os novos prazos para 2028.",
+      "fonte_nome": "Ato Conjunto RFB/CGIBS nº 12/2026 (CGIBS)",
+      "fonte_url": "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf",
+      "comunicado": "Prezado(a) cliente,\n\nA Receita Federal e o Comitê Gestor do IBS publicaram, em 14/12/2026, o Ato Conjunto nº 12, que define em todo o país o prazo para cancelar cada tipo de nota fiscal eletrônica. Para as notas mais usadas, os novos prazos só começam em 1º de janeiro de 2028. Até lá, continuam os prazos de hoje.\n\n1) A partir de 1º/01/2028\n• NF-e (nota de venda): 24 horas depois da autorização.\n• NFC-e (nota do consumidor): 30 minutos.\n• NFS-e (nota de serviço): até o 5º dia do mês seguinte ao da emissão.\n• CT-e e CT-e OS (transporte): 168 horas (7 dias).\n• BP-e (passagem): até o embarque.\n• MDF-e (manifesto de carga): 24 horas.\n• NF3e (energia) e NFCom (comunicação): até o 5º dia do mês seguinte.\nEm todos os casos, só pode cancelar se a venda, o serviço ou o transporte não aconteceu.\nExemplo: uma loja que emitiu NFC-e com erro e o cliente desistiu da compra terá só 30 minutos para cancelar.\n\n2) O que já vale desde 14/12/2026\nGTV-e (transporte de valores): 45 dias, antes do CT-e OS. DC-e (declaração de conteúdo): 24 horas, ou 15 dias se emitida por plataforma digital ou pelos Correios. NFS-e Via, NFGas, NFAg e NF-e ABI (imóveis): até o 5º dia do mês seguinte.\n\n3) Passou do prazo?\nDepois do prazo, não dá mais para cancelar: é preciso corrigir com outro documento (nota de ajuste, substituta ou devolução, conforme o caso). E nenhuma nota pode ser cancelada depois que o débito for para a dívida ativa.\n\nO que fazer agora\n• Confira a nota antes de emitir e, se errar, cancele logo.\n• Peça ao fornecedor do seu sistema de notas que se prepare para os novos prazos de 2028.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. Nove documentos: prazos a partir de 1º/01/2028",
+          "lista": [
+            "**NF-e:** 24 horas da autorização, se não houve a operação nem vinculação a duplicata escritural (art. 12, I, a)",
+            "**NFC-e:** 30 minutos, se não houve a operação (art. 21, I)",
+            "**NFS-e:** até o 5º dia do mês seguinte, se não houve o serviço (art. 39, I)",
+            "**CT-e e CT-e OS:** 168 horas, se o transporte não começou (arts. 61 e 69)",
+            "**BP-e:** até o embarque (art. 76)",
+            "**MDF-e:** 24 horas, se o transporte não começou (art. 82)",
+            "**NF3e e NFCom:** até o 5º dia do mês seguinte (arts. 91 e 103)"
+          ],
+          "art": "Ato Conjunto RFB/CGIBS nº 12/2026, art. 208, I a IX"
+        },
+        {
+          "t": "2. Já valem desde 14/12/2026",
+          "lista": [
+            "**GTV-e:** 45 dias, desde que o CT-e OS ainda não tenha sido autorizado (art. 87)",
+            "**DC-e:** 24 horas; 15 dias se emitida por plataforma digital ou pelos Correios (art. 118)",
+            "**NFS-e Via, NFGas, NFAg e NF-e ABI:** até o 5º dia do mês seguinte (arts. 112, 124, 158 e 197)",
+            "**DUIMP, DIR e DeRE:** sem prazo fixo; cancelamento pela autoridade aduaneira ou por pedido do emitente (arts. 134, 148 e 177)"
+          ]
+        },
+        {
+          "t": "3. Até 2027: valem os prazos atuais",
+          "p": [
+            "Para os nove documentos da lista, o novo prazo nacional só produz efeitos em **1º/01/2028**. Até lá, seguem os prazos de hoje (regras de cada estado e da NFS-e)."
+          ]
+        },
+        {
+          "t": "4. Dívida ativa trava o cancelamento",
+          "p": [
+            "Nenhum documento fiscal pode ser **cancelado, substituído ou complementado** depois que o crédito tributário nele registrado for inscrito em **dívida ativa**."
+          ],
+          "art": "Ato Conjunto RFB/CGIBS nº 12/2026, art. 204"
+        }
+      ],
+      "quadro": {
+        "titulo": "Prazo para cancelar nota",
+        "sub": "Ato Conjunto RFB/CGIBS nº 12/2026",
+        "por_parte": 5,
+        "col_tema": "Documento",
+        "col_antes": "Prazo para cancelar",
+        "col_agora": "Desde quando",
+        "linhas": [
+          {
+            "tema": "NF-e",
+            "art": "art. 12, I, a",
+            "antes": "**24 horas**, se não houve a operação nem vinculação a duplicata escritural",
+            "agora": "A partir de **1º/01/2028**"
+          },
+          {
+            "tema": "NFC-e",
+            "art": "art. 21, I",
+            "antes": "**30 minutos**, se não houve a operação",
+            "agora": "A partir de **1º/01/2028**"
+          },
+          {
+            "tema": "NFS-e",
+            "art": "art. 39, I",
+            "antes": "Até o **5º dia do mês seguinte**, se não houve o serviço",
+            "agora": "A partir de **1º/01/2028**"
+          },
+          {
+            "tema": "CT-e e CT-e OS",
+            "art": "arts. 61 e 69",
+            "antes": "**168 horas**, se o transporte não começou",
+            "agora": "A partir de **1º/01/2028**"
+          },
+          {
+            "tema": "BP-e",
+            "art": "art. 76, I, a",
+            "antes": "Até o **embarque**",
+            "agora": "A partir de **1º/01/2028**"
+          },
+          {
+            "tema": "MDF-e",
+            "art": "art. 82, I, a",
+            "antes": "**24 horas**, se o transporte não começou",
+            "agora": "A partir de **1º/01/2028**"
+          },
+          {
+            "tema": "NF3e e NFCom",
+            "art": "arts. 91 e 103",
+            "antes": "Até o **5º dia do mês seguinte**",
+            "agora": "A partir de **1º/01/2028**"
+          },
+          {
+            "tema": "GTV-e",
+            "art": "art. 87, I",
+            "antes": "**45 dias**, antes do CT-e OS ser autorizado",
+            "agora": "**Já vale** (14/12/2026)"
+          },
+          {
+            "tema": "DC-e",
+            "art": "art. 118",
+            "antes": "**24 horas** (15 dias se emitida por plataforma digital ou Correios)",
+            "agora": "**Já vale** (14/12/2026)"
+          },
+          {
+            "tema": "NFS-e Via, NFGas, NFAg, NF-e ABI",
+            "art": "arts. 112 a 197",
+            "antes": "Até o **5º dia do mês seguinte**",
+            "agora": "**Já vale** (14/12/2026)"
+          }
+        ]
+      },
+      "card_tema": "Notas fiscais",
+      "card_titulo": "Cancelar nota fiscal:",
+      "card_destaque": "novos prazos nacionais",
+      "card_sub": "O Ato Conjunto nº 12/2026 fixa o prazo de cancelamento de cada nota eletrônica. Para as mais usadas, os novos prazos começam em **1º/01/2028**; até lá, continuam os de hoje.",
+      "card_pontos": [
+        "NF-e e MDF-e: **24 horas**; NFC-e: **30 minutos**",
+        "NFS-e: até o **5º dia do mês seguinte**",
+        "CT-e: **168 horas**; BP-e: até o embarque"
+      ],
+      "card_quando": "A partir de 01/01/2028 (9 documentos)",
+      "card_acao": "Errou a nota? Cancele logo e avise o fornecedor do seu sistema sobre os novos prazos.",
+      "fonte_card": "Ato Conjunto RFB/CGIBS nº 12/2026"
     }
   ]
 }
