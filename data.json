@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-15T10:49:28Z",
+  "gerado_em": "2026-12-15T19:52:15Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -1794,7 +1794,7 @@
       "impacto": "alto",
       "titulo": "Portaria MTE nº 2.041/2026: novo divisor do salário-hora, folgas, hora extra e banco de horas na escala 5x2",
       "orgao": "Ministério do Trabalho e Emprego · DOU de 23/11/2026",
-      "resumo": "A portaria detalha a nova jornada: divisor do salário-hora 210 (42h) a partir de 16/12/2026 e 200 (40h) a partir de 16/12/2027; dois repousos de 24h por semana; no comércio, folga no domingo ao menos uma vez a cada três semanas; horistas com acréscimo de 16,667% para pagar os dois repousos; banco de horas acumulado até 15/12/2026 compensado ou pago conforme o acordo.",
+      "resumo": "Atualizado em 15/12/2026: a Portaria MTE nº 2.184/2026 mudou o descanso semanal do trabalhador avulso (acréscimo de 19,05% de 16/12/2026 a 15/12/2027 e de 20% a partir de 16/12/2027, no lugar de um sexto) e retirou a menção a quem ganha por comissão das regras especiais de cálculo (arts. 10, § 4º, e 11). A portaria detalha a nova jornada: divisor do salário-hora 210 (42h) a partir de 16/12/2026 e 200 (40h) a partir de 16/12/2027; dois repousos de 24h por semana; no comércio, folga no domingo ao menos uma vez a cada três semanas; horistas com acréscimo de 16,667% para pagar os dois repousos; banco de horas acumulado até 15/12/2026 compensado ou pago conforme o acordo.",
       "quem": "Empregadores e departamentos pessoais",
       "acao": "Atualizar o divisor na folha a partir de 16/12/2026 e revisar banco de horas, horistas e escalas de domingo.",
       "fonte_nome": "Ministério do Trabalho e Emprego (gov.br)",
@@ -3030,7 +3030,7 @@
       "multa": true,
       "titulo": "Fim da 6x1 em regimes especiais: motoristas de longa distância, mineração em local remoto e telemarketing ganham regras próprias (Portaria MTE nº 2.141/2026)",
       "orgao": "Ministério do Trabalho e Emprego · DOU (edição extra) de 03/12/2026",
-      "resumo": "A Portaria MTE nº 2.141/2026, publicada no Diário Oficial da União de 03/12/2026, completa as regras do fim da escala 6x1 (Decreto nº 13.173/2026 e Portaria MTE nº 2.041/2026) para quem trabalha em regimes especiais. Para quem fica mais de sete dias seguidos longe da base ou de casa (motoristas de cargas ou passageiros em viagens de longa distância, trabalhadores da mineração em locais remotos com alojamento dado pela empresa, petroleiros, aquaviários embarcados e aeronautas), a convenção ou o acordo coletivo pode juntar as folgas e concedê-las logo após a volta, com média de dois dias de folga a cada sete. No telemarketing, a convenção ou acordo pode adotar jornada de até 7h12 por dia e 36 horas por semana de 16/12/2026 a 15/12/2027, e até 6h48 e 34 horas de 16/12/2027 a 15/12/2028, sempre com duas folgas semanais. As folgas devidas, concedidas e pendentes precisam ficar registradas para a fiscalização do trabalho.",
+      "resumo": "Atualizado em 15/12/2026: a Portaria MTE nº 2.184/2026 estendeu a compensação de folgas, por convenção ou acordo coletivo, a outras categorias quando não for possível dar as duas folgas na mesma semana (prazo de 180 dias da entrada em vigor da EC nº 141 para negociar) e a qualquer trabalhador alojado, para um dos dois repousos semanais. A Portaria MTE nº 2.141/2026, publicada no Diário Oficial da União de 03/12/2026, completa as regras do fim da escala 6x1 (Decreto nº 13.173/2026 e Portaria MTE nº 2.041/2026) para quem trabalha em regimes especiais. Para quem fica mais de sete dias seguidos longe da base ou de casa (motoristas de cargas ou passageiros em viagens de longa distância, trabalhadores da mineração em locais remotos com alojamento dado pela empresa, petroleiros, aquaviários embarcados e aeronautas), a convenção ou o acordo coletivo pode juntar as folgas e concedê-las logo após a volta, com média de dois dias de folga a cada sete. No telemarketing, a convenção ou acordo pode adotar jornada de até 7h12 por dia e 36 horas por semana de 16/12/2026 a 15/12/2027, e até 6h48 e 34 horas de 16/12/2027 a 15/12/2028, sempre com duas folgas semanais. As folgas devidas, concedidas e pendentes precisam ficar registradas para a fiscalização do trabalho.",
       "quem": "Empresas com motoristas de viagem longa, mineração em local remoto com alojamento, telemarketing/teleatendimento e demais categorias com lei própria",
       "acao": "Verificar se a convenção ou acordo coletivo da categoria já trata das folgas por ciclo e manter o registro das folgas devidas, concedidas e pendentes.",
       "fonte_nome": "Ministério do Trabalho e Emprego (gov.br)",
@@ -4523,6 +4523,127 @@
       "card_quando": "Faturas emitidas a partir de 1º/01/2027",
       "card_acao": "Nenhuma ação para a sua empresa; só fique informado",
       "fonte_card": "Receita Federal · Comunicado Cashback Desconto da CBS",
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-11-portaria-mte-2184-folgas",
+      "setor": "dp",
+      "data": "2026-12-11",
+      "impacto": "medio",
+      "multa": true,
+      "titulo": "Fim da 6x1: Portaria MTE nº 2.184/2026 deixa outras categorias juntarem folgas por acordo coletivo e muda o descanso pago ao avulso",
+      "orgao": "Ministério do Trabalho e Emprego (MTE)",
+      "resumo": "A Portaria MTE nº 2.184, de 10/12/2026, divulgada pelo MTE em 11/12/2026, ajusta as Portarias nº 2.041 e nº 2.141, que regulam o fim da escala 6x1. Empresas de qualquer categoria que, por motivo técnico ou operacional, não consigam dar transitoriamente as duas folgas na mesma semana podem adotar a compensação de folgas por convenção ou acordo coletivo, com prazo de 180 dias contado da entrada em vigor da Emenda Constitucional nº 141 para negociar. Quem fica alojado fora de casa ou da base pode ter um dos dois repousos semanais compensado, mesmo sem ser de regime especial, também só com acordo ou convenção. O descanso semanal do trabalhador avulso passa a ser pago com acréscimo de 19,05% sobre o que ele recebe por engajamento de 16/12/2026 a 15/12/2027 e de 20% a partir de 16/12/2027 (antes era um sexto), e a portaria deixou de citar quem ganha por comissão nas regras especiais de cálculo.",
+      "quem": "Empresas com empregados que não conseguem tirar as duas folgas na mesma semana (obras, atividades em locais distantes, operações contínuas), empresas que mantêm funcionários alojados, quem contrata trabalhador avulso e empresas com vendedores comissionados.",
+      "acao": "Verificar com o sindicato se a convenção ou o acordo coletivo vai prever a compensação de folgas; não juntar folgas sem esse documento; recalcular o descanso semanal dos avulsos a partir de 16/12/2026 e revisar com a contabilidade o cálculo do descanso dos comissionados.",
+      "fonte_nome": "MTE — Portaria do MTE estende a mais categorias a compensação de folgas (11/12/2026); texto compilado da Portaria MTE nº 2.041/2026",
+      "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/portaria-do-mte-estende-a-mais-categorias-a-compensacao-de-folgas",
+      "comunicado": "Prezado(a) cliente,\n\nNo dia 11/12/2026 o Ministério do Trabalho divulgou a Portaria MTE nº 2.184, de 10/12/2026. Ela ajusta as regras do fim da escala 6x1, que começa a valer em 16/12/2026. Na prática, abre uma saída para empresas que não conseguem dar as duas folgas na mesma semana, mas só com acordo do sindicato. Também muda o valor do descanso pago ao trabalhador avulso.\n\n1) Não dá para dar as duas folgas na mesma semana? Só com acordo coletivo\nAgora empresas de qualquer ramo podem juntar folgas e compensar depois, quando o tipo de trabalho impedir, por um período, as duas folgas na mesma semana. Isso só vale se estiver escrito na convenção coletiva (acordo do sindicato da categoria) ou num acordo coletivo da empresa com o sindicato. Empresas e sindicatos têm 180 dias, contados da entrada em vigor da Emenda Constitucional nº 141, para negociar isso.\nExemplo: uma construtora com obra em área rural que só consegue liberar a equipe a cada 10 dias precisa que a convenção da construção preveja essa compensação. Sem ela, vale a regra normal de duas folgas por semana.\n\n2) Funcionário alojado longe de casa\nQuem fica alojado fora da base ou de casa, mesmo sem ser motorista de viagem longa, mineração remota ou outro regime especial, pode ter UM dos dois descansos semanais compensado depois, também só com acordo ou convenção coletiva. O outro descanso continua sendo dado na semana.\nExemplo: uma empresa de manutenção que deixa a equipe 15 dias num alojamento em Parauapebas pode, com acordo coletivo, guardar uma das folgas semanais para depois do retorno.\n\n3) Trabalhador avulso: descanso semanal pago com acréscimo maior\nO descanso semanal do avulso (aquele contratado por sindicato ou órgão gestor, como na movimentação de cargas) era pago com um acréscimo de um sexto sobre o que ele recebia. Agora o acréscimo é de 19,05% de 16/12/2026 a 15/12/2027 e de 20% a partir de 16/12/2027.\nExemplo: um avulso que recebeu R$ 1.000,00 num engajamento terá mais R$ 190,50 de descanso semanal a partir de 16/12/2026.\n\n4) Comissionados\nA regra especial de ajuste do valor e de cálculo do descanso semanal deixou de citar quem ganha por comissão. Vamos revisar o cálculo do descanso desses funcionários na folha.\n\nO que fazer agora\n• Se a sua empresa não consegue dar as duas folgas na mesma semana, fale com o sindicato da categoria e com a nossa equipe antes de juntar folgas.\n• Não junte folgas sem convenção ou acordo coletivo: a fiscalização pode autuar a empresa.\n• Se contrata avulsos, confira o acréscimo de 19,05% a partir de 16/12/2026.\n• Se tem vendedor comissionado, envie para nós a forma de pagamento para revisarmos o descanso semanal.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "card_tema": "Departamento Pessoal",
+      "card_titulo": "Fim da 6x1: novos ajustes",
+      "card_destaque": "Folgas juntas só com acordo",
+      "card_sub": "Uma nova portaria do Ministério do Trabalho deixa empresas de qualquer ramo juntarem folgas quando não der para dar duas na semana, mas só com acordo do sindicato. O descanso do trabalhador avulso também ficou maior.",
+      "card_pontos": [
+        "Qualquer ramo pode compensar folgas, só com acordo coletivo",
+        "Prazo de 180 dias para empresas e sindicatos negociarem",
+        "Alojado longe de casa: uma das duas folgas pode ficar para depois",
+        "Descanso do avulso com acréscimo de **19,05%** a partir de 16/12/2026",
+        "Comissionado saiu da regra especial de cálculo do descanso"
+      ],
+      "card_quando": "Acréscimo do avulso vale a partir de 16/12/2026",
+      "card_acao": "Não junte folgas sem acordo do sindicato; fale com a nossa equipe antes de mudar a escala",
+      "fonte_card": "Fonte: Ministério do Trabalho e Emprego — Portaria MTE nº 2.184/2026",
+      "secoes": [
+        {
+          "t": "1. Outras categorias: folgas compensadas por acordo",
+          "p": [
+            "Empresas de categorias que não são de regime especial podem adotar a compensação de folgas da Portaria nº 2.141 quando as condições **técnicas ou operacionais** do trabalho impedirem, **por um período**, as duas folgas na mesma semana.",
+            "Só vale com **convenção ou acordo coletivo**, que precisa cumprir todos os requisitos do art. 6º da Portaria nº 2.141: dar as folgas devidas e respeitar o limite de horas da Constituição."
+          ],
+          "ex": "Uma construtora com obra distante que só libera a equipe a cada 10 dias precisa de cláusula na convenção da construção para compensar as folgas depois.",
+          "art": "Portaria MTE nº 2.184/2026, que altera a Portaria MTE nº 2.141/2026"
+        },
+        {
+          "t": "2. Prazo de 180 dias para negociar",
+          "p": [
+            "Empresas e sindicatos têm **180 dias**, contados da entrada em vigor da Emenda Constitucional nº 141 (de 16/10/2026), para acertar em convenção ou acordo a adoção dessa compensação.",
+            "Enquanto não houver acordo, vale a regra normal: **duas folgas por semana**."
+          ],
+          "art": "Portaria MTE nº 2.184/2026"
+        },
+        {
+          "t": "3. Funcionário alojado: um dos descansos pode ficar para depois",
+          "p": [
+            "Quem fica alojado fora da base ou de casa pode ter **um dos dois** descansos semanais compensado, mesmo sem ser de regime especial, durante o tempo que ficar fora.",
+            "Também só com **convenção ou acordo coletivo**."
+          ],
+          "ex": "Equipe de manutenção alojada 15 dias numa obra em Parauapebas: com acordo, uma das folgas de cada semana é tirada na volta.",
+          "art": "Portaria MTE nº 2.184/2026"
+        },
+        {
+          "t": "4. Avulso: descanso pago com 19,05% e depois 20%",
+          "p": [
+            "O descanso semanal do trabalhador avulso passa a ser pago com acréscimo de **19,05%** sobre o que ele recebe por engajamento de 16/12/2026 a 15/12/2027, e de **20%** a partir de 16/12/2027.",
+            "Antes, o acréscimo era de **um sexto** (cerca de 16,67%)."
+          ],
+          "ex": "Avulso que recebeu R$ 1.000,00 no engajamento: R$ 190,50 de descanso semanal.",
+          "art": "art. 11, § 6º, da Portaria MTE nº 2.041/2026 (redação da Portaria nº 2.184/2026)"
+        },
+        {
+          "t": "5. Comissionados saíram da regra especial",
+          "p": [
+            "A regra que ajusta o valor da unidade de pagamento (art. 10, § 4º) e a que calcula o descanso de quem ganha por tarefa ou peça (art. 11, III) deixaram de citar **comissão**.",
+            "Nossa equipe vai revisar o cálculo do descanso semanal dos comissionados na folha."
+          ],
+          "art": "arts. 10, § 4º, e 11, III, da Portaria MTE nº 2.041/2026"
+        },
+        {
+          "t": "6. Quando passa a valer",
+          "p": [
+            "A portaria é de **10/12/2026** e foi divulgada pelo MTE em **11/12/2026**. Os novos percentuais do avulso valem a partir de **16/12/2026**, junto com o fim da escala 6x1.",
+            "Juntar folgas sem convenção ou acordo coletivo pode gerar **autuação** da fiscalização do trabalho."
+          ],
+          "art": "Portaria MTE nº 2.184/2026"
+        }
+      ],
+      "quadro": {
+        "titulo": "Portaria MTE nº 2.184/2026",
+        "sub": "Fim da 6x1: o que mudou nas folgas",
+        "por_parte": 5,
+        "linhas": [
+          {
+            "tema": "Outras categorias",
+            "art": "Port. 2.141",
+            "antes": "Compensação de folgas só para os **regimes especiais** listados",
+            "agora": "Qualquer ramo, se não der 2 folgas na semana, com **acordo coletivo**"
+          },
+          {
+            "tema": "Prazo para negociar",
+            "art": "Port. 2.141",
+            "antes": "Não havia regra sobre isso",
+            "agora": "**180 dias** da entrada em vigor da EC nº 141 para fechar o acordo"
+          },
+          {
+            "tema": "Funcionário alojado",
+            "art": "Port. 2.141",
+            "antes": "Só mineração remota e outros **regimes especiais**",
+            "agora": "Qualquer alojado: **1 dos 2** descansos compensado, com acordo"
+          },
+          {
+            "tema": "Descanso do avulso",
+            "art": "art. 11, § 6º",
+            "antes": "Acréscimo de **um sexto** sobre a remuneração recebida",
+            "agora": "**19,05%** até 15/12/2027 e 20% a partir de 16/12/2027"
+          },
+          {
+            "tema": "Comissionado",
+            "art": "arts. 10 e 11",
+            "antes": "Incluído na regra especial de ajuste e cálculo do descanso",
+            "agora": "**Comissão** retirada da regra especial de cálculo"
+          }
+        ]
+      },
       "cliente": false,
       "aguardando": true
     }
