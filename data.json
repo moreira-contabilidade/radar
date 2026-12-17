@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T10:53:48Z",
+  "gerado_em": "2026-12-17T19:52:52Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -4791,6 +4791,176 @@
           }
         ]
       },
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-16-lei-15588-ir-lci-lca",
+      "setor": "fiscal",
+      "data": "2026-12-16",
+      "impacto": "medio",
+      "multa": false,
+      "titulo": "Lei nº 15.588/2026: LCI, LCA, CRI e CRA comprados a partir de 2027 passam a ter Imposto de Renda de 5% para a pessoa física",
+      "orgao": "Presidência da República / Receita Federal",
+      "resumo": "A Lei nº 15.588, de 15/12/2026, publicada no Diário Oficial da União em 16/12/2026, cria a CIDE-Digital (cobrança de 5% só para grandes empresas digitais) e muda outras regras de impostos. Para os sócios e pessoas físicas que investem, o ponto principal é o art. 36: o rendimento de LCI, CRI, LCA, CRA e LIG passa a ter Imposto de Renda retido de 5%; até agora a Lei nº 11.033/2004 (art. 3º) deixava a pessoa física isenta em LCI, CRI, LCA e CRA. Pelo art. 38, a nova cobrança não vale para títulos emitidos e pagos (integralizados) até 31/12/2026, mesmo que sejam vendidos depois; pelo art. 40, essa parte vale a partir de 01/01/2027. Rendimentos de FII e Fiagro vindos desses títulos também terão 5% retidos de forma definitiva.",
+      "quem": "Sócios, empresários e pessoas físicas que aplicam ou pretendem aplicar em LCI, LCA, CRI, CRA ou LIG, e quem investe em fundos imobiliários (FII) e Fiagro.",
+      "acao": "Antes de 31/12/2026, rever com o gerente do banco as aplicações planejadas; títulos comprados até essa data continuam isentos. A partir de 2027, comparar o rendimento líquido (já com os 5%) com outras aplicações.",
+      "fonte_nome": "Presidência da República — Lei nº 15.588, de 15/12/2026 (DOU de 16/12/2026), arts. 36, 38 e 40; Lei nº 11.033/2004, art. 3º (texto compilado)",
+      "fonte_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm",
+      "comunicado": "Prezado(a) cliente,\n\nNo dia 16/12/2026 saiu no Diário Oficial a Lei nº 15.588, de 15/12/2026. A maior parte dela trata da CIDE-Digital, uma cobrança de 5% que vale só para grandes empresas de internet (faturamento mundial de pelo menos 750 milhões de euros), e não atinge a sua empresa. Mas a lei também muda o Imposto de Renda de aplicações muito usadas por sócios e empresários: LCI, LCA, CRI e CRA.\n\n1) LCI, LCA, CRI e CRA deixam de ser isentos\nAté agora, a pessoa física não pagava Imposto de Renda sobre o rendimento dessas aplicações. Com a nova lei, o rendimento passa a ter 5% de Imposto de Renda descontado direto pelo banco ou corretora. Vale também para a LIG (Letra Imobiliária Garantida).\nExemplo: uma LCA comprada em 2027 que render R$ 2.000,00 terá R$ 100,00 de imposto descontado; o sócio recebe R$ 1.900,00.\n\n2) O que já foi comprado até 31/12/2026 continua isento\nA regra nova não vale para títulos emitidos e pagos até 31/12/2026, mesmo que sejam vendidos depois para outra pessoa.\nExemplo: uma LCI comprada em 20/12/2026, com vencimento em 2029, continua sem Imposto de Renda até o fim.\n\n3) Fundos imobiliários e Fiagro\nOs rendimentos que os fundos imobiliários (FII) e os fundos do agronegócio (Fiagro) recebem desses títulos também passam a ter 5% retidos, de forma definitiva.\n\nO que fazer agora\n• Se pretende aplicar em LCI, LCA, CRI ou CRA, converse com o seu banco antes de 31/12/2026.\n• A partir de 2027, compare o rendimento já descontando os 5% antes de escolher onde aplicar.\n• O dinheiro da empresa (pessoa jurídica) não mudou com esta regra: ela trata só da pessoa física.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "card_tema": "Imposto de Renda",
+      "card_titulo": "LCI e LCA com IR em 2027",
+      "card_destaque": "5% para títulos novos",
+      "card_sub": "Uma nova lei acaba com a isenção de Imposto de Renda da pessoa física em LCI, LCA, CRI e CRA comprados a partir de 2027. O que for comprado até 31/12/2026 continua isento até o vencimento.",
+      "card_pontos": [
+        "Rendimento de LCI, LCA, CRI e CRA terá IR de **5%**",
+        "Títulos emitidos e pagos até **31/12/2026** seguem isentos",
+        "Vale também para a LIG",
+        "FII e Fiagro: 5% retidos sobre o que recebem desses títulos",
+        "CIDE-Digital é só para grandes empresas de internet"
+      ],
+      "card_quando": "A partir de 01/01/2027",
+      "card_acao": "Planeja aplicar em LCI ou LCA? Converse com seu banco antes do fim do ano",
+      "fonte_card": "Fonte: Lei nº 15.588/2026 (DOU de 16/12/2026)",
+      "secoes": [
+        {
+          "t": "1. LCI, LCA, CRI e CRA passam a ter **5%** de IR",
+          "p": [
+            "O rendimento desses títulos recebido por pessoa física passa a ter Imposto de Renda de **5%**, descontado direto na fonte (pelo banco ou corretora). A LIG também entra na regra.",
+            "Antes, a Lei nº 11.033/2004 deixava esses rendimentos **isentos** para a pessoa física, na fonte e na declaração anual."
+          ],
+          "ex": "Uma LCA comprada em março de 2027 que render R$ 2.000,00 terá R$ 100,00 de imposto descontado.",
+          "art": "Art. 36 da Lei nº 15.588/2026; art. 3º, II e IV, da Lei nº 11.033/2004"
+        },
+        {
+          "t": "2. O que foi comprado até **31/12/2026** continua isento",
+          "p": [
+            "A nova cobrança não vale para títulos **emitidos e integralizados (pagos) até 31/12/2026**, mesmo que depois sejam vendidos para outra pessoa."
+          ],
+          "ex": "Uma LCI comprada em 20/12/2026 com vencimento em 2029 continua sem IR até o fim.",
+          "art": "Art. 38 da Lei nº 15.588/2026"
+        },
+        {
+          "t": "3. Fundos imobiliários e Fiagro",
+          "p": [
+            "Os rendimentos que os FII e Fiagro recebem desses títulos também passam a ter **5%** retidos, de forma definitiva."
+          ],
+          "art": "Art. 36, parágrafo único, da Lei nº 15.588/2026"
+        },
+        {
+          "t": "4. CIDE-Digital: só para gigantes da internet",
+          "p": [
+            "A lei cria a CIDE-Digital, de **5%** sobre a receita, cobrada apenas de grandes empresas digitais com faturamento mundial de pelo menos 750 milhões de euros e receita digital no Brasil de pelo menos R$ 100 milhões. Pequenas e médias empresas não pagam."
+          ],
+          "art": "Arts. 2º e 9º da Lei nº 15.588/2026"
+        },
+        {
+          "t": "Quando passa a valer",
+          "p": [
+            "A nova regra do IR sobre LCI, LCA, CRI, CRA e LIG vale a partir de **01/01/2027**.",
+            "A CIDE-Digital começa no primeiro dia do quarto mês depois da publicação."
+          ],
+          "art": "Art. 40 da Lei nº 15.588/2026"
+        }
+      ],
+      "quadro": {
+        "titulo": "Lei nº 15.588/2026",
+        "sub": "IR de LCI, LCA, CRI e CRA: o que mudou",
+        "por_parte": 5,
+        "linhas": [
+          {
+            "tema": "LCI e CRI",
+            "art": "art. 36",
+            "antes": "Pessoa física **isenta** de IR na fonte e na declaração",
+            "agora": "IR de **5%** na fonte para pessoa física"
+          },
+          {
+            "tema": "LCA e CRA",
+            "art": "art. 36",
+            "antes": "Pessoa física **isenta** de IR na fonte e na declaração",
+            "agora": "IR de **5%** na fonte para pessoa física"
+          },
+          {
+            "tema": "Títulos antigos",
+            "art": "art. 38",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Emitidos e pagos até **31/12/2026** seguem isentos, mesmo se revendidos"
+          },
+          {
+            "tema": "FII e Fiagro",
+            "art": "art. 36",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Rendimento vindo desses títulos com **5%** retidos de forma definitiva"
+          }
+        ]
+      },
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-16-plataforma-fim-6x1",
+      "setor": "dp",
+      "data": "2026-12-16",
+      "impacto": "medio",
+      "multa": true,
+      "titulo": "Fim da 6x1 começou em 16/12/2026: Ministério do Trabalho lança plataforma com regras, convenções e perguntas e respostas",
+      "orgao": "Ministério do Trabalho e Emprego (MTE) / Secom",
+      "resumo": "Em 16/12/2026, dia em que começou a nova jornada de trabalho, o Ministério do Trabalho lançou a plataforma Fim da 6x1 (fimda6por1.trabalho.gov.br). Ela reúne as regras da Emenda Constitucional nº 141/2026, do Decreto nº 13.173/2026 e das Portarias MTE nº 2.041, 2.141 e 2.184/2026: jornada reduzida, duas folgas por semana, regimes especiais e formas de compensação, além de uma consulta às convenções coletivas e perguntas e respostas. O governo informou que o STF, na ADI nº 8.041, manteve o calendário de implantação. Neste começo, a fiscalização terá caráter orientador e educativo, mas a regra já vale e pode gerar autuação.",
+      "quem": "Todas as empresas com empregados registrados, principalmente comércio, serviços, construção e transporte que usavam a escala 6x1.",
+      "acao": "Conferir se as escalas já seguem a nova jornada desde 16/12/2026, consultar na plataforma a convenção da categoria e mandar para a contabilidade as escalas atualizadas para o eSocial.",
+      "fonte_nome": "Secom/MTE — Governo lança plataforma Fim da 6x1 para facilitar transição para a nova jornada de trabalho (16/12/2026)",
+      "fonte_url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/governo-lanca-plataforma-fim-da-6x1-para-facilitar-transicao-para-a-nova-jornada-de-trabalho",
+      "comunicado": "Prezado(a) cliente,\n\nDesde 16/12/2026 já vale a nova jornada de trabalho, com o fim da escala 6x1. No mesmo dia, o Ministério do Trabalho colocou no ar um site oficial, a plataforma Fim da 6x1 (fimda6por1.trabalho.gov.br), que junta todas as regras num só lugar. Isso importa porque a fiscalização já pode cobrar a nova jornada.\n\n1) A nova jornada já está valendo\nAs regras da Emenda Constitucional nº 141/2026, do Decreto nº 13.173/2026 e das Portarias do Ministério do Trabalho nº 2.041, 2.141 e 2.184/2026 começaram em 16/12/2026. O governo informou que o STF (Supremo Tribunal Federal) manteve esse calendário.\nExemplo: uma loja que ainda mantém funcionário trabalhando seis dias com uma folga já está fora da regra.\n\n2) O que tem na plataforma\nExplicações sobre a jornada reduzida, as duas folgas por semana, os regimes especiais e as formas de compensar folgas, uma busca pelas convenções coletivas, perguntas e respostas e uma assistente virtual.\nExemplo: o dono de uma oficina pode consultar ali a convenção do seu sindicato antes de montar a nova escala.\n\n3) Fiscalização: primeiro orienta, mas pode multar\nO governo diz que, neste começo, a fiscalização terá caráter orientador e educativo. Mesmo assim, a regra é obrigatória e a empresa que não se ajustar pode ser autuada.\n\nO que fazer agora\n• Confira se todas as escalas já seguem a nova jornada desde 16/12/2026.\n• Consulte na plataforma a convenção coletiva da sua categoria.\n• Envie para nós as escalas novas: a mudança precisa ser informada no eSocial até 15/01/2027.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "card_tema": "Departamento Pessoal",
+      "card_titulo": "Fim da 6x1 já começou",
+      "card_destaque": "Site oficial com as regras",
+      "card_sub": "A nova jornada sem a escala 6x1 vale desde 16/12/2026. O Ministério do Trabalho lançou um site com todas as regras, as convenções coletivas e perguntas e respostas para ajudar as empresas.",
+      "card_pontos": [
+        "Nova jornada em vigor desde **16/12/2026**",
+        "Site oficial: fimda6por1.trabalho.gov.br",
+        "Consulta às convenções coletivas e perguntas e respostas",
+        "STF manteve o calendário de implantação",
+        "Fiscalização começa orientando, mas a regra já vale"
+      ],
+      "card_quando": "Em vigor desde 16/12/2026",
+      "card_acao": "Revise as escalas e envie para a nossa equipe atualizar o eSocial",
+      "fonte_card": "Fonte: Ministério do Trabalho e Emprego / Secom (16/12/2026)",
+      "secoes": [
+        {
+          "t": "1. A nova jornada já vale desde **16/12/2026**",
+          "p": [
+            "As regras do fim da escala 6x1 começaram em **16/12/2026**. Elas estão na Emenda Constitucional nº 141/2026, no Decreto nº 13.173/2026 e nas Portarias MTE nº 2.041, 2.141 e 2.184/2026.",
+            "Segundo o governo, o STF manteve o calendário de implantação na ADI nº 8.041."
+          ],
+          "ex": "Funcionário de loja que ainda trabalha seis dias com uma folga precisa passar para a nova escala.",
+          "art": "EC nº 141/2026; Decreto nº 13.173/2026"
+        },
+        {
+          "t": "2. Plataforma Fim da 6x1",
+          "p": [
+            "O site **fimda6por1.trabalho.gov.br** traz as regras de jornada reduzida, duas folgas por semana, regimes especiais e compensação de folgas."
+          ],
+          "lista": [
+            "Busca de convenções coletivas",
+            "Perguntas e respostas",
+            "Assistente virtual Celeste",
+            "Estatísticas das negociações coletivas"
+          ],
+          "art": "Notícia do MTE/Secom de 16/12/2026"
+        },
+        {
+          "t": "3. Fiscalização: orientação primeiro",
+          "p": [
+            "Na transição, a fiscalização terá **caráter orientador e educativo**. Isso não tira a obrigação: a empresa que não se ajustar pode ser autuada."
+          ]
+        },
+        {
+          "t": "Quando passa a valer",
+          "p": [
+            "Desde **16/12/2026**. A mudança de jornada deve ser informada no eSocial até **15/01/2027**."
+          ]
+        }
+      ],
       "cliente": false,
       "aguardando": true
     }
