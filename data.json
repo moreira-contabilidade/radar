@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-16T19:50:28Z",
+  "gerado_em": "2026-12-17T10:53:48Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -164,6 +164,15 @@
       "fonte_nome": "FGTS Digital (gov.br)"
     },
     {
+      "id": "2026-12-21-dctfweb-13o",
+      "data": "2026-12-18",
+      "titulo": "DCTFWeb e eSocial da folha do 13º salário (2026)",
+      "tipo": "trabalhista",
+      "detalhe": "Empregadores declaram a folha anual do 13º salário (DCTFWeb Anual, ano-calendário 2026). Prazo alterado por conferência com a Agenda Tributária oficial: a DCTFWeb Anual aparece no dia 18/12/2026 (o dia 20 cai em domingo, então o prazo é antecipado). Data confirmada na Agenda Tributária oficial.",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-18-12-2026",
+      "fonte_nome": "Receita Federal · Agenda Tributária, dia 18/12/2026"
+    },
+    {
       "data": "2026-12-20",
       "titulo": "13º salário: prazo da 2ª parcela",
       "id": "2026-12-20-13o-2",
@@ -199,15 +208,6 @@
       "detalhe": "O microempreendedor individual paga a guia mensal do MEI até o dia 20. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
       "fonte_url": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/agenda/agenda.aspx",
       "fonte_nome": "Portal do Simples Nacional (receita.fazenda.gov.br)"
-    },
-    {
-      "id": "2026-12-21-dctfweb-13o",
-      "data": "2026-12-21",
-      "titulo": "DCTFWeb e eSocial da folha do 13º salário (2026)",
-      "tipo": "trabalhista",
-      "detalhe": "Empregadores declaram a folha anual do 13º salário; prazo de 20 de dezembro (cai em domingo). Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-      "fonte_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-dctfweb/manual-dctfweb-fevereiro-2023.pdf",
-      "fonte_nome": "Receita Federal (gov.br)"
     },
     {
       "id": "2026-12-24-ipi-202611",
@@ -628,6 +628,16 @@
       "fonte_nome": "Receita Federal (gov.br)"
     },
     {
+      "id": "2027-02-26-cbs-ibs-estimativa-202701",
+      "data": "2027-02-26",
+      "titulo": "CBS e IBS de janeiro/2027: pagamento do valor estimado (ou do saldo inteiro)",
+      "tipo": "reforma",
+      "area": "fiscal",
+      "detalhe": "Regra provisória do Ato Conjunto RFB/CGIBS nº 15/2026: até o último dia útil do mês seguinte a empresa do regime regular paga a estimativa da CBS e do IBS (débitos das vendas menos créditos das compras). Quem pagar o saldo inteiro nesta data fica dispensado da estimativa. Data calculada pela regra oficial (último dia útil de fevereiro/2027).",
+      "fonte_url": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
+      "fonte_nome": "CGIBS · Ato Conjunto RFB/CGIBS nº 15/2026"
+    },
+    {
       "id": "2027-02-26-dimob",
       "data": "2027-02-26",
       "titulo": "Dimob 2027 (ano-base 2026): entrega",
@@ -814,6 +824,16 @@
       "fonte_nome": "Receita Federal (gov.br)"
     },
     {
+      "id": "2027-03-31-cbs-saldo-202701",
+      "data": "2027-03-31",
+      "titulo": "CBS de janeiro/2027: pagamento do saldo final",
+      "tipo": "reforma",
+      "area": "fiscal",
+      "detalhe": "Pelo Ato Conjunto RFB/CGIBS nº 15/2026, o saldo final da CBS de janeiro a maio de 2027 vence no último dia útil do segundo mês seguinte (a estimativa já paga é descontada). Data calculada pela regra oficial.",
+      "fonte_url": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
+      "fonte_nome": "CGIBS · Ato Conjunto RFB/CGIBS nº 15/2026"
+    },
+    {
       "data": "2027-03-31",
       "titulo": "Entrega da Defis 2026 (Simples Nacional)",
       "id": "2027-03-31-defis",
@@ -960,6 +980,16 @@
       "detalhe": "Pessoas físicas que receberam aluguel, honorários de pessoa física ou rendimentos do exterior pagam o imposto até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
       "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/carne-leao",
       "fonte_nome": "Receita Federal (gov.br)"
+    },
+    {
+      "id": "2027-04-30-ibs-saldo-202701-03",
+      "data": "2027-04-30",
+      "titulo": "IBS de janeiro, fevereiro e março/2027: pagamento do saldo final",
+      "tipo": "reforma",
+      "area": "fiscal",
+      "detalhe": "Pelo art. 2º do Ato Conjunto RFB/CGIBS nº 15/2026, o saldo final do IBS de janeiro a março de 2027 vence até o último dia útil de abril/2027. Na mesma data vence o saldo final da CBS de fevereiro/2027. Data calculada pela regra oficial.",
+      "fonte_url": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
+      "fonte_nome": "CGIBS · Ato Conjunto RFB/CGIBS nº 15/2026"
     },
     {
       "id": "2027-04-30-irpj-csll-estimativa-202703",
@@ -4641,6 +4671,123 @@
             "art": "arts. 10 e 11",
             "antes": "Incluído na regra especial de ajuste e cálculo do descanso",
             "agora": "**Comissão** retirada da regra especial de cálculo"
+          }
+        ]
+      },
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-15-ato-conjunto-15-prazo-cbs-ibs",
+      "setor": "fiscal",
+      "data": "2026-12-15",
+      "impacto": "alto",
+      "multa": true,
+      "titulo": "CBS e IBS de 2027: mais prazo para pagar o valor final, mas com um pagamento estimado no mês seguinte (Ato Conjunto RFB/CGIBS nº 15/2026)",
+      "orgao": "Receita Federal e Comitê Gestor do IBS",
+      "resumo": "A Receita Federal e o Comitê Gestor do IBS publicaram, em edição extra do Diário Oficial da União de 15/12/2026, o Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026. Ele cria uma regra provisória de pagamento da CBS (o novo imposto federal que substitui o PIS e a Cofins) e do IBS (o novo imposto de estados e municípios) para os meses de janeiro a outubro de 2027. Pela regra geral (Decreto nº 12.955/2026, art. 45), o saldo da CBS vence no último dia útil do mês seguinte; agora, nesse prazo a empresa paga só um valor estimado (débitos menos créditos), e o saldo final vence mais tarde: CBS de janeiro a maio no último dia útil do segundo mês seguinte; IBS de janeiro a março até o último dia útil de abril/2027; CBS e IBS de junho a outubro no dia 15 do segundo mês seguinte. Quem pagar o saldo inteiro até o último dia útil do mês seguinte fica dispensado do valor estimado. O ato não muda alíquotas nem a forma de calcular, só prazos, e não vale para a CBS e o IBS na importação de bens.",
+      "quem": "Empresas que calculam a CBS e o IBS pela regra normal (Lucro Presumido, Lucro Real e empresas do Simples que optaram pelo regime regular). Quem fica no Simples tradicional continua pagando no DAS.",
+      "acao": "Programar o caixa de 2027 com dois pagamentos por mês de CBS/IBS (estimado e saldo final) ou pagar tudo no mês seguinte para dispensar o estimado.",
+      "fonte_nome": "CGIBS · Ato Conjunto RFB/CGIBS nº 15/2026 (DOU de 15/12/2026)",
+      "fonte_url": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
+      "comunicado": "Prezado(a) cliente,\n\nEm 15/12/2026 a Receita Federal e o Comitê Gestor do IBS publicaram o Ato Conjunto nº 15, de 14 de dezembro de 2026. Ele muda os prazos para pagar a CBS (o novo imposto federal que substitui o PIS e a Cofins) e o IBS (o novo imposto de estados e municípios) de janeiro a outubro de 2027. É uma regra de transição para o primeiro ano dos novos impostos e mexe direto no caixa da empresa.\n\n1) Primeiro paga uma estimativa, no mês seguinte\nAté o último dia útil do mês seguinte, a empresa paga um valor estimado: o imposto das vendas menos os créditos das compras. Esse pagamento é obrigatório, a não ser no caso do item 3.\nExemplo: o imposto das vendas de janeiro/2027 foi R$ 3.000 e os créditos das compras R$ 1.800. Até 26/02/2027 a empresa paga R$ 1.200 de estimativa.\n\n2) O acerto final vem depois\nO saldo final (já com todos os ajustes) tem mais prazo. CBS de janeiro a maio: último dia útil do segundo mês seguinte. IBS de janeiro, fevereiro e março: tudo até o último dia útil de abril de 2027. CBS e IBS de junho a outubro: dia 15 do segundo mês seguinte.\nExemplo: a CBS de março/2027 tem a estimativa paga até o fim de abril e o saldo final até o fim de maio.\n\n3) Quer simplificar? Pague tudo de uma vez\nQuem paga o saldo inteiro até o último dia útil do mês seguinte fica dispensado de calcular e pagar a estimativa.\n\n4) Caiu em feriado ou fim de semana? Paga antes\nSe a data não for dia útil, o pagamento vai para o dia útil anterior. Não atrasa.\n\n5) O que não muda\nO ato não altera alíquota nem a forma de calcular, só prazos. Não vale para a CBS e o IBS na importação de bens. Empresa que fica no Simples tradicional continua pagando tudo no DAS.\n\nO que fazer agora\n• Inclua na previsão de caixa de 2027 dois pagamentos por mês (estimativa e saldo final), ou planeje pagar tudo no mês seguinte.\n• Mantenha as notas de compra em dia: são elas que geram crédito e reduzem a estimativa.\n• Nós vamos calcular a estimativa e o saldo final e avisar cada data.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "card_tema": "Reforma Tributária",
+      "card_titulo": "CBS e IBS de 2027",
+      "card_destaque": "Novos prazos para pagar",
+      "card_sub": "De janeiro a outubro de 2027, a empresa paga uma estimativa da CBS e do IBS no mês seguinte e o acerto final depois. Quem pagar tudo no mês seguinte fica livre da estimativa.",
+      "card_pontos": [
+        "Estimativa até o último dia útil do mês seguinte",
+        "CBS de jan. a maio: saldo final no 2º mês seguinte",
+        "IBS de jan. a mar.: saldo final até **30/04/2027**",
+        "Junho a outubro: saldo final no dia **15** do 2º mês seguinte",
+        "Pagou tudo no mês seguinte? Não precisa da estimativa"
+      ],
+      "card_quando": "Vale para os meses de janeiro a outubro de 2027",
+      "card_acao": "Prever no caixa os dois pagamentos ou quitar tudo no mês seguinte",
+      "fonte_card": "Ato Conjunto RFB/CGIBS nº 15/2026",
+      "secoes": [
+        {
+          "t": "1. Estimativa no mês seguinte",
+          "p": [
+            "Para cada mês de **janeiro a outubro de 2027**, a empresa paga, até o **último dia útil do mês seguinte**, um valor estimado de CBS e de IBS.",
+            "A estimativa é o imposto das vendas menos os créditos das compras (inclusive crédito presumido). Se a Receita ou o Comitê oferecerem o cálculo pronto (apuração assistida), ele é de uso obrigatório."
+          ],
+          "ex": "Vendas de janeiro geraram R$ 3.000 de imposto e as compras R$ 1.800 de crédito: paga R$ 1.200 até 26/02/2027.",
+          "art": "art. 4º do Ato Conjunto RFB/CGIBS nº 15/2026"
+        },
+        {
+          "t": "2. Saldo final: mais prazo",
+          "p": [
+            "CBS de janeiro a maio e IBS de abril e maio: até o **último dia útil do segundo mês seguinte**.",
+            "IBS de janeiro, fevereiro e março: tudo até o **último dia útil de abril de 2027**.",
+            "CBS e IBS de junho a outubro: até o **dia 15** do segundo mês seguinte."
+          ],
+          "ex": "CBS de março/2027: estimativa até o fim de abril, saldo final até o fim de maio.",
+          "art": "arts. 2º e 3º do Ato Conjunto RFB/CGIBS nº 15/2026"
+        },
+        {
+          "t": "3. Dispensa da estimativa",
+          "p": [
+            "Quem pagar o **saldo inteiro** até o último dia útil do mês seguinte não precisa calcular nem pagar a estimativa."
+          ],
+          "art": "art. 4º, § 8º"
+        },
+        {
+          "t": "4. Crédito pode abater débito anterior",
+          "p": [
+            "Nessa fase, o crédito de CBS ou de IBS pode abater débito do **mesmo imposto** de mês anterior que ainda não venceu."
+          ],
+          "art": "art. 5º"
+        },
+        {
+          "t": "5. Data em dia não útil",
+          "p": [
+            "Se a data cair em dia sem expediente, o pagamento vai para o **dia útil anterior**."
+          ],
+          "art": "art. 6º"
+        },
+        {
+          "t": "6. Quando passa a valer",
+          "p": [
+            "O ato vale desde a publicação, em **15/12/2026**, e se aplica só aos meses de **janeiro a outubro de 2027**. Não vale para CBS e IBS na importação de bens. A primeira estimativa (janeiro/2027) vence em **26/02/2027**."
+          ],
+          "art": "arts. 7º e 8º"
+        }
+      ],
+      "quadro": {
+        "titulo": "Ato Conjunto RFB/CGIBS nº 15/2026",
+        "sub": "Prazos da CBS e do IBS em 2027",
+        "por_parte": 5,
+        "linhas": [
+          {
+            "tema": "Quando pagar a CBS",
+            "art": "art. 3º",
+            "antes": "Saldo pago até o **último dia útil** do mês seguinte (Decreto 12.955, art. 45)",
+            "agora": "Saldo final de jan. a maio no último dia útil do **2º mês** seguinte"
+          },
+          {
+            "tema": "Estimativa mensal",
+            "art": "art. 4º",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Pagar **estimativa** (débitos menos créditos) até o último dia útil do mês seguinte"
+          },
+          {
+            "tema": "IBS de jan. a mar.",
+            "art": "art. 2º",
+            "antes": "Não havia prazo especial para esses meses",
+            "agora": "Saldo dos três meses até o último dia útil de **abril/2027**"
+          },
+          {
+            "tema": "Junho a outubro",
+            "art": "art. 3º, II",
+            "antes": "Saldo pago até o **último dia útil** do mês seguinte",
+            "agora": "Saldo final no **dia 15** do segundo mês seguinte"
+          },
+          {
+            "tema": "Dispensa",
+            "art": "art. 4º, § 8º",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Pagou o saldo **inteiro** no mês seguinte: sem estimativa"
           }
         ]
       },

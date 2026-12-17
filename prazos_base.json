@@ -67,6 +67,15 @@
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
+  "id": "2026-12-21-dctfweb-13o",
+  "data": "2026-12-18",
+  "titulo": "DCTFWeb e eSocial da folha do 13º salário (2026)",
+  "tipo": "trabalhista",
+  "detalhe": "Empregadores declaram a folha anual do 13º salário (DCTFWeb Anual, ano-calendário 2026). Prazo alterado por conferência com a Agenda Tributária oficial: a DCTFWeb Anual aparece no dia 18/12/2026 (o dia 20 cai em domingo, então o prazo é antecipado). Data confirmada na Agenda Tributária oficial.",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-18-12-2026",
+  "fonte_nome": "Receita Federal · Agenda Tributária, dia 18/12/2026"
+ },
+ {
   "id": "2026-12-20-simples-hibrido-desistencia",
   "data": "2026-12-20",
   "area": "fiscal",
@@ -84,15 +93,6 @@
   "detalhe": "O microempreendedor individual paga a guia mensal do MEI até o dia 20. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
   "fonte_url": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/agenda/agenda.aspx",
   "fonte_nome": "Portal do Simples Nacional (receita.fazenda.gov.br)"
- },
- {
-  "id": "2026-12-21-dctfweb-13o",
-  "data": "2026-12-21",
-  "titulo": "DCTFWeb e eSocial da folha do 13º salário (2026)",
-  "tipo": "trabalhista",
-  "detalhe": "Empregadores declaram a folha anual do 13º salário; prazo de 20 de dezembro (cai em domingo). Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
-  "fonte_url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-dctfweb/manual-dctfweb-fevereiro-2023.pdf",
-  "fonte_nome": "Receita Federal (gov.br)"
  },
  {
   "id": "2026-12-24-pis-cofins-202611",
