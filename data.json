@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T19:45:06Z",
+  "gerado_em": "2026-12-20T10:51:38Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -317,7 +317,7 @@
       "titulo": "Início previsto da CBS e do IBS; 3ª fase da DeRE",
       "id": "2027-01-01-cbs",
       "tipo": "reforma",
-      "detalhe": "Começam CBS e IBS no Simples e as novas regras da Reforma.",
+      "detalhe": "Começam CBS e IBS no Simples e as novas regras da Reforma. Atualizado em 20/12/2026: Fazenda, AGU e Comitê Gestor do IBS vão propor ao STF adiar a cobrança plena para 01/03/2027 (nota conjunta de 19/12/2026); até o STF homologar o acordo, continua valendo 01/01/2027.",
       "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
       "fonte_nome": "Receita Federal"
     },
@@ -4961,6 +4961,149 @@
           ]
         }
       ],
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-19-proposta-stf-adiar-reforma-marco-2027",
+      "setor": "fiscal",
+      "data": "2026-12-19",
+      "impacto": "alto",
+      "multa": false,
+      "titulo": "Reforma Tributária: governo e Comitê do IBS vão propor ao STF adiar o início da cobrança para 1º/03/2027 — por enquanto, continua valendo 1º/01/2027",
+      "orgao": "Ministério da Fazenda, AGU e Comitê Gestor do IBS",
+      "resumo": "Em nota conjunta de 19/12/2026, o Ministério da Fazenda, a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS informaram que aceitaram o pedido das confederações nacionais de todos os setores econômicos e vão propor ao STF (Supremo Tribunal Federal) um acordo judicial nos processos que questionam o início da Reforma em 1º de janeiro de 2027. Se o STF homologar o acordo, o período de testes vai até 1º de março de 2027, quando começa de vez a cobrança da CBS, do IBS e do Imposto Seletivo; o PIS, a Cofins, o IPI e o IOF-Seguros seguem em vigor até 28 de fevereiro de 2027. A nota é clara: até o STF aprovar o acordo, continua valendo o calendário de 1º de janeiro de 2027, e as empresas devem seguir se preparando para essa data. A nota também diz que o acordo não suspende a cobrança de tributos e que em 2027 a prioridade será orientar e corrigir erros.",
+      "quem": "Todas as empresas que emitem nota fiscal e calculam CBS e IBS (Lucro Presumido, Lucro Real e quem optou pelo regime regular no Simples).",
+      "acao": "Não mudar nada ainda: manter a preparação para 1º/01/2027 (sistemas, notas com CBS/IBS, cadastros) e aguardar a decisão do STF, que vamos acompanhar.",
+      "fonte_nome": "Ministério da Fazenda · Nota conjunta Fazenda, AGU e CGIBS (19/12/2026)",
+      "fonte_url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria",
+      "comunicado": "Prezado(a) cliente,\n\nNo sábado, 19/12/2026, o Ministério da Fazenda, a AGU (Advocacia-Geral da União) e o Comitê Gestor do IBS publicaram uma nota conjunta: eles vão propor ao STF (Supremo Tribunal Federal) um acordo para adiar o início da cobrança dos novos impostos da Reforma Tributária para 1º de março de 2027. Mas atenção: isso ainda é só uma proposta. Enquanto o STF não aprovar, a data que vale continua sendo 1º de janeiro de 2027.\n\n1) O que foi pedido\nAs confederações nacionais que representam os setores da economia pediram mais tempo para as empresas ajustarem seus sistemas. O governo e o Comitê do IBS aceitaram e vão levar um acordo ao STF, nos processos que discutem o início da Reforma.\n\n2) O que muda se o STF aprovar\nJaneiro e fevereiro de 2027 continuam como meses de teste. A cobrança de verdade da CBS (o novo imposto federal que substitui o PIS e a Cofins), do IBS (o novo imposto de estados e municípios) e do Imposto Seletivo começa em 1º de março de 2027. Até 28 de fevereiro de 2027 continuam valendo o PIS, a Cofins, o IPI e o IOF-Seguros.\nExemplo: uma loja que vende em janeiro de 2027 continuaria pagando PIS e Cofins sobre essa venda, como faz hoje, se o acordo for aprovado.\n\n3) O que vale hoje\nNada foi adiado ainda. A própria nota diz que, até o STF aprovar o acordo, continua valendo o início em 1º de janeiro de 2027 e que as empresas devem continuar se preparando. A nota também diz que o acordo não suspende a cobrança de tributos.\n\n4) Um alívio para 2027\nSegundo a nota, em 2027 o foco será orientar as empresas e corrigir erros, e não punir de cara.\n\nO que fazer agora\n• Não pare a preparação: sistema de vendas, notas fiscais com os campos da CBS e do IBS e cadastros de produtos precisam estar prontos para 1º/01/2027.\n• Não mude preços nem contratos contando com o adiamento antes da decisão do STF.\n• Nós vamos acompanhar o STF e avisar assim que houver decisão.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "card_tema": "Reforma Tributária",
+      "card_titulo": "Reforma pode atrasar",
+      "card_destaque": "Proposta vai ao STF",
+      "card_sub": "Governo e Comitê do IBS vão pedir ao STF que a cobrança da CBS e do IBS comece só em março de 2027. Até o STF decidir, continua valendo o início em 1º de janeiro.",
+      "card_pontos": [
+        "Proposta: cobrança da CBS e do IBS a partir de **01/03/2027**",
+        "Janeiro e fevereiro seriam só de teste",
+        "PIS, Cofins e IPI seguiriam até 28/02/2027",
+        "Depende de aprovação do STF",
+        "Até lá, vale o início em **01/01/2027**"
+      ],
+      "card_quando": "Só passa a valer se o STF aprovar o acordo",
+      "card_acao": "Manter a preparação para 1º de janeiro e aguardar a decisão do STF",
+      "fonte_card": "Nota conjunta Fazenda, AGU e CGIBS (19/12/2026)",
+      "secoes": [
+        {
+          "t": "1. O que foi anunciado",
+          "p": [
+            "O Ministério da Fazenda, a AGU e o Comitê Gestor do IBS aceitaram o pedido das **confederações nacionais** de todos os setores econômicos.",
+            "Eles vão propor ao **STF** um acordo judicial nos processos que questionam o início da Reforma em 1º de janeiro de 2027."
+          ],
+          "art": "Nota conjunta de 19/12/2026"
+        },
+        {
+          "t": "2. Se o STF aprovar: cobrança em março",
+          "p": [
+            "Os testes continuam em **janeiro e fevereiro de 2027**.",
+            "A cobrança plena da CBS, do IBS e do Imposto Seletivo começa em **1º de março de 2027**.",
+            "PIS, Cofins, IPI e IOF-Seguros continuam valendo até **28 de fevereiro de 2027**."
+          ],
+          "ex": "Uma venda feita em janeiro de 2027 continuaria pagando PIS e Cofins, como hoje.",
+          "art": "Nota conjunta de 19/12/2026"
+        },
+        {
+          "t": "3. Enquanto isso, nada mudou",
+          "p": [
+            "Até o STF aprovar, **continua valendo 1º de janeiro de 2027**. As empresas devem seguir se preparando para essa data.",
+            "O acordo **não suspende a cobrança** de tributos."
+          ],
+          "lista": [
+            "Sistemas e notas fiscais prontos para CBS e IBS",
+            "Cadastro de produtos e serviços revisado",
+            "Preços e contratos sem mudança até a decisão"
+          ],
+          "art": "Nota conjunta de 19/12/2026"
+        },
+        {
+          "t": "4. Orientação antes de punição",
+          "p": [
+            "Segundo a nota, em 2027 serão priorizadas a **orientação** e a **correção de erros**."
+          ],
+          "art": "Nota conjunta de 19/12/2026"
+        },
+        {
+          "t": "Quando passa a valer",
+          "p": [
+            "Ainda **não está valendo**. Só muda se o STF homologar o acordo. Até lá, o calendário oficial continua com início em **1º de janeiro de 2027**."
+          ]
+        }
+      ],
+      "quadro": null,
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-18-irpf-lote-residual-22-12",
+      "setor": "fiscal",
+      "data": "2026-12-18",
+      "impacto": "baixo",
+      "multa": false,
+      "titulo": "Restituição do Imposto de Renda: consulta ao lote residual abre em 22/12 e o dinheiro cai em 30/12/2026",
+      "orgao": "Receita Federal",
+      "resumo": "A Receita Federal anunciou em 18/12/2026 que a consulta ao lote residual de restituição do IRPF 2026 (Imposto de Renda da pessoa física) abre a partir das 9h de terça-feira, 22/12/2026. São 141.594 restituições, somando R$ 498.500.863,31, com crédito na conta ao longo de 30/12/2026. O lote inclui declarações de 2026 entregues fora do prazo que tiveram pendências resolvidas (por exemplo, que saíram da malha) e restituições de anos anteriores. O dinheiro só é pago em conta do próprio titular; se der erro no banco, o reagendamento é feito pelo Banco do Brasil em até 1 ano.",
+      "quem": "Sócios, empregados e demais pessoas físicas que ainda esperam restituição do IR 2026 ou de anos anteriores.",
+      "acao": "A partir de 22/12, consultar no site ou aplicativo da Receita (Meu Imposto de Renda > Consultar minha restituição) se a restituição saiu.",
+      "fonte_nome": "Ministério da Fazenda · Receita Federal (18/12/2026)",
+      "fonte_url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-na-terca-feira-22-12",
+      "comunicado": "Prezado(a) cliente,\n\nA Receita Federal anunciou em 18/12/2026 o último lote de restituição do Imposto de Renda do ano, o chamado lote residual. A consulta abre na terça-feira, 22/12/2026, a partir das 9h, e o dinheiro cai na conta em 30/12/2026. Vale para você, sócio, e também é uma boa notícia para passar aos seus funcionários.\n\n1) Quem entra neste lote\nSão 141.594 restituições, somando cerca de R$ 498,5 milhões. Entram declarações de 2026 entregues fora do prazo que já resolveram pendências (por exemplo, quem caiu na malha e acertou) e restituições atrasadas de anos anteriores. Idosos, pessoas com deficiência ou doença grave e professores têm prioridade.\n\n2) Como consultar\nNo site ou no aplicativo da Receita: Meu Imposto de Renda > Consultar minha restituição. Também dá para ver no e-CAC, no extrato da declaração.\nExemplo: você corrigiu a declaração que estava na malha em outubro. A partir de 22/12, confira se seu nome está neste lote.\n\n3) Cuidado com a conta bancária\nO dinheiro só é pago em conta do próprio titular. Se a conta informada estiver errada ou encerrada, o valor fica disponível por 1 ano no Banco do Brasil para reagendar (portal bb.com.br/irpf). Depois disso, o pedido é feito no e-CAC.\n\nO que fazer agora\n• A partir de 22/12, consulte a sua restituição no site ou aplicativo da Receita.\n• Se não estiver no lote e você tiver pendência, fale com a gente para verificarmos a declaração.\n• Desconfie de mensagens pedindo taxa para liberar restituição: a Receita não cobra nada.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "card_tema": "Imposto de Renda",
+      "card_titulo": "Restituição do IR",
+      "card_destaque": "Último lote do ano",
+      "card_sub": "A Receita libera em 22/12 a consulta ao lote residual de restituição do Imposto de Renda. O dinheiro cai na conta do titular em 30/12.",
+      "card_pontos": [
+        "Consulta a partir de **22/12/2026**, às 9h",
+        "Crédito na conta em **30/12/2026**",
+        "141.594 restituições neste lote",
+        "Inclui quem saiu da malha e anos anteriores",
+        "Pagamento só em conta do próprio titular"
+      ],
+      "card_quando": "Consulta a partir de 22/12/2026; crédito em 30/12/2026",
+      "card_acao": "Consultar no site ou aplicativo da Receita se a sua restituição saiu",
+      "fonte_card": "Receita Federal (18/12/2026)",
+      "secoes": [
+        {
+          "t": "1. Datas do lote",
+          "p": [
+            "Consulta a partir das **9h de 22/12/2026**.",
+            "Crédito na conta ao longo de **30/12/2026**."
+          ],
+          "art": "Notícia da Receita Federal de 18/12/2026"
+        },
+        {
+          "t": "2. Quem recebe",
+          "p": [
+            "São **141.594** restituições, somando **R$ 498.500.863,31**.",
+            "Entram declarações de 2026 entregues fora do prazo que tiveram pendências resolvidas e restituições de anos anteriores. Idosos, pessoas com deficiência ou doença grave e professores têm prioridade."
+          ],
+          "ex": "Quem saiu da malha fina depois de corrigir a declaração pode estar neste lote.",
+          "art": "Notícia da Receita Federal de 18/12/2026"
+        },
+        {
+          "t": "3. Como consultar e receber",
+          "p": [
+            "Site ou aplicativo da Receita: **Meu Imposto de Renda > Consultar minha restituição**, ou o extrato no e-CAC.",
+            "Pagamento só em conta do **próprio titular**. Se der erro no banco, reagende pelo Banco do Brasil em até **1 ano**."
+          ],
+          "art": "Notícia da Receita Federal de 18/12/2026"
+        },
+        {
+          "t": "Quando passa a valer",
+          "p": [
+            "Consulta a partir de **22/12/2026**; dinheiro na conta em **30/12/2026**."
+          ]
+        }
+      ],
+      "quadro": null,
       "cliente": false,
       "aguardando": true
     }
