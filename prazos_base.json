@@ -290,6 +290,16 @@
   "fonte_nome": "Receita Federal (gov.br)"
  },
  {
+  "id": "2027-01-29-opcao-simei",
+  "data": "2027-01-29",
+  "titulo": "MEI: último dia para pedir entrada no Simei (MEI) para 2027",
+  "tipo": "declaracao",
+  "area": "fiscal",
+  "detalhe": "Quem quer ser MEI em 2027, ou voltar a ser MEI, faz o pedido no Portal do Simples Nacional até 29/01/2027. Em 2027 o limite do MEI sobe de R$ 81 mil para R$ 110 mil por ano (Lei Complementar nº 238/2026). Quem passou de R$ 81 mil em até 20% em 2026 (faturou até R$ 97,2 mil) continua no Simei automaticamente; quem faturou acima disso, mas até R$ 110 mil, pode pedir o retorno em janeiro. Data informada pelo Ministério do Empreendedorismo.",
+  "fonte_url": "https://www.gov.br/memp/pt-br/assuntos/noticias/meis-e-pequenos-negocios-devem-ficar-atentos-aos-prazos-de-janeiro",
+  "fonte_nome": "Ministério do Empreendedorismo (gov.br/memp)"
+ },
+ {
   "id": "2027-02-05-salario-5-dia-util",
   "data": "2027-02-05",
   "titulo": "Pagamento dos salários de janeiro/2027: até o 5º dia útil",
