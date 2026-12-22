@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-22T10:49:52Z",
+  "gerado_em": "2026-12-22T19:51:56Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -313,15 +313,6 @@
       "fonte_nome": "Seplad-PA"
     },
     {
-      "data": "2027-01-01",
-      "titulo": "Início previsto da CBS e do IBS; 3ª fase da DeRE",
-      "id": "2027-01-01-cbs",
-      "tipo": "reforma",
-      "detalhe": "Começam CBS e IBS no Simples e as novas regras da Reforma. Atualizado em 20/12/2026: Fazenda, AGU e Comitê Gestor do IBS vão propor ao STF adiar a cobrança plena para 01/03/2027 (nota conjunta de 19/12/2026); até o STF homologar o acordo, continua valendo 01/01/2027.",
-      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
-      "fonte_nome": "Receita Federal"
-    },
-    {
       "id": "2027-01-01-feriado-ano-novo",
       "data": "2027-01-01",
       "titulo": "Confraternização Universal – Ano-Novo (feriado nacional)",
@@ -340,6 +331,16 @@
       "detalhe": "O salário do mês trabalhado deve ser pago até o 5º dia útil do mês seguinte. Na contagem, o sábado conta como dia útil; domingos e feriados não contam (se houver feriado municipal na sua cidade, o prazo passa um dia). Atrasar pode gerar multa na fiscalização e cobrança do sindicato.",
       "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
       "fonte_nome": "Planalto · CLT, art. 459 (planalto.gov.br)"
+    },
+    {
+      "id": "2027-01-10-perdao-mei-conferir",
+      "data": "2027-01-10",
+      "titulo": "MEI: conferir no Regularize se as dívidas do INSS (código 1573) foram perdoadas",
+      "tipo": "outros",
+      "area": "fiscal",
+      "detalhe": "Perdão automático da Lei Complementar nº 238/2026 para a contribuição do INSS do MEI vencida até 13/10/2026, a partir de 01/01/2027. A PGFN orienta conferir até 10/01/2027 se o extrato ficou zerado. Para manter o perdão, o MEI ativo precisa pagar em dia os DAS-MEI de janeiro a junho de 2027 (vencimentos de 20/02 a 20/07/2027).",
+      "fonte_url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
+      "fonte_nome": "PGFN · Perdão de dívidas do MEI (22/12/2026)"
     },
     {
       "id": "2027-01-15-efd-contribuicoes-202611",
@@ -500,15 +501,6 @@
       "fonte_nome": "Ministério do Empreendedorismo (gov.br/memp)"
     },
     {
-      "data": "2027-02-02",
-      "titulo": "Início da cobrança do Imposto Seletivo",
-      "id": "2027-02-02-is",
-      "tipo": "reforma",
-      "detalhe": "Início previsto da cobrança do Imposto Seletivo.",
-      "fonte_url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-federal-define-aliquotas-do-imposto-seletivo-para-2027-por-meio-de-medida-provisoria",
-      "fonte_nome": "Ministério da Fazenda"
-    },
-    {
       "id": "2027-02-05-salario-5-dia-util",
       "data": "2027-02-05",
       "titulo": "Pagamento dos salários de janeiro/2027: até o 5º dia útil",
@@ -640,10 +632,10 @@
     {
       "id": "2027-02-26-cbs-ibs-estimativa-202701",
       "data": "2027-02-26",
-      "titulo": "CBS e IBS de janeiro/2027: pagamento do valor estimado (ou do saldo inteiro)",
+      "titulo": "CBS e IBS de janeiro/2027: pagamento estimado (provavelmente sem efeito após o adiamento)",
       "tipo": "reforma",
       "area": "fiscal",
-      "detalhe": "Regra provisória do Ato Conjunto RFB/CGIBS nº 15/2026: até o último dia útil do mês seguinte a empresa do regime regular paga a estimativa da CBS e do IBS (débitos das vendas menos créditos das compras). Quem pagar o saldo inteiro nesta data fica dispensado da estimativa. Data calculada pela regra oficial (último dia útil de fevereiro/2027).",
+      "detalhe": "Atualizado em 22/12/2026: com o acordo homologado pelo STF em 21/12/2026, a cobrança da CBS e do IBS só começa em 01/03/2027 e em janeiro vale o sistema em vigor em 31/12/2026; aguardamos a Receita e o Comitê Gestor ajustarem o Ato Conjunto RFB/CGIBS nº 15/2026. Regra provisória do Ato Conjunto RFB/CGIBS nº 15/2026: até o último dia útil do mês seguinte a empresa do regime regular paga a estimativa da CBS e do IBS (débitos das vendas menos créditos das compras). Quem pagar o saldo inteiro nesta data fica dispensado da estimativa. Data calculada pela regra oficial (último dia útil de fevereiro/2027).",
       "fonte_url": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
       "fonte_nome": "CGIBS · Ato Conjunto RFB/CGIBS nº 15/2026"
     },
@@ -673,6 +665,26 @@
       "detalhe": "Empresas do Lucro Real anual pagam a estimativa mensal até o último dia útil do mês seguinte. Data calculada pela regra oficial; a tarefa diária confere com a Agenda Tributária do mês.",
       "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/CSLL",
       "fonte_nome": "Receita Federal (gov.br)"
+    },
+    {
+      "data": "2027-03-01",
+      "titulo": "Início da cobrança da CBS e do IBS (adiado para 01/03/2027)",
+      "id": "2027-01-01-cbs",
+      "tipo": "reforma",
+      "detalhe": "Prazo alterado por decisão do STF de 21/12/2026 (ministro Dias Toffoli, ADIs 8.053 e 8.071), que homologou acordo da AGU: a cobrança da CBS e das novas alíquotas do IBS começa em 01/03/2027, data excepcional e improrrogável; até lá vale o sistema de impostos em vigor em 31/12/2026. Falta o referendo do Plenário do STF. Antes: 01/01/2027.",
+      "fonte_url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
+      "fonte_nome": "AGU · Ministro Toffoli homologa acordo (21/12/2026)",
+      "area": "fiscal"
+    },
+    {
+      "data": "2027-03-01",
+      "titulo": "Início da cobrança do Imposto Seletivo (adiado para 01/03/2027)",
+      "id": "2027-02-02-is",
+      "tipo": "reforma",
+      "detalhe": "Prazo alterado por decisão do STF de 21/12/2026 (ADIs 8.053 e 8.071): o acordo homologado fixa 01/03/2027 também para o início da cobrança do Imposto Seletivo. Falta o referendo do Plenário do STF.",
+      "fonte_url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
+      "fonte_nome": "AGU · Ministro Toffoli homologa acordo (21/12/2026)",
+      "area": "fiscal"
     },
     {
       "data": "2027-03-01",
@@ -4980,11 +4992,11 @@
       "data": "2026-12-19",
       "impacto": "alto",
       "multa": false,
-      "titulo": "Reforma Tributária: governo e Comitê do IBS vão propor ao STF adiar o início da cobrança para 1º/03/2027 — por enquanto, continua valendo 1º/01/2027",
+      "titulo": "Reforma Tributária: governo e Comitê do IBS propõem ao STF adiar o início da cobrança para 1º/03/2027 (acordo homologado em 21/12/2026)",
       "orgao": "Ministério da Fazenda, AGU e Comitê Gestor do IBS",
-      "resumo": "Em nota conjunta de 19/12/2026, o Ministério da Fazenda, a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS informaram que aceitaram o pedido das confederações nacionais de todos os setores econômicos e vão propor ao STF (Supremo Tribunal Federal) um acordo judicial nos processos que questionam o início da Reforma em 1º de janeiro de 2027. Se o STF homologar o acordo, o período de testes vai até 1º de março de 2027, quando começa de vez a cobrança da CBS, do IBS e do Imposto Seletivo; o PIS, a Cofins, o IPI e o IOF-Seguros seguem em vigor até 28 de fevereiro de 2027. A nota é clara: até o STF aprovar o acordo, continua valendo o calendário de 1º de janeiro de 2027, e as empresas devem seguir se preparando para essa data. A nota também diz que o acordo não suspende a cobrança de tributos e que em 2027 a prioridade será orientar e corrigir erros.",
+      "resumo": "Atualizado em 22/12/2026: em 21/12/2026 o ministro Dias Toffoli (STF) homologou o acordo nas ADIs 8.053 e 8.071 (notícia da AGU); a cobrança da CBS, do IBS e do Imposto Seletivo passa a começar em 1º/03/2027 e até lá vale o sistema em vigor em 31/12/2026 (falta só o referendo do Plenário). Em nota conjunta de 19/12/2026, o Ministério da Fazenda, a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS informaram que aceitaram o pedido das confederações nacionais de todos os setores econômicos e vão propor ao STF (Supremo Tribunal Federal) um acordo judicial nos processos que questionam o início da Reforma em 1º de janeiro de 2027. Se o STF homologar o acordo, o período de testes vai até 1º de março de 2027, quando começa de vez a cobrança da CBS, do IBS e do Imposto Seletivo; o PIS, a Cofins, o IPI e o IOF-Seguros seguem em vigor até 28 de fevereiro de 2027. A nota é clara: até o STF aprovar o acordo, continua valendo o calendário de 1º de janeiro de 2027, e as empresas devem seguir se preparando para essa data. A nota também diz que o acordo não suspende a cobrança de tributos e que em 2027 a prioridade será orientar e corrigir erros.",
       "quem": "Todas as empresas que emitem nota fiscal e calculam CBS e IBS (Lucro Presumido, Lucro Real e quem optou pelo regime regular no Simples).",
-      "acao": "Não mudar nada ainda: manter a preparação para 1º/01/2027 (sistemas, notas com CBS/IBS, cadastros) e aguardar a decisão do STF, que vamos acompanhar.",
+      "acao": "Acordo já homologado em 21/12/2026: em janeiro e fevereiro de 2027 seguir com PIS, Cofins, ICMS e ISS como hoje e terminar os ajustes até 1º/03/2027.",
       "fonte_nome": "Ministério da Fazenda · Nota conjunta Fazenda, AGU e CGIBS (19/12/2026)",
       "fonte_url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria",
       "comunicado": "Prezado(a) cliente,\n\nNo sábado, 19/12/2026, o Ministério da Fazenda, a AGU (Advocacia-Geral da União) e o Comitê Gestor do IBS publicaram uma nota conjunta: eles vão propor ao STF (Supremo Tribunal Federal) um acordo para adiar o início da cobrança dos novos impostos da Reforma Tributária para 1º de março de 2027. Mas atenção: isso ainda é só uma proposta. Enquanto o STF não aprovar, a data que vale continua sendo 1º de janeiro de 2027.\n\n1) O que foi pedido\nAs confederações nacionais que representam os setores da economia pediram mais tempo para as empresas ajustarem seus sistemas. O governo e o Comitê do IBS aceitaram e vão levar um acordo ao STF, nos processos que discutem o início da Reforma.\n\n2) O que muda se o STF aprovar\nJaneiro e fevereiro de 2027 continuam como meses de teste. A cobrança de verdade da CBS (o novo imposto federal que substitui o PIS e a Cofins), do IBS (o novo imposto de estados e municípios) e do Imposto Seletivo começa em 1º de março de 2027. Até 28 de fevereiro de 2027 continuam valendo o PIS, a Cofins, o IPI e o IOF-Seguros.\nExemplo: uma loja que vende em janeiro de 2027 continuaria pagando PIS e Cofins sobre essa venda, como faz hoje, se o acordo for aprovado.\n\n3) O que vale hoje\nNada foi adiado ainda. A própria nota diz que, até o STF aprovar o acordo, continua valendo o início em 1º de janeiro de 2027 e que as empresas devem continuar se preparando. A nota também diz que o acordo não suspende a cobrança de tributos.\n\n4) Um alívio para 2027\nSegundo a nota, em 2027 o foco será orientar as empresas e corrigir erros, e não punir de cara.\n\nO que fazer agora\n• Não pare a preparação: sistema de vendas, notas fiscais com os campos da CBS e do IBS e cadastros de produtos precisam estar prontos para 1º/01/2027.\n• Não mude preços nem contratos contando com o adiamento antes da decisão do STF.\n• Nós vamos acompanhar o STF e avisar assim que houver decisão.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
@@ -4997,9 +5009,9 @@
         "Janeiro e fevereiro seriam só de teste",
         "PIS, Cofins e IPI seguiriam até 28/02/2027",
         "Depende de aprovação do STF",
-        "Até lá, vale o início em **01/01/2027**"
+        "Atualização: STF homologou em 21/12/2026"
       ],
-      "card_quando": "Só passa a valer se o STF aprovar o acordo",
+      "card_quando": "Acordo homologado pelo STF em 21/12/2026",
       "card_acao": "Manter a preparação para 1º de janeiro e aguardar a decisão do STF",
       "fonte_card": "Nota conjunta Fazenda, AGU e CGIBS (19/12/2026)",
       "secoes": [
@@ -5111,6 +5123,189 @@
           "p": [
             "Consulta a partir de **22/12/2026**; dinheiro na conta em **30/12/2026**."
           ]
+        }
+      ],
+      "quadro": null,
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-21-stf-homologa-adiamento-reforma",
+      "setor": "fiscal",
+      "data": "2026-12-21",
+      "impacto": "alto",
+      "multa": false,
+      "titulo": "STF aprova o acordo: cobrança da CBS, do IBS e do Imposto Seletivo fica para 1º/03/2027; até lá valem as regras de 2026",
+      "orgao": "Supremo Tribunal Federal (ministro Dias Toffoli) e Advocacia-Geral da União",
+      "resumo": "Na segunda-feira, 21/12/2026, o ministro Dias Toffoli, do STF (Supremo Tribunal Federal), homologou (aprovou) o acordo apresentado pela AGU (Advocacia-Geral da União) nas ADIs 8.053 e 8.071, segundo notícia oficial da AGU publicada no mesmo dia. O acordo fixa 1º de março de 2027 como data \"excepcional e improrrogável\" para começar a cobrança da CBS (o novo imposto federal que substitui o PIS e a Cofins), das novas alíquotas do IBS (o novo imposto de estados e municípios) e do Imposto Seletivo. Até lá, continua valendo o sistema de impostos em vigor em 31/12/2026. A decisão vale na hora, para todo o país, mas ainda será levada para confirmação (referendo) do Plenário do STF, sem data divulgada. O acordo também faz de 2027 um ano de adaptação e \"conformidade assistida\" (foco em orientar e corrigir erros), mas os impostos continuam tendo de ser pagos normalmente.",
+      "quem": "Todas as empresas que emitem nota fiscal, principalmente Lucro Presumido, Lucro Real e quem optou por pagar CBS e IBS por fora do Simples.",
+      "acao": "Em janeiro e fevereiro de 2027 continuar calculando e pagando PIS, Cofins, ICMS e ISS como hoje; usar o tempo extra para terminar os ajustes de sistema e cadastro até 1º/03/2027.",
+      "fonte_nome": "Advocacia-Geral da União · notícia de 21/12/2026",
+      "fonte_url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
+      "comunicado": "Prezado(a) cliente,\n\nNa segunda-feira, 21/12/2026, o ministro Dias Toffoli, do STF (Supremo Tribunal Federal), aprovou o acordo que adia o começo da cobrança dos novos impostos da Reforma Tributária. A informação é da AGU (Advocacia-Geral da União), que apresentou o acordo. Isso importa porque, em vez de mudar tudo em 1º de janeiro, a sua empresa ganha mais dois meses para se ajustar.\n\n1) A nova data: 1º de março de 2027\nA cobrança da CBS (o novo imposto federal que substitui o PIS e a Cofins), das novas alíquotas do IBS (o novo imposto de estados e municípios) e do Imposto Seletivo começa em 1º de março de 2027. O acordo chama essa data de \"excepcional e improrrogável\", ou seja, não deve haver novo adiamento.\n\n2) Janeiro e fevereiro: tudo como em 2026\nAté 1º de março vale o sistema de impostos que está em vigor em 31/12/2026. Na prática, a empresa continua com PIS, Cofins, ICMS e ISS como faz hoje.\nExemplo: uma loja de materiais que vender em janeiro de 2027 calcula os impostos dessa venda do mesmo jeito que calculou em dezembro.\n\n3) Imposto continua sendo pago\nO acordo diz que 2027 será um ano de adaptação, com foco em orientar e corrigir erros, mas \"sem prejuízo\" do pagamento dos impostos. Ou seja: nada de deixar de pagar guia por causa do adiamento.\n\n4) Ainda falta uma confirmação\nA decisão já vale para todo o país, mas será levada ao Plenário do STF (todos os ministros) para ser confirmada. Ainda não há data para isso. Também falta a Receita Federal e o Comitê Gestor do IBS ajustarem os prazos e regras que já tinham publicado para janeiro, como o pagamento estimado da CBS e do IBS. Vamos acompanhar e avisar.\n\nO que fazer agora\n• Em janeiro e fevereiro de 2027, continue emitindo nota e pagando impostos como hoje.\n• Use o tempo extra para terminar de ajustar o sistema de nota fiscal e o cadastro de produtos e serviços até 1º/03/2027.\n• Não deixe de pagar nenhuma guia: o adiamento não perdoa nem suspende impostos.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "card_tema": "Reforma Tributária",
+      "card_titulo": "Reforma adiada pelo STF",
+      "card_destaque": "Começa em março de 2027",
+      "card_sub": "O STF aprovou o acordo que adia a cobrança da CBS, do IBS e do Imposto Seletivo. Em janeiro e fevereiro, sua empresa segue pagando os impostos como em 2026.",
+      "card_pontos": [
+        "Nova data da cobrança: **01/03/2027**",
+        "Janeiro e fevereiro seguem as regras de 2026",
+        "PIS, Cofins, ICMS e ISS continuam como hoje até lá",
+        "Ainda falta a confirmação do Plenário do STF",
+        "Impostos continuam sendo pagos normalmente"
+      ],
+      "card_quando": "Decisão de 21/12/2026, válida já; cobrança nova a partir de 1º de março de 2027",
+      "card_acao": "Seguir como hoje em janeiro e fevereiro e terminar os ajustes até março",
+      "fonte_card": "AGU · notícia de 21/12/2026 (ADIs 8.053 e 8.071)",
+      "secoes": [
+        {
+          "t": "1. A nova data: 1º de março de 2027",
+          "p": [
+            "O acordo homologado pelo ministro Dias Toffoli fixa **1º de março de 2027** como data \"excepcional e improrrogável\" para começar a cobrança da **CBS**, das novas alíquotas do **IBS** e do **Imposto Seletivo**."
+          ],
+          "art": "Acordo homologado nas ADIs 8.053 e 8.071 (notícia da AGU de 21/12/2026)"
+        },
+        {
+          "t": "2. Janeiro e fevereiro: regras de 2026",
+          "p": [
+            "Até 1º de março, continua valendo o sistema de impostos em vigor em **31/12/2026**.",
+            "A empresa segue com PIS, Cofins, ICMS e ISS do mesmo jeito que hoje."
+          ],
+          "ex": "Uma oficina que fizer um serviço em fevereiro de 2027 emite a nota e paga o ISS como já faz.",
+          "art": "Acordo homologado (notícia da AGU de 21/12/2026)"
+        },
+        {
+          "t": "3. 2027 será ano de adaptação, mas imposto é pago",
+          "p": [
+            "O acordo define 2027 como período de **adaptação** e \"conformidade tributária assistida\": o foco é orientar, prevenir e corrigir erros.",
+            "Isso não dispensa o pagamento dos impostos."
+          ],
+          "art": "Acordo homologado (notícia da AGU de 21/12/2026)"
+        },
+        {
+          "t": "4. O que ainda falta",
+          "p": [
+            "A decisão tem efeito imediato e vale para todo o país, mas será levada ao **Plenário do STF** para confirmação, ainda sem data.",
+            "Também falta a Receita Federal e o Comitê Gestor do IBS ajustarem os prazos já publicados para janeiro (como o pagamento estimado do Ato Conjunto RFB/CGIBS nº 15/2026)."
+          ],
+          "art": "Notícia da AGU de 21/12/2026"
+        },
+        {
+          "t": "Quando passa a valer",
+          "p": [
+            "A decisão vale desde **21/12/2026**. A cobrança dos novos impostos começa em **1º/03/2027**."
+          ],
+          "art": "ADIs 8.053 e 8.071"
+        }
+      ],
+      "quadro": {
+        "titulo": "Acordo no STF (ADIs 8.053 e 8.071)",
+        "sub": "Reforma: o que mudou no calendário",
+        "por_parte": 5,
+        "linhas": [
+          {
+            "tema": "Início da CBS",
+            "art": "acordo",
+            "antes": "Cobrança a partir de **1º/01/2027**",
+            "agora": "Cobrança a partir de **1º/03/2027**"
+          },
+          {
+            "tema": "Novas alíquotas do IBS",
+            "art": "acordo",
+            "antes": "Valiam a partir de **1º/01/2027**",
+            "agora": "Valem a partir de **1º/03/2027**"
+          },
+          {
+            "tema": "Imposto Seletivo",
+            "art": "acordo",
+            "antes": "Cobrança prevista a partir de fevereiro de 2027",
+            "agora": "Cobrança a partir de **1º/03/2027**"
+          },
+          {
+            "tema": "Janeiro e fevereiro/2027",
+            "art": "acordo",
+            "antes": "Já com as regras novas da Reforma",
+            "agora": "Vale o sistema em vigor em **31/12/2026**"
+          },
+          {
+            "tema": "Ano de 2027",
+            "art": "acordo",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Ano de **adaptação** e conformidade assistida, com impostos pagos normalmente"
+          }
+        ]
+      },
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-22-perdao-dividas-mei-automatico",
+      "setor": "fiscal",
+      "data": "2026-12-22",
+      "impacto": "alto",
+      "multa": false,
+      "titulo": "MEI: dívidas do INSS vencidas até 13/10/2026 serão perdoadas automaticamente a partir de 1º/01/2027 — mas é preciso pagar o DAS em dia de janeiro a junho",
+      "orgao": "Procuradoria-Geral da Fazenda Nacional (PGFN) e Receita Federal",
+      "resumo": "A PGFN (Procuradoria-Geral da Fazenda Nacional, que cobra as dívidas com a União) informou em 22/12/2026 que o perdão das dívidas do MEI (Microempreendedor Individual) previsto na Lei Complementar nº 238/2026 será automático e gratuito a partir de 1º/01/2027. Vale para a contribuição do INSS do MEI (código de receita 1573) vencida até 13/10/2026, tanto a já inscrita em dívida ativa (cobrada pela PGFN) quanto a que ainda está na Receita Federal. A orientação é conferir até 10/01/2027 se o extrato ficou zerado no Regularize. Quem continuar MEI precisa pagar em dia o DAS-MEI de janeiro a junho de 2027 (vencimentos de 20/02 a 20/07/2027); se não pagar, o perdão é cancelado e a dívida volta a ser cobrada. Valores já pagos não são devolvidos e quem discute a dívida na Justiça precisa desistir da ação, sem pagar honorários.",
+      "quem": "MEIs (ativos) com DAS atrasado da parte do INSS vencido até 13/10/2026.",
+      "acao": "Conferir até 10/01/2027 se a dívida com código 1573 sumiu do Regularize e pagar em dia todos os DAS-MEI de janeiro a junho de 2027.",
+      "fonte_nome": "PGFN · notícia de 22/12/2026",
+      "fonte_url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
+      "comunicado": "Prezado(a) cliente MEI,\n\nA PGFN (Procuradoria-Geral da Fazenda Nacional, órgão que cobra as dívidas com o governo federal) informou em 22/12/2026 como vai funcionar o perdão das dívidas do MEI (Microempreendedor Individual) criado pela Lei Complementar nº 238/2026. A boa notícia: é automático. Mas existe uma condição que, se não for cumprida, faz a dívida voltar.\n\n1) Que dívida é perdoada\nA parte do INSS que vem dentro do DAS do MEI (aparece no extrato com o código 1573), vencida até 13 de outubro de 2026. Vale tanto para a dívida que já está na PGFN (dívida ativa) quanto para a que ainda está na Receita Federal.\nExemplo: um MEI que deixou de pagar os DAS de 2024 e 2025 terá a parte do INSS dessas guias cancelada.\n\n2) Não precisa pedir nada\nO cancelamento começa em 1º de janeiro de 2027, direto nos sistemas. Não há taxa e não é preciso contratar advogado. A orientação da PGFN é esperar até 10 de janeiro de 2027 e conferir o extrato no Regularize.\n\n3) A condição: DAS em dia no 1º semestre\nQuem continuar MEI precisa pagar em dia os DAS-MEI de janeiro a junho de 2027, que vencem de 20 de fevereiro a 20 de julho de 2027. Se atrasar, o perdão é cancelado e as dívidas voltam a ser cobradas.\nExemplo: se o DAS de março (vence 20/04/2027) ficar sem pagar, todo o perdão pode ser perdido.\n\n4) O que não volta\nQuem já pagou essas dívidas não recebe o dinheiro de volta. Quem está discutindo a dívida na Justiça precisa desistir da ação, sem pagar honorários.\n\nO que fazer agora\n• Entre no Regularize depois de 10/01/2027 (ou nos peça) e confira se as dívidas com código 1573 sumiram.\n• Pague todos os DAS-MEI de janeiro a junho de 2027 até o dia 20 de cada mês seguinte.\n• Se tem ação na Justiça sobre essas dívidas, fale com a gente antes de qualquer passo.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "card_tema": "MEI",
+      "card_titulo": "Perdão de dívidas do MEI",
+      "card_destaque": "Automático em janeiro",
+      "card_sub": "As dívidas do INSS do MEI vencidas até 13/10/2026 serão canceladas sozinhas a partir de janeiro. Para não perder o perdão, pague em dia o DAS de janeiro a junho de 2027.",
+      "card_pontos": [
+        "Vale para a parte do INSS do DAS (código 1573)",
+        "Cancelamento automático, sem taxa e sem pedido",
+        "Confira o extrato no Regularize até **10/01/2027**",
+        "Pague em dia os DAS de janeiro a junho de 2027",
+        "Atrasou? O perdão é cancelado e a dívida volta"
+      ],
+      "card_quando": "A partir de 1º de janeiro de 2027",
+      "card_acao": "Conferir o extrato no Regularize e pagar o DAS-MEI em dia até julho de 2027",
+      "fonte_card": "PGFN · notícia de 22/12/2026 (LC nº 238/2026)",
+      "secoes": [
+        {
+          "t": "1. Qual dívida é perdoada",
+          "p": [
+            "A contribuição do **INSS** do MEI (código de receita **1573**) vencida até **13/10/2026**.",
+            "Vale para dívidas inscritas em dívida ativa (PGFN) e para as que ainda estão na Receita Federal."
+          ],
+          "art": "Lei Complementar nº 238/2026 (notícia da PGFN de 22/12/2026)"
+        },
+        {
+          "t": "2. Automático e sem custo",
+          "p": [
+            "O cancelamento começa em **1º/01/2027** nos sistemas. Não há taxa nem necessidade de advogado ou contador.",
+            "A PGFN orienta conferir o extrato zerado no Regularize até **10/01/2027**."
+          ],
+          "art": "Notícia da PGFN de 22/12/2026"
+        },
+        {
+          "t": "3. Condição: DAS em dia no 1º semestre de 2027",
+          "p": [
+            "Quem continuar MEI precisa pagar em dia o DAS-MEI de janeiro a junho de 2027, com vencimentos de **20/02 a 20/07/2027**.",
+            "Se não pagar, o perdão é cancelado e as dívidas voltam a ser cobradas."
+          ],
+          "ex": "O DAS de janeiro de 2027 vence em 20/02/2027; o de junho, em 20/07/2027.",
+          "art": "Notícia da PGFN de 22/12/2026"
+        },
+        {
+          "t": "4. Outras regras",
+          "p": [
+            "Valores já pagos não são devolvidos.",
+            "Quem discute a dívida na Justiça precisa desistir da ação, sem pagar honorários."
+          ],
+          "art": "Notícia da PGFN de 22/12/2026"
+        },
+        {
+          "t": "Quando passa a valer",
+          "p": [
+            "A partir de **1º/01/2027**, com conferência até **10/01/2027**."
+          ],
+          "art": "LC nº 238/2026"
         }
       ],
       "quadro": null,
