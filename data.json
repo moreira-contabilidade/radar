@@ -5555,7 +5555,7 @@
             "O início da cobrança dos novos impostos ficou para **1º/03/2027**, data chamada de improrrogável no comunicado.",
             "Até **28/02/2027** continuam PIS, Cofins, IPI e IOF-Seguros; ICMS e ISS seguem as leis do estado e do município."
           ],
-          "art": "Comunicado conjunto RFB/CGIBS de 23/12/2026, item 1"
+          "art": "Comunicado conjunto RFB/CGIBS de 23/12/2026"
         },
         {
           "t": "2. Notas fiscais: campos de CBS e IBS são teste até fevereiro",
@@ -5596,31 +5596,31 @@
         "linhas": [
           {
             "tema": "Início da CBS e do IBS",
-            "art": "item 1",
+            "art": "comunicado",
             "antes": "Cobrança prevista a partir de **1º/01/2027**",
             "agora": "Cobrança só a partir de **1º/03/2027**"
           },
           {
             "tema": "PIS, Cofins, IPI",
-            "art": "item 2",
+            "art": "comunicado",
             "antes": "Seriam trocados pela CBS em janeiro de 2027",
             "agora": "Continuam valendo até **28/02/2027**"
           },
           {
             "tema": "CBS/IBS na nota",
-            "art": "item 3",
+            "art": "comunicado",
             "antes": "Valor seria cobrado a partir de janeiro de 2027",
             "agora": "Só **teste**, sem cobrança, até 28/02/2027"
           },
           {
             "tema": "Programa de Conformidade",
-            "art": "item 4",
+            "art": "AC nº 5/2026",
             "antes": "Sem punição por erros até **31/12/2026**",
             "agora": "Sem punição prorrogada até **28/02/2027**"
           },
           {
             "tema": "Ambiente de testes Beta",
-            "art": "item 9",
+            "art": "comunicado",
             "antes": "Fechado em 14/12/2026 para virar oficial",
             "agora": "Reabre para testes em **04/01/2027**"
           }
