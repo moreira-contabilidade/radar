@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T19:44:57Z",
+  "gerado_em": "2026-12-24T10:53:07Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -321,6 +321,16 @@
       "detalhe": "Feriado nacional. Se a empresa abrir, quem trabalhar tem direito a folga em outro dia ou pagamento em dobro, conforme a lei e a convenção coletiva da categoria.",
       "fonte_url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
       "fonte_nome": "Ministério da Gestão (gov.br)"
+    },
+    {
+      "id": "2027-01-01-licenca-paternidade-10-dias",
+      "data": "2027-01-01",
+      "titulo": "Licença-paternidade de 10 dias e salário-paternidade começam a valer",
+      "tipo": "trabalhista",
+      "area": "dp",
+      "detalhe": "A partir de 1º/01/2027 a licença-paternidade passa a 10 dias (15 em 2028; 20 em 2029, se cumprida a meta fiscal). A empresa paga o salário-paternidade ao empregado e é reembolsada pela Previdência. Estabilidade até 1 mês após a licença. Lei nº 15.371/2026 e Decreto nº 13.213/2026.",
+      "fonte_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm",
+      "fonte_nome": "Decreto nº 13.213/2026"
     },
     {
       "id": "2027-01-07-salario-5-dia-util",
@@ -1950,7 +1960,7 @@
       "impacto": "medio",
       "titulo": "Salário mínimo de 2027: proposta de R$ 1.741 no Orçamento; valor final depende do INPC de novembro",
       "orgao": "Congresso Nacional (Câmara e Senado)",
-      "resumo": "O projeto do Orçamento de 2027 (PLN 24/2026) prevê salário mínimo de R$ 1.741, aumento de 7,4% sobre os R$ 1.621 atuais. O valor final só será confirmado após a divulgação do INPC de novembro.",
+      "resumo": "Atualizado em 24/12/2026: o Decreto nº 13.219, de 23/12/2026 (edição extra do DOU), fixou o salário mínimo que vale a partir de 1º/01/2027. O radar ainda não conseguiu abrir o texto oficial para conferir o valor; confira antes de calcular a folha de janeiro. O projeto do Orçamento de 2027 (PLN 24/2026) prevê salário mínimo de R$ 1.741, aumento de 7,4% sobre os R$ 1.621 atuais. O valor final só será confirmado após a divulgação do INPC de novembro.",
       "quem": "Empresas com empregados no piso e beneficiários vinculados ao mínimo",
       "acao": "Simular o custo da folha com o novo mínimo e atualizar assim que o valor oficial for publicado.",
       "fonte_nome": "Câmara dos Deputados (camara.leg.br)",
@@ -5309,6 +5319,132 @@
         }
       ],
       "quadro": null,
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-23-decreto-13213-licenca-paternidade",
+      "setor": "dp",
+      "data": "2026-12-23",
+      "impacto": "alto",
+      "multa": true,
+      "titulo": "Licença-paternidade passa a 10 dias em 1º/01/2027 e vira salário-paternidade: a empresa paga e é reembolsada (Decreto nº 13.213/2026)",
+      "orgao": "Presidência da República (Decreto nº 13.213/2026) e Previdência Social",
+      "resumo": "O Decreto nº 13.213, de 23/12/2026, regulamenta a Lei nº 15.371/2026 e vale a partir de 1º/01/2027. A licença-paternidade passa a ser de 10 dias em 2027, 15 dias em 2028 e 20 dias em 2029 (os 20 dias dependem do cumprimento da meta fiscal). Durante a licença o empregado recebe o salário-paternidade, igual à remuneração integral: a empresa paga e é reembolsada pela Previdência. O empregado deve avisar a empresa com 30 dias de antecedência e não pode ser demitido sem justa causa desde o início da licença até 1 mês depois do fim; se for, a lei manda pagar em dobro o período. Nas empresas do Programa Empresa Cidadã, a licença ganha mais 15 dias.",
+      "quem": "Todas as empresas com empregados (inclusive ME, EPP e MEI com empregado) e empregadores domésticos.",
+      "acao": "Ajustar a folha e o eSocial para afastamentos por paternidade a partir de 1º/01/2027, guardar a certidão de nascimento ou o termo de adoção e respeitar a estabilidade de 1 mês após a licença.",
+      "fonte_nome": "Decreto nº 13.213/2026 (Portal da Legislação) e Lei nº 15.371/2026 (Planalto)",
+      "fonte_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm",
+      "comunicado": "Prezado(a) cliente,\n\nEm 23/12/2026 o Governo Federal publicou o Decreto nº 13.213, que coloca em prática a nova lei da licença-paternidade (Lei nº 15.371/2026). As regras começam a valer em **1º/01/2027**, ou seja, já para os filhos que nascerem (ou forem adotados) a partir de janeiro. Isso muda a folha de pagamento e traz proteção contra demissão para o pai.\n\n1) A licença do pai fica maior\nHoje o pai tem 5 dias de folga quando o filho nasce. Passa a ser 10 dias em 2027, 15 dias em 2028 e 20 dias em 2029 (os 20 dias só valem se o governo cumprir a meta fiscal). Se a criança tiver deficiência, o prazo aumenta em 1/3.\nExemplo: o filho do seu vendedor nasce em 10/02/2027. Ele fica 10 dias em casa recebendo normalmente.\n\n2) Quem paga: a empresa paga e depois é reembolsada\nNasce o salário-paternidade, um benefício da Previdência Social (INSS). Para o empregado, a empresa paga o valor igual ao salário integral dele, proporcional aos dias da licença, e depois recebe esse valor de volta da Previdência, como já acontece com o salário-maternidade. O reembolso segue as regras da Receita Federal.\nExemplo: funcionário que ganha R$ 3.000 por mês recebe, pelos 10 dias, cerca de R$ 1.000 pagos pela empresa, que depois recupera esse valor.\n\n3) O empregado precisa avisar com 30 dias\nO pai deve avisar a empresa com pelo menos 30 dias de antecedência sobre o período previsto da licença, com atestado médico da data provável do parto (ou documento da Vara da Infância, na adoção). Depois, entrega a certidão de nascimento ou o termo de guarda.\n\n4) Não pode demitir durante a licença e até 1 mês depois\nA lei proíbe a demissão sem justa causa desde o início da licença até 1 mês depois do fim. Se a empresa demitir para impedir a licença, terá de pagar em dobro o período.\nExemplo: licença de 10/02 a 19/02/2027. O funcionário não pode ser demitido sem justa causa até 19/03/2027.\n\n5) Empresa Cidadã: mais 15 dias\nQuem participa do Programa Empresa Cidadã continua dando 15 dias a mais, somados ao novo prazo. Em 2027, o total fica em 25 dias.\n\n6) Férias antecipadas\nO decreto permite antecipar férias individuais do pai por causa do nascimento ou da adoção, mesmo que ele ainda não tenha completado o período para ter férias. Essas férias não podem ser menores que 5 dias corridos.\n\nO que fazer agora\n• Avise a nossa equipe sempre que um funcionário informar que vai ser pai ou adotar.\n• Guarde o atestado com a data provável do parto e, depois, a certidão de nascimento.\n• Não demita o funcionário durante a licença nem no mês seguinte, salvo justa causa.\n• Se a sua empresa é do Programa Empresa Cidadã, conte 25 dias em 2027.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. Licença maior: 10 dias em 2027",
+          "p": [
+            "A licença-paternidade passa a ter **10 dias a partir de 1º/01/2027**, **15 dias a partir de 1º/01/2028** e **20 dias a partir de 1º/01/2029**.",
+            "Os 20 dias só passam a valer se a meta fiscal do governo for cumprida; se não for, ficam para depois. Se a criança tiver deficiência, o prazo aumenta em **1/3**. Se a mãe ou o bebê ficarem internados por complicação do parto, o benefício é prorrogado pelo mesmo tempo."
+          ],
+          "ex": "Filho nasce em março de 2027: o pai tem 10 dias de licença.",
+          "art": "Lei nº 15.371/2026, arts. 11 e 12; Decreto nº 3.048/1999, art. 103-M (incluído pelo Decreto nº 13.213/2026)"
+        },
+        {
+          "t": "2. Salário-paternidade: a empresa paga e é reembolsada",
+          "p": [
+            "Durante a licença o empregado recebe o **salário-paternidade**, igual à **remuneração integral**, proporcional aos dias de licença. Nunca pode ser menor que o salário mínimo proporcional.",
+            "Para o empregado, **quem paga é a empresa**, que depois recebe o valor de volta da Previdência Social, nas regras da Receita Federal. Para empregado doméstico, MEI e outros segurados, quem paga é o INSS diretamente."
+          ],
+          "ex": "Salário de R$ 3.000: a empresa paga cerca de R$ 1.000 pelos 10 dias e recupera esse valor.",
+          "art": "Decreto nº 3.048/1999, arts. 103-E e 103-L (Decreto nº 13.213/2026); Lei nº 15.371/2026, art. 7º"
+        },
+        {
+          "t": "3. Aviso com 30 dias e documentos",
+          "p": [
+            "O empregado deve avisar a empresa com **30 dias de antecedência** sobre o período previsto, com atestado médico da data provável do parto ou documento da Vara da Infância (adoção).",
+            "Depois, entrega a certidão de nascimento ou o termo de guarda para adoção. O pagamento depende desses documentos."
+          ],
+          "art": "Lei nº 15.371/2026, art. 3º; Decreto nº 3.048/1999, art. 103-A, parágrafo único"
+        },
+        {
+          "t": "4. Estabilidade: não pode demitir até 1 mês depois",
+          "p": [
+            "É proibida a demissão sem justa causa desde o **início da licença até 1 mês depois do fim**.",
+            "Se a demissão impedir o pai de tirar a licença, a empresa paga **em dobro** o período da licença."
+          ],
+          "ex": "Licença de 10/02 a 19/02/2027: estabilidade até 19/03/2027.",
+          "art": "Lei nº 15.371/2026, art. 4º"
+        },
+        {
+          "t": "5. Empresa Cidadã e férias antecipadas",
+          "p": [
+            "No Programa Empresa Cidadã a licença ganha mais **15 dias**, além do prazo obrigatório (25 dias em 2027).",
+            "A empresa pode antecipar férias individuais do pai por nascimento ou adoção, mesmo sem o período aquisitivo completo, em período de pelo menos 5 dias corridos. Durante a licença o empregado não pode trabalhar em outro emprego remunerado."
+          ],
+          "art": "Decreto nº 10.854/2021, arts. 137 e 182-J e 182-K (Decreto nº 13.213/2026); Lei nº 15.371/2026, art. 10"
+        },
+        {
+          "t": "Quando passa a valer",
+          "p": [
+            "A lei e o decreto valem a partir de **1º/01/2027**."
+          ],
+          "art": "Lei nº 15.371/2026, art. 14; Decreto nº 13.213/2026, art. 4º"
+        }
+      ],
+      "quadro": {
+        "titulo": "Decreto nº 13.213/2026",
+        "sub": "Licença-paternidade: o que mudou",
+        "por_parte": 5,
+        "linhas": [
+          {
+            "tema": "Duração da licença",
+            "art": "art. 11",
+            "antes": "**5 dias** de licença (ADCT, art. 10, § 1º)",
+            "agora": "**10 dias** em 2027, 15 em 2028 e 20 em 2029"
+          },
+          {
+            "tema": "Quem paga",
+            "art": "art. 103-E",
+            "antes": "Empresa pagava os dias, sem benefício do INSS",
+            "agora": "Salário-paternidade: empresa paga e é **reembolsada**"
+          },
+          {
+            "tema": "Aviso prévio do pai",
+            "art": "art. 3º",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Avisar a empresa com **30 dias** de antecedência"
+          },
+          {
+            "tema": "Estabilidade",
+            "art": "art. 4º",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Sem demissão até **1 mês** após a licença"
+          },
+          {
+            "tema": "Empresa Cidadã",
+            "art": "art. 10",
+            "antes": "5 + 15 dias = **20 dias**",
+            "agora": "10 + 15 dias = **25 dias** em 2027"
+          },
+          {
+            "tema": "Criança com deficiência",
+            "art": "art. 12",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Licença acrescida de **1/3**"
+          }
+        ]
+      },
+      "card_tema": "Departamento Pessoal",
+      "card_titulo": "Licença-paternidade maior",
+      "card_destaque": "10 dias a partir de 2027",
+      "card_sub": "A partir de **1º/01/2027** o pai tem 10 dias de licença, pagos pela empresa como salário-paternidade e reembolsados pela Previdência. O funcionário também ganha proteção contra demissão.",
+      "card_pontos": [
+        "15 dias em 2028 e 20 dias em 2029, se a meta fiscal for cumprida",
+        "A empresa paga o salário integral e é reembolsada",
+        "O pai deve avisar com 30 dias de antecedência",
+        "Sem demissão sem justa causa até 1 mês após a licença",
+        "Empresa Cidadã: mais 15 dias"
+      ],
+      "card_quando": "A partir de 1º/01/2027",
+      "card_acao": "Avise a Moreira quando um funcionário for ser pai ou adotar",
+      "fonte_card": "Decreto nº 13.213/2026 e Lei nº 15.371/2026",
       "cliente": false,
       "aguardando": true
     }
