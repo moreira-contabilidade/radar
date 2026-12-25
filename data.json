@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T19:51:29Z",
+  "gerado_em": "2026-12-25T10:50:26Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -5639,6 +5639,120 @@
       "card_quando": "Cobrança a partir de 1º/03/2027",
       "card_acao": "Mantenha os impostos como hoje em janeiro e fevereiro e continue preenchendo CBS e IBS nas notas.",
       "fonte_card": "Comitê Gestor do IBS · Comunicado conjunto",
+      "cliente": false,
+      "aguardando": true
+    },
+    {
+      "id": "2026-12-18-lc-242-fomento-cultural-residuos",
+      "setor": "fiscal",
+      "data": "2026-12-18",
+      "impacto": "baixo",
+      "multa": false,
+      "titulo": "Lei Complementar nº 242/2026: dinheiro de edital cultural fica fora do Simples e do IR da empresa; novas regras de CBS/IBS para reciclagem e passagens aéreas a partir de 2027",
+      "orgao": "Presidência da República",
+      "resumo": "A Lei Complementar nº 242, de 18/12/2026 (DOU de 18/12/2026, edição extra), mexe em regras do Imposto de Renda e da Reforma Tributária. Dinheiro recebido de editais e leis de incentivo à cultura e ao audiovisual (Pronac, Ancine, Fundo Setorial do Audiovisual, Lei nº 14.903/2024) deixa de entrar no faturamento do Simples Nacional e no cálculo do IRPJ, da CSLL e do IR da pessoa física; a remuneração do próprio beneficiário continua tributada. Para quem coleta e vende resíduos e recicláveis, a CBS e o IBS ficam 'para depois' (diferimento) e quem compra ganha crédito presumido de CBS de 9,5% a partir de 2027. Nas passagens aéreas, vale a alíquota do dia em que o bilhete foi emitido. A maior parte vale a partir de 1º/01/2027.",
+      "quem": "Empresas e pessoas que recebem recursos de editais culturais ou audiovisuais; empresas de reciclagem, coleta e triagem de resíduos e quem compra delas; agências e quem revende passagens aéreas.",
+      "acao": "Se a empresa recebe recurso de edital cultural, separe esse dinheiro no caixa e avise a contabilidade para não somar no faturamento do Simples a partir de 2027. Quem compra ou vende recicláveis deve conversar com a equipe sobre o diferimento e o crédito presumido.",
+      "fonte_nome": "Lei Complementar nº 242, de 18/12/2026 (Presidência da República)",
+      "fonte_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/leis/lcp/lcp242.htm",
+      "comunicado": "Prezado(a) cliente,\n\nNo dia 18/12/2026 saiu a Lei Complementar nº 242/2026. Ela não atinge a maioria das empresas, mas traz mudanças importantes para três grupos: quem recebe dinheiro de edital de cultura, quem trabalha com reciclagem e quem vende passagens aéreas. A maior parte vale a partir de 1º/01/2027.\n\n1) Ganhou edital de cultura? Esse dinheiro não entra no Simples\nO valor recebido de editais e leis de incentivo à cultura e ao audiovisual (como Pronac, Ancine e Fundo Setorial do Audiovisual) não vai mais contar como faturamento da empresa no Simples Nacional, nem entra no Imposto de Renda da empresa (IRPJ) e na CSLL (contribuição sobre o lucro). O cachê ou pagamento que você mesmo recebe pelo trabalho continua sendo tributado. E os gastos pagos com esse dinheiro não podem ser abatidos como despesa.\nExemplo: uma produtora no Simples recebe R$ 80.000 de um edital para gravar um documentário. Esses R$ 80.000 não somam no faturamento do DAS.\n\n2) Reciclagem: o imposto fica para depois\nNa venda de resíduos e recicláveis e nos serviços de coleta, triagem e transporte feitos por coletores incentivados, a CBS (novo imposto federal que substitui o PIS e a Cofins) e o IBS (novo imposto que substitui o ICMS e o ISS) não são pagos na hora: a cobrança fica 'para depois' e passa para quem compra. Quem compra esse material ganha um crédito presumido de CBS de 9,5% a partir de 2027 (um desconto no imposto a pagar).\nExemplo: uma empresa que compra papelão de cooperativa de catadores pode abater um crédito de CBS sobre essa compra.\n\n3) Passagem aérea: vale a alíquota do dia da emissão\nNa venda de passagem aérea, a CBS e o IBS seguem a alíquota que estava valendo no dia em que o bilhete foi emitido, mesmo que o voo seja depois. Taxas cobradas depois (como remarcação) seguem a alíquota do dia da cobrança.\n\n4) Empresas de saúde com parceria com o SUS\nEmpresas com contrato de Parceria para o Desenvolvimento Produtivo (PDP) do SUS podem tirar do cálculo do IRPJ e da CSLL certas receitas desse contrato.\n\nO que fazer agora\n• Se recebe dinheiro de edital cultural, guarde o contrato e o comprovante e avise a nossa equipe.\n• Se compra ou vende recicláveis, fale conosco antes de janeiro para ajustar as notas fiscais.\n• Lembre: pela decisão do STF, a cobrança da CBS e do IBS só começa em 1º/03/2027.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+      "secoes": [
+        {
+          "t": "1. Edital de cultura fora do faturamento",
+          "p": [
+            "Recursos de fomento à cultura e ao audiovisual (Lei nº 14.903/2024, Pronac/Lei nº 8.313/1991, Ancine e Fundo Setorial do Audiovisual) **não entram** na receita bruta do **Simples Nacional** nem no cálculo do IRPJ, da CSLL e do IR da pessoa física.",
+            "Também ficam de fora os rendimentos de aplicação desse dinheiro. A **remuneração própria** do beneficiário continua tributada, e os gastos do projeto não podem ser abatidos."
+          ],
+          "ex": "Produtora recebe R$ 80.000 de edital: esse valor não soma no faturamento do DAS.",
+          "art": "LC nº 242/2026, art. 2º"
+        },
+        {
+          "t": "2. Reciclagem: CBS e IBS diferidos",
+          "p": [
+            "Na venda de resíduos sólidos e nos serviços de coleta, triagem, transporte e logística reversa por coletores incentivados, o pagamento da CBS e do IBS fica **diferido** (adiado) e passa para quem compra.",
+            "Quem compra ganha **crédito presumido** de CBS de **9,5% a partir de 2027**; o de IBS começa em 2029 (1,7%) e chega a 17% em 2033."
+          ],
+          "lista": [
+            "O diferimento acaba se a operação seguinte não tiver nota fiscal ou for isenta.",
+            "Nesse caso, quem comprou paga o imposto adiado."
+          ],
+          "art": "LC nº 214/2025, arts. 170, § 2º, e 170-A (redação da LC nº 242/2026, art. 3º)"
+        },
+        {
+          "t": "3. Passagem aérea: alíquota da emissão",
+          "p": [
+            "Nos voos regulares de passageiros, vale a alíquota de CBS e IBS do **dia da emissão do bilhete**. Cobranças feitas depois seguem a alíquota do dia da cobrança.",
+            "A lei também define o transporte aéreo regional e proíbe crédito de CBS/IBS para quem compra passagem com redução de alíquota."
+          ],
+          "art": "LC nº 214/2025, arts. 10-A, 284 e 287 (redação da LC nº 242/2026)"
+        },
+        {
+          "t": "4. Parceria com o SUS (PDP)",
+          "p": [
+            "Empresas com contrato de **Parceria para o Desenvolvimento Produtivo** do SUS podem deduzir do IRPJ e da CSLL as receitas não operacionais do reconhecimento contábil dos investimentos do parceiro privado."
+          ],
+          "art": "LC nº 242/2026, art. 1º"
+        },
+        {
+          "t": "Quando passa a valer",
+          "p": [
+            "A maior parte vale a partir de **1º/01/2027** (art. 8º, II). Os arts. 4º e 6º valem desde a publicação, em 18/12/2026.",
+            "Pelo acordo homologado no STF, a cobrança da CBS e do IBS só começa em **1º/03/2027**."
+          ],
+          "art": "LC nº 242/2026, art. 8º"
+        }
+      ],
+      "quadro": {
+        "titulo": "Lei Complementar nº 242/2026",
+        "sub": "Cultura, reciclagem e aéreo: o que mudou",
+        "por_parte": 5,
+        "linhas": [
+          {
+            "tema": "Edital cultural",
+            "art": "art. 2º",
+            "antes": "Não havia regra sobre isso na lei",
+            "agora": "Fica **fora** do faturamento do Simples e do IRPJ/CSLL"
+          },
+          {
+            "tema": "Venda de recicláveis",
+            "art": "art. 170-A",
+            "antes": "Não havia regra sobre isso",
+            "agora": "CBS e IBS **diferidos**: quem compra paga depois"
+          },
+          {
+            "tema": "Crédito na reciclagem",
+            "art": "art. 170, § 2º",
+            "antes": "Regra anterior da LC nº 214/2025",
+            "agora": "Crédito presumido de CBS de **9,5%** a partir de 2027"
+          },
+          {
+            "tema": "Passagem aérea",
+            "art": "art. 10-A",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Vale a alíquota do **dia da emissão** do bilhete"
+          },
+          {
+            "tema": "Parceria com o SUS",
+            "art": "art. 1º",
+            "antes": "Não havia regra sobre isso",
+            "agora": "Receita do contrato PDP pode ser **deduzida** do IRPJ/CSLL"
+          }
+        ]
+      },
+      "card_tema": "Reforma Tributária",
+      "card_titulo": "Lei Complementar 242",
+      "card_destaque": "Cultura e reciclagem",
+      "card_sub": "Dinheiro de edital cultural deixa de contar como faturamento no Simples e no IR da empresa. Quem compra recicláveis ganha crédito de CBS, e o imposto da venda fica para depois.",
+      "card_pontos": [
+        "Edital de cultura fora do faturamento do Simples",
+        "Remuneração do próprio beneficiário continua tributada",
+        "Reciclagem: CBS e IBS pagos só por quem compra",
+        "Crédito presumido de CBS de **9,5%** na compra de recicláveis",
+        "Passagem aérea segue a alíquota do dia da emissão"
+      ],
+      "card_quando": "A partir de 1º/01/2027 (cobrança de CBS/IBS só em 1º/03/2027)",
+      "card_acao": "Recebe edital ou trabalha com recicláveis? Fale com a nossa equipe.",
+      "fonte_card": "Lei Complementar nº 242/2026",
       "cliente": false,
       "aguardando": true
     }
