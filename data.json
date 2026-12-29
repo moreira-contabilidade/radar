@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-28T19:49:26Z",
+  "gerado_em": "2026-12-29T10:51:07Z",
   "prazos": [
     {
       "data": "2026-11-30",
@@ -5147,7 +5147,7 @@
       "multa": false,
       "titulo": "STF aprova o acordo: cobrança da CBS, do IBS e do Imposto Seletivo fica para 1º/03/2027; até lá valem as regras de 2026",
       "orgao": "Supremo Tribunal Federal (ministro Dias Toffoli) e Advocacia-Geral da União",
-      "resumo": "Atualizado em 24/12/2026: a Receita Federal e o Comitê Gestor do IBS publicaram em 23/12/2026 comunicado conjunto com as regras da transição até 28/02/2027 (veja a notícia própria). Na segunda-feira, 21/12/2026, o ministro Dias Toffoli, do STF (Supremo Tribunal Federal), homologou (aprovou) o acordo apresentado pela AGU (Advocacia-Geral da União) nas ADIs 8.053 e 8.071, segundo notícia oficial da AGU publicada no mesmo dia. O acordo fixa 1º de março de 2027 como data \"excepcional e improrrogável\" para começar a cobrança da CBS (o novo imposto federal que substitui o PIS e a Cofins), das novas alíquotas do IBS (o novo imposto de estados e municípios) e do Imposto Seletivo. Até lá, continua valendo o sistema de impostos em vigor em 31/12/2026. A decisão vale na hora, para todo o país, mas ainda será levada para confirmação (referendo) do Plenário do STF, sem data divulgada. O acordo também faz de 2027 um ano de adaptação e \"conformidade assistida\" (foco em orientar e corrigir erros), mas os impostos continuam tendo de ser pagos normalmente.",
+      "resumo": "Atualizado em 29/12/2026: segundo nota da PGFN (Procuradoria-Geral da Fazenda Nacional) de 23/12/2026, atualizada em 28/12/2026, o julgamento de confirmação no Plenário Virtual do STF foi interrompido por pedido de destaque do ministro Flávio Dino (o caso passa a ser julgado depois, sem data). A PGFN afirma que a decisão do ministro Toffoli continua valendo na hora, para todos, e mantém 1º/03/2027 como data \"única e improrrogável\"; até 28/02/2027 seguem PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS como hoje. Atualizado em 24/12/2026: a Receita Federal e o Comitê Gestor do IBS publicaram em 23/12/2026 comunicado conjunto com as regras da transição até 28/02/2027 (veja a notícia própria). Na segunda-feira, 21/12/2026, o ministro Dias Toffoli, do STF (Supremo Tribunal Federal), homologou (aprovou) o acordo apresentado pela AGU (Advocacia-Geral da União) nas ADIs 8.053 e 8.071, segundo notícia oficial da AGU publicada no mesmo dia. O acordo fixa 1º de março de 2027 como data \"excepcional e improrrogável\" para começar a cobrança da CBS (o novo imposto federal que substitui o PIS e a Cofins), das novas alíquotas do IBS (o novo imposto de estados e municípios) e do Imposto Seletivo. Até lá, continua valendo o sistema de impostos em vigor em 31/12/2026. A decisão vale na hora, para todo o país, mas ainda será levada para confirmação (referendo) do Plenário do STF, sem data divulgada. O acordo também faz de 2027 um ano de adaptação e \"conformidade assistida\" (foco em orientar e corrigir erros), mas os impostos continuam tendo de ser pagos normalmente.",
       "quem": "Todas as empresas que emitem nota fiscal, principalmente Lucro Presumido, Lucro Real e quem optou por pagar CBS e IBS por fora do Simples.",
       "acao": "Em janeiro e fevereiro de 2027 continuar calculando e pagando PIS, Cofins, ICMS e ISS como hoje; usar o tempo extra para terminar os ajustes de sistema e cadastro até 1º/03/2027.",
       "fonte_nome": "Advocacia-Geral da União · notícia de 21/12/2026",
@@ -5196,9 +5196,10 @@
           "t": "4. O que ainda falta",
           "p": [
             "A decisão tem efeito imediato e vale para todo o país, mas será levada ao **Plenário do STF** para confirmação, ainda sem data.",
-            "Também falta a Receita Federal e o Comitê Gestor do IBS ajustarem os prazos já publicados para janeiro (como o pagamento estimado do Ato Conjunto RFB/CGIBS nº 15/2026)."
+            "Também falta a Receita Federal e o Comitê Gestor do IBS ajustarem os prazos já publicados para janeiro (como o pagamento estimado do Ato Conjunto RFB/CGIBS nº 15/2026).",
+            "Em 29/12/2026: o julgamento de confirmação no Plenário Virtual foi interrompido por **pedido de destaque** do ministro Flávio Dino. Segundo a PGFN, a decisão continua valendo normalmente enquanto isso, e **1º/03/2027** segue como data da nova cobrança."
           ],
-          "art": "Notícia da AGU de 21/12/2026"
+          "art": "Notícia da AGU de 21/12/2026; nota da PGFN de 23/12/2026 (atualizada em 28/12/2026)"
         },
         {
           "t": "Quando passa a valer",
