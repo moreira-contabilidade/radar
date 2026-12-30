@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T10:53:09Z",
+ "gerado_em": "2026-12-30T19:51:17Z",
  "prazos": [
   {
    "data": "2026-11-30",
@@ -5937,6 +5937,209 @@
    "fonte_card": "Presidência da República · Lei nº 15.600/2026",
    "cliente": false,
    "aguardando": true
+  },
+  {
+   "id": "2026-12-30-ato-conjunto-29-aliquotas-2027",
+   "setor": "fiscal",
+   "data": "2026-12-30",
+   "impacto": "medio",
+   "multa": false,
+   "cliente": false,
+   "aguardando": true,
+   "titulo": "CBS e IBS de 2027: Receita e Comitê do IBS fixam as alíquotas do ano (Ato Conjunto RFB/CGIBS nº 29/2026)",
+   "orgao": "Receita Federal · Comitê Gestor do IBS (CGIBS)",
+   "resumo": "O Ato Conjunto RFB/CGIBS nº 29, de 29/12/2026, publicado no site do Comitê Gestor em 29/12/2026, fixa as alíquotas da CBS (o novo imposto federal que substitui o PIS e a Cofins) e do IBS (o novo imposto de estados e municípios que vai substituir o ICMS e o ISS) para 2027. A alíquota de referência da CBS é de 10,5%; a CBS de 2027 é essa alíquota (ou a que vier em lei específica) reduzida em 0,1 ponto percentual (art. 2º e art. 3º). O IBS de 2027 é de 0,05% estadual mais 0,05% municipal (art. 4º). Há alíquotas próprias para serviços financeiros, operações do FGTS, incorporação e loteamento de imóveis e aluguel de imóveis de quem optou pelos regimes especiais (art. 5º), e um redutor de 39,7% nas vendas para órgãos públicos, autarquias e fundações (art. 6º). As regras valem para operações de 1º/01/2027 a 31/12/2027; pela decisão do STF de 21/12/2026, a cobrança da CBS e do IBS só começa em 1º/03/2027.",
+   "quem": "Empresas do Lucro Presumido e do Lucro Real, empresas do Simples que optaram pelo regime regular da CBS/IBS (Simples híbrido), construtoras, loteadoras, quem aluga imóveis e quem vende para órgãos públicos",
+   "acao": "Conferir com a Moreira e com o fornecedor do sistema de notas se as alíquotas de 2027 estão cadastradas; revisar preços e contratos com órgãos públicos considerando o redutor de 39,7%; quem aluga ou vende imóveis deve confirmar se optou pelo regime especial.",
+   "fonte_nome": "CGIBS · Ato Conjunto RFB/CGIBS nº 29/2026",
+   "fonte_url": "https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+   "comunicado": "Prezado(a) cliente,\n\nNo dia 29/12/2026, a Receita Federal e o Comitê Gestor do IBS publicaram o Ato Conjunto nº 29, que diz quanto será cobrado em 2027 dos dois novos impostos da Reforma Tributária: a CBS, o novo imposto federal que substitui o PIS e a Cofins, e o IBS, o novo imposto de estados e municípios que vai substituir o ICMS e o ISS. Isso importa porque o sistema de notas fiscais da sua empresa precisa estar com os percentuais certos quando a cobrança começar.\n\n1) CBS: referência de 10,5%, menos 0,1 ponto\nA alíquota de referência da CBS em 2027 é de 10,5%. A CBS cobrada em 2027 é essa alíquota (ou a que for fixada em lei própria) com um desconto de 0,1 ponto percentual. Esse desconto compensa o IBS, que começa pequeno.\nExemplo: numa venda de R$ 1.000,00 sem nenhum benefício, a conta da CBS parte de 10,5% e desconta 0,1 ponto.\n\n2) IBS começa pequeno: 0,05% + 0,05%\nO IBS de 2027 é de 0,05% para o estado e 0,05% para o município, 0,10% no total. O ICMS e o ISS continuam sendo cobrados normalmente.\nExemplo: numa venda de R$ 1.000,00, o IBS é de R$ 1,00 (R$ 0,50 do estado e R$ 0,50 do município).\n\n3) Imóveis, financeiras e FGTS têm percentuais próprios\nQuem optou pelos regimes especiais de imóveis tem percentuais menores: aluguel e venda de lote, 3,65% no total; incorporação imobiliária, 2,08% ou 0,53%, conforme a opção. Serviços financeiros têm 10,85% ou 8,85%, e operações ligadas ao FGTS, 1%.\nExemplo: quem aluga uma sala comercial e optou pelo regime especial paga 3,65% somando CBS e IBS.\n\n4) Vende para prefeitura ou governo? Há um redutor de 39,7%\nNas vendas para órgãos públicos, autarquias e fundações, a CBS e o IBS são reduzidos em 39,7% em 2027.\nExemplo: quem fornece material para a prefeitura deve considerar esse redutor no preço e na nota.\n\n5) Quando começa a cobrança\nO Ato vale para operações de 1º/01 a 31/12/2027, mas a decisão do STF de 21/12/2026 deixou a cobrança da CBS e do IBS para 1º/03/2027. Até 28/02/2027 continuam PIS, Cofins, ICMS e ISS como hoje.\n\nO que fazer agora\n• Pergunte ao fornecedor do seu sistema de notas se as alíquotas de 2027 já estão cadastradas.\n• Se vende para órgãos públicos, revise preços e propostas com a Moreira.\n• Se aluga, loteia ou incorpora imóveis, confirme com a Moreira se a empresa optou pelo regime especial.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,\nMoreira Contabilidade",
+   "card_tema": "Reforma Tributária",
+   "card_titulo": "Alíquotas de 2027",
+   "card_destaque": "CBS e IBS do ano",
+   "card_sub": "A Receita e o Comitê do IBS definiram quanto será cobrado de CBS e IBS em 2027. O IBS começa pequeno e a CBS parte de 10,5%, com um pequeno desconto. A cobrança começa em março.",
+   "card_pontos": [
+    "CBS: referência de **10,5%**, menos 0,1 ponto",
+    "IBS: 0,05% do estado e 0,05% do município",
+    "Aluguel e lote em regime especial: 3,65% no total",
+    "Venda para órgão público: redutor de **39,7%**",
+    "Cobrança começa em 1º/03/2027, por decisão do STF"
+   ],
+   "card_quando": "Vale para operações de 2027; cobrança a partir de 01/03/2027",
+   "card_acao": "Confirme com o fornecedor do sistema de notas se as alíquotas de 2027 já estão cadastradas.",
+   "fonte_card": "CGIBS · Ato Conjunto RFB/CGIBS nº 29/2026",
+   "secoes": [
+    {
+     "t": "1. CBS: referência de 10,5%, menos 0,1 ponto",
+     "p": [
+      "A alíquota de referência da **CBS** em 2027 é de **10,5%**, fixada pela Resolução do Senado nº 61/2026.",
+      "A CBS cobrada em 2027 é a alíquota fixada em lei própria ou, se não houver, essa de referência, sempre **reduzida em 0,1 ponto percentual**. Os combustíveis seguem regra própria."
+     ],
+     "ex": "Uma loja do Lucro Presumido que vende R$ 1.000,00 calcula a CBS partindo de 10,5% e descontando 0,1 ponto.",
+     "art": "arts. 2º e 3º do Ato Conjunto RFB/CGIBS nº 29/2026"
+    },
+    {
+     "t": "2. IBS: 0,05% estadual e 0,05% municipal",
+     "p": [
+      "O **IBS** de 2027 é de **0,05%** para o estado e **0,05%** para o município. O ICMS e o ISS continuam sendo cobrados normalmente."
+     ],
+     "ex": "Numa venda de R$ 1.000,00, o IBS soma R$ 1,00.",
+     "art": "art. 4º do Ato Conjunto RFB/CGIBS nº 29/2026"
+    },
+    {
+     "t": "3. Percentuais próprios para imóveis, financeiras e FGTS",
+     "p": [
+      "Algumas atividades têm alíquotas somadas (CBS + IBS) diferentes:"
+     ],
+     "lista": [
+      "Serviços financeiros: **10,85%** (ou 8,85% em casos específicos)",
+      "Operações ligadas ao FGTS: **1%**",
+      "Incorporação imobiliária em regime especial: **2,08%** ou **0,53%**, conforme a opção",
+      "Loteamento (venda de lote) em regime especial: **3,65%**",
+      "Aluguel, cessão ou arrendamento de imóvel em regime especial: **3,65%**"
+     ],
+     "art": "art. 5º do Ato Conjunto RFB/CGIBS nº 29/2026"
+    },
+    {
+     "t": "4. Vendas para órgãos públicos: redutor de 39,7%",
+     "p": [
+      "Nas compras feitas por órgãos públicos, autarquias e fundações, inclusive importações, a CBS e o IBS são reduzidos em **39,7%** em 2027. Esse redutor soma-se aos descontos dos regimes diferenciados."
+     ],
+     "ex": "Uma oficina que presta serviço para a prefeitura aplica o redutor na nota de serviço.",
+     "art": "art. 6º do Ato Conjunto RFB/CGIBS nº 29/2026"
+    },
+    {
+     "t": "Quando passa a valer",
+     "p": [
+      "O Ato vale para operações de **1º/01/2027 a 31/12/2027**. Pela decisão do STF de 21/12/2026, a cobrança da CBS, do IBS e do Imposto Seletivo só começa em **1º/03/2027**; até 28/02/2027 continuam PIS, Cofins, IPI, ICMS e ISS."
+     ],
+     "art": "art. 8º do Ato Conjunto RFB/CGIBS nº 29/2026"
+    }
+   ],
+   "quadro": {
+    "titulo": "Ato Conjunto nº 29/2026",
+    "sub": "Alíquotas da CBS e do IBS para 2027",
+    "por_parte": 5,
+    "linhas": [
+     {
+      "tema": "CBS em 2027",
+      "art": "arts. 2º e 3º",
+      "antes": "Não havia alíquota fixada para 2027",
+      "agora": "Referência de **10,5%**, reduzida em 0,1 ponto percentual"
+     },
+     {
+      "tema": "IBS em 2027",
+      "art": "art. 4º",
+      "antes": "Não havia alíquota fixada para 2027",
+      "agora": "**0,05%** estadual e 0,05% municipal"
+     },
+     {
+      "tema": "Aluguel e lote (especial)",
+      "art": "art. 5º",
+      "antes": "Não havia alíquota fixada para 2027",
+      "agora": "**3,65%** somando CBS e IBS, para quem optou pelo regime"
+     },
+     {
+      "tema": "Incorporação (especial)",
+      "art": "art. 5º",
+      "antes": "Não havia alíquota fixada para 2027",
+      "agora": "**2,08%** ou 0,53%, conforme a opção feita"
+     },
+     {
+      "tema": "Venda a órgão público",
+      "art": "art. 6º",
+      "antes": "Não havia regra sobre isso",
+      "agora": "CBS e IBS reduzidos em **39,7%**"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-ato-conjunto-28-pnct-fevereiro-2027",
+   "setor": "fiscal",
+   "data": "2026-12-30",
+   "impacto": "baixo",
+   "multa": false,
+   "cliente": false,
+   "aguardando": true,
+   "titulo": "Programa de adaptação às notas da Reforma é prorrogado até 28/02/2027 (Ato Conjunto RFB/CGIBS nº 28/2026)",
+   "orgao": "Receita Federal · Comitê Gestor do IBS (CGIBS)",
+   "resumo": "O Ato Conjunto RFB/CGIBS nº 28, de 29/12/2026, publicado no site do Comitê Gestor em 29/12/2026, estende para o período de 1º/01 a 28/02/2027 as regras do Ato Conjunto RFB/CGIBS nº 5, de 12/08/2026, que regulamentou o Programa Nacional de Conformidade Tributária no ano de 2026. Esse programa ajuda as empresas a se adaptarem às notas fiscais com os campos da CBS e do IBS: quem cumpre as obrigações, ou vai melhorando o preenchimento das notas, responde aos avisos no prazo, corrige as falhas apontadas e mantém um contador responsável, continua protegido. Avisos do Fisco por cruzamento de dados não contam como início de fiscalização. A Receita informou em 30/12/2026 que o programa segue até 28/02/2027, em linha com o início da cobrança da CBS e do IBS em 1º/03/2027.",
+   "quem": "Todas as empresas que emitem notas fiscais com os campos da CBS e do IBS",
+   "acao": "Continuar preenchendo os campos da CBS e do IBS nas notas, repassar à Moreira qualquer aviso da Receita ou do Comitê Gestor e manter a Moreira indicada como contador responsável.",
+   "fonte_nome": "Receita Federal (gov.br)",
+   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+   "comunicado": "Prezado(a) cliente,\n\nNo dia 29/12/2026, a Receita Federal e o Comitê Gestor do IBS publicaram o Ato Conjunto nº 28, que prorroga até 28/02/2027 o programa que orienta as empresas na adaptação às notas fiscais da Reforma Tributária. É uma boa notícia: a sua empresa continua tendo tempo para acertar o preenchimento dos novos campos da CBS (o novo imposto federal que substitui o PIS e a Cofins) e do IBS (o novo imposto de estados e municípios), com o acompanhamento da contabilidade.\n\n1) O programa ia até o fim de 2026 e agora vai até fevereiro\nAs regras de 2026 do programa (Ato Conjunto nº 5/2026) passam a valer também de 1º/01 a 28/02/2027. Isso acompanha o início da cobrança da CBS e do IBS, que ficou para 1º/03/2027.\n\n2) Quem continua protegido\nContinua no programa a empresa que cumpre as obrigações das notas ou que vai melhorando o preenchimento dos campos da CBS e do IBS, responde aos avisos no prazo, corrige as falhas apontadas e mantém um contador responsável.\nExemplo: uma loja que recebeu aviso de nota sem os campos da CBS e corrigiu o cadastro no sistema continua protegida.\n\n3) Aviso do Fisco não é fiscalização\nAvisos enviados por cruzamento de dados não contam como início de fiscalização. A empresa ainda pode se corrigir sozinha.\n\nO que fazer agora\n• Continue emitindo as notas com os campos da CBS e do IBS preenchidos.\n• Repasse à Moreira, no mesmo dia, qualquer aviso da Receita ou do Comitê Gestor.\n• Mantenha a Moreira indicada como contador responsável.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,\nMoreira Contabilidade",
+   "card_tema": "Reforma Tributária",
+   "card_titulo": "Mais prazo para se adaptar",
+   "card_destaque": "Até fevereiro de 2027",
+   "card_sub": "O programa que orienta as empresas a preencher a CBS e o IBS nas notas foi prorrogado. Quem responde aos avisos e corrige as falhas continua protegido até o fim de fevereiro.",
+   "card_pontos": [
+    "Programa de 2026 estendido até **28/02/2027**",
+    "Vale para quem vai acertando os campos da CBS e do IBS",
+    "Aviso por cruzamento de dados não é fiscalização",
+    "É preciso manter um contador responsável"
+   ],
+   "card_quando": "De 01/01/2027 a 28/02/2027",
+   "card_acao": "Repasse à Moreira, no mesmo dia, qualquer aviso da Receita ou do Comitê Gestor.",
+   "fonte_card": "Receita Federal · Ato Conjunto RFB/CGIBS nº 28/2026",
+   "secoes": [
+    {
+     "t": "1. Programa estendido até 28/02/2027",
+     "p": [
+      "O Ato Conjunto nº 28/2026 estende as regras do Ato Conjunto nº 5/2026 (programa de conformidade de 2026) para o período de **1º/01 a 28/02/2027**.",
+      "Isso acompanha o início da cobrança da CBS e do IBS, que ficou para **1º/03/2027**."
+     ],
+     "art": "Ato Conjunto RFB/CGIBS nº 28/2026"
+    },
+    {
+     "t": "2. Quem continua no programa",
+     "p": [
+      "Fica no programa quem cumpre as obrigações das notas da CBS e do IBS. Quem ainda não cumpre continua se atender a todas as condições abaixo:"
+     ],
+     "lista": [
+      "Aumentar aos poucos as notas com os campos da CBS e do IBS **corretos**",
+      "Responder aos avisos e intimações no prazo",
+      "Corrigir as falhas apontadas pelo Fisco",
+      "Indicar e manter um **contador responsável**"
+     ],
+     "ex": "Uma oficina que recebeu aviso por nota sem os campos do IBS ajusta o sistema e responde ao aviso: continua no programa.",
+     "art": "art. 2º do Ato Conjunto RFB/CGIBS nº 5/2026"
+    },
+    {
+     "t": "3. Aviso não é fiscalização",
+     "p": [
+      "Avisos por cruzamento de dados ou monitoramento **não** são início de fiscalização. A empresa mantém o direito de se corrigir por conta própria."
+     ],
+     "art": "art. 2º, § 2º, do Ato Conjunto RFB/CGIBS nº 5/2026"
+    },
+    {
+     "t": "Quando passa a valer",
+     "p": [
+      "De **1º/01/2027 a 28/02/2027**."
+     ],
+     "art": "Ato Conjunto RFB/CGIBS nº 28/2026"
+    }
+   ],
+   "quadro": {
+    "titulo": "Ato Conjunto nº 28/2026",
+    "sub": "Programa de conformidade: mais prazo",
+    "por_parte": 5,
+    "linhas": [
+     {
+      "tema": "Período do programa",
+      "art": "Ato 28",
+      "antes": "Regras do Ato nº 5 valiam **no ano de 2026**",
+      "agora": "Valem também de 1º/01 a **28/02/2027**"
+     },
+     {
+      "tema": "Início da cobrança",
+      "art": "STF 21/12",
+      "antes": "CBS e IBS seriam cobrados a partir de janeiro de 2027",
+      "agora": "Cobrança só a partir de **1º/03/2027**"
+     }
+    ]
+   }
   }
  ]
 }
