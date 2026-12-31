@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T19:51:17Z",
+ "gerado_em": "2026-12-31T11:05:00Z",
  "prazos": [
   {
    "data": "2026-11-30",
@@ -2265,7 +2265,7 @@
    "titulo": "Simples tradicional ou Simples híbrido: prazo para desistir da opção vai até 20/12/2026",
    "orgao": "Receita Federal · Comitê Gestor do Simples Nacional",
    "quem": "Empresas do Simples Nacional (não vale para o MEI)",
-   "resumo": "Com a Reforma Tributária, a empresa do Simples escolhe como pagar os novos tributos IBS e CBS a partir de 2027. No Simples tradicional (\"puro\"), eles continuam dentro da guia única (DAS). No Simples híbrido (regime regular do IBS e da CBS), a empresa continua no Simples para os demais tributos, mas apura e paga IBS e CBS fora do DAS. O prazo para aderir ao híbrido no 1º semestre de 2027 terminou em 30/10/2026. Quem aderiu pode cancelar de 03/11/2026 a 20/12/2026, e o cancelamento é definitivo para o período. A escolha vale de janeiro a junho de 2027; nova janela de opção abre em março de 2027, para o 2º semestre (Resolução CGSN nº 186/2026, alterada pela nº 194/2026).",
+   "resumo": "Atualizado em 31/12/2026: a Resolução CGSN nº 200/2026 adiou os efeitos da opção pelo regime regular do IBS e da CBS (Simples híbrido) para 1º/03/2027; quem já optou não precisa refazer a opção. Em janeiro e fevereiro de 2027 o DAS segue as tabelas de 2026. Com a Reforma Tributária, a empresa do Simples escolhe como pagar os novos tributos IBS e CBS a partir de 2027. No Simples tradicional (\"puro\"), eles continuam dentro da guia única (DAS). No Simples híbrido (regime regular do IBS e da CBS), a empresa continua no Simples para os demais tributos, mas apura e paga IBS e CBS fora do DAS. O prazo para aderir ao híbrido no 1º semestre de 2027 terminou em 30/10/2026. Quem aderiu pode cancelar de 03/11/2026 a 20/12/2026, e o cancelamento é definitivo para o período. A escolha vale de janeiro a junho de 2027; nova janela de opção abre em março de 2027, para o 2º semestre (Resolução CGSN nº 186/2026, alterada pela nº 194/2026).",
    "acao": "Conferir no Portal do Simples quais clientes optaram pelo regime regular do IBS e da CBS. Para quem não quiser manter o híbrido, registrar a desistência até 18/12/2026 (20/12 cai num domingo). Quem não optou continua no Simples tradicional, sem precisar fazer nada.",
    "fonte_nome": "Receita Federal (gov.br) e Manual do Portal do Simples Nacional",
    "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade",
@@ -3521,7 +3521,7 @@
    "multa": false,
    "titulo": "Split payment: o imposto separado na hora do pagamento. Entenda como vai funcionar",
    "orgao": "Receita Federal · Comitê Gestor do IBS",
-   "resumo": "Atualizado em 09/12/2026: incluído o calendário previsto pelo Banco Central para o split no Pix (Fórum Pix de 26/03/2026): produção assistida escalonada a partir de abril/2027 para Pix por QR Code estático, chave e digitação manual, a partir de junho/2027 para QR Code dinâmico e Pix Automático, e operação entre empresas (opcional) a partir de outubro/2027. É previsão, não norma: as datas oficiais dependem de ato conjunto da Receita e do Comitê Gestor do IBS (art. 35 da LC nº 214/2025). Também foram detalhadas as regras da Fase 1 do Manual de Operações (seis meios de pagamento, quem pode pagar e receber). Calendários com dias exatos que circulam em redes sociais não constam de nenhuma fonte oficial. O split payment (\"pagamento dividido\") é a regra da Reforma Tributária em que o banco ou a maquininha separa a CBS e o IBS no momento em que o pagamento é liquidado e envia esse valor direto ao governo; a empresa recebe o restante (arts. 31 a 36 da Lei Complementar nº 214/2025). Haverá um procedimento padrão, que consulta o sistema do governo e desconta só o imposto ainda não pago, e um simplificado, opcional, com uma porcentagem fixa definida pela Receita e pelo Comitê Gestor do IBS. A implantação será gradual e ainda não tem data para começar a valer: a Lei manda que um ato conjunto da Receita e do Comitê Gestor defina o cronograma (art. 35, § 2º). O Manual de Operações (versão 1.0.1, setembro/2026) prevê uma Fase 1 opcional, só entre empresas, com boleto, Pix e TED; cartões ficam de fora dessa fase. Neste momento o sistema está em testes com os bancos e instituições de pagamento. Cronograma oficial conhecido: testes de integração desde 15/10/2026 (comunicado da Receita de 30/09/2026); CBS cobrada a partir de 2027 com extinção do PIS e da Cofins; ICMS e ISS reduzidos de 2029 a 2032 e extintos em 2033 (ADCT, arts. 125 a 129). Impacto no caixa: hoje o imposto é pago no mês seguinte (o PIS/Cofins de novembro/2026 vence em 24/12/2026); com o split, ele sai no mesmo dia do recebimento, o que exige mais capital de giro.",
+   "resumo": "Atualizado em 31/12/2026: Comunicado Conjunto RFB/CGIBS de 30/12/2026 informa que o split payment será implantado de forma gradual a partir de 2027, com conclusão prevista para 2028, opcional e só entre empresas no início; principais bancos prontos no 2º semestre de 2027. Atualizado em 09/12/2026: incluído o calendário previsto pelo Banco Central para o split no Pix (Fórum Pix de 26/03/2026): produção assistida escalonada a partir de abril/2027 para Pix por QR Code estático, chave e digitação manual, a partir de junho/2027 para QR Code dinâmico e Pix Automático, e operação entre empresas (opcional) a partir de outubro/2027. É previsão, não norma: as datas oficiais dependem de ato conjunto da Receita e do Comitê Gestor do IBS (art. 35 da LC nº 214/2025). Também foram detalhadas as regras da Fase 1 do Manual de Operações (seis meios de pagamento, quem pode pagar e receber). Calendários com dias exatos que circulam em redes sociais não constam de nenhuma fonte oficial. O split payment (\"pagamento dividido\") é a regra da Reforma Tributária em que o banco ou a maquininha separa a CBS e o IBS no momento em que o pagamento é liquidado e envia esse valor direto ao governo; a empresa recebe o restante (arts. 31 a 36 da Lei Complementar nº 214/2025). Haverá um procedimento padrão, que consulta o sistema do governo e desconta só o imposto ainda não pago, e um simplificado, opcional, com uma porcentagem fixa definida pela Receita e pelo Comitê Gestor do IBS. A implantação será gradual e ainda não tem data para começar a valer: a Lei manda que um ato conjunto da Receita e do Comitê Gestor defina o cronograma (art. 35, § 2º). O Manual de Operações (versão 1.0.1, setembro/2026) prevê uma Fase 1 opcional, só entre empresas, com boleto, Pix e TED; cartões ficam de fora dessa fase. Neste momento o sistema está em testes com os bancos e instituições de pagamento. Cronograma oficial conhecido: testes de integração desde 15/10/2026 (comunicado da Receita de 30/09/2026); CBS cobrada a partir de 2027 com extinção do PIS e da Cofins; ICMS e ISS reduzidos de 2029 a 2032 e extintos em 2033 (ADCT, arts. 125 a 129). Impacto no caixa: hoje o imposto é pago no mês seguinte (o PIS/Cofins de novembro/2026 vence em 24/12/2026); com o split, ele sai no mesmo dia do recebimento, o que exige mais capital de giro.",
    "quem": "Todas as empresas que recebem por Pix, boleto, cartão ou transferência, e especialmente quem vende para outras empresas.",
    "acao": "Por enquanto, nada muda no recebimento. Manter as notas fiscais corretas e com CBS e IBS preenchidos, porque é delas que o sistema vai tirar o valor a separar, e planejar o caixa contando que, no futuro, o imposto não vai passar pela conta da empresa.",
    "fonte_nome": "Lei Complementar nº 214/2025 (Planalto), Manual de Operações do Split Payment (CGIBS/Receita Federal) e Fórum Pix de 26/03/2026 (Banco Central)",
@@ -6137,6 +6137,209 @@
       "art": "STF 21/12",
       "antes": "CBS e IBS seriam cobrados a partir de janeiro de 2027",
       "agora": "Cobrança só a partir de **1º/03/2027**"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-resolucao-cgsn-200-simples-marco-2027",
+   "setor": "fiscal",
+   "data": "2026-12-30",
+   "impacto": "alto",
+   "multa": false,
+   "cliente": false,
+   "aguardando": true,
+   "titulo": "Simples Nacional: mudanças da Reforma ficam para 1º/03/2027; em janeiro e fevereiro vale a tabela de 2026 (Resolução CGSN nº 200/2026)",
+   "orgao": "Comitê Gestor do Simples Nacional (CGSN) · Receita Federal",
+   "resumo": "Em 30/12/2026 a Receita Federal informou que o Comitê Gestor do Simples Nacional aprovou, em 28/12/2026, a Resolução CGSN nº 200/2026, para seguir a decisão do STF que adiou para 1º/03/2027 o início da cobrança da CBS e do IBS. Em janeiro e fevereiro de 2027 as empresas do Simples continuam calculando a guia (DAS) com as regras e tabelas de 2026. Ficam para março de 2027: a cobrança do IBS e da CBS e o uso de créditos, o conceito mais amplo de faturamento (receita bruta), a mudança nos meses usados para somar o faturamento acumulado, as novas regras de separação das receitas e as mudanças de IPI, PIS e Cofins. NÃO foram adiados: o fim do regime de caixa (o imposto passa a ser calculado sobre o que foi faturado, e não sobre o que foi recebido), a entrada no Simples feita em 2026 com efeito em 1º/01/2027 e o sublimite único de R$ 3,6 milhões para o ICMS e o ISS. Quem já optou pelo regime regular do IBS e da CBS (Simples híbrido) não precisa fazer nova opção: a escolha continua valendo, com efeitos a partir de 1º/03/2027.",
+   "quem": "Todas as empresas do Simples Nacional, inclusive as que entram no Simples em 1º/01/2027 e as que optaram pelo Simples híbrido",
+   "acao": "Manter a emissão de notas e o envio do faturamento à Moreira como hoje; em janeiro, informar o faturamento pela data da venda (fim do regime de caixa) e não refazer a opção pelo Simples híbrido.",
+   "fonte_nome": "Receita Federal (gov.br)",
+   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+   "comunicado": "Prezado(a) cliente,\n\nNo dia 30/12/2026, a Receita Federal informou que o Comitê Gestor do Simples Nacional aprovou a Resolução CGSN nº 200/2026. Ela acompanha a decisão do STF que adiou para 1º/03/2027 o começo da cobrança da CBS (o novo imposto federal que substitui o PIS e a Cofins) e do IBS (o novo imposto de estados e municípios que vai substituir o ICMS e o ISS). Para quem está no Simples, isso muda o que vale em janeiro e fevereiro.\n\n1) Janeiro e fevereiro: a guia do Simples segue como em 2026\nNesses dois meses, o cálculo do DAS (a guia única do Simples) continua com as tabelas e regras de 2026. As mudanças da Reforma no cálculo ficam para março.\nExemplo: a guia de janeiro/2027, paga em fevereiro, é calculada como as guias de 2026.\n\n2) O que ficou para março de 2027\nA cobrança da CBS e do IBS e o uso de créditos, o conceito mais amplo de faturamento, a nova forma de somar o faturamento dos últimos meses, as novas regras de separação das receitas e as mudanças no IPI, no PIS e na Cofins.\n\n3) O que NÃO mudou: o fim do regime de caixa começa em janeiro\nA partir de 1º/01/2027, o imposto do Simples é calculado sobre o que a empresa vendeu (faturou) no mês, e não mais sobre o que recebeu.\nExemplo: vendeu R$ 10.000,00 em janeiro com pagamento para março? Esse valor entra no cálculo de janeiro.\n\n4) Quem entrou no Simples e o sublimite de R$ 3,6 milhões continuam valendo\nA entrada no Simples feita em 2026 vale a partir de 1º/01/2027. E o limite de R$ 3,6 milhões por ano para pagar ICMS e ISS dentro do DAS também continua valendo.\n\n5) Escolheu o Simples híbrido? Não precisa fazer nada de novo\nA empresa que optou por pagar a CBS e o IBS fora do DAS (regime regular) não precisa refazer a opção. Ela continua valendo, mas só passa a ter efeito em 1º/03/2027.\n\nO que fazer agora\n• Continue mandando à Moreira todas as notas e o faturamento do mês.\n• Em janeiro, informe as vendas a prazo pela data da venda, não do recebimento.\n• Não refaça a opção pelo Simples híbrido; a escolha já feita continua valendo.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,\nMoreira Contabilidade",
+   "card_tema": "Simples Nacional",
+   "card_titulo": "Simples: Reforma em março",
+   "card_destaque": "Jan e fev seguem como 2026",
+   "card_sub": "O Comitê do Simples adiou para março de 2027 as mudanças da Reforma no cálculo do DAS. Em janeiro e fevereiro a guia segue as regras de 2026, mas o fim do regime de caixa começa já em janeiro.",
+   "card_pontos": [
+    "CBS e IBS no Simples só a partir de **1º/03/2027**",
+    "Janeiro e fevereiro usam as tabelas de 2026",
+    "Fim do regime de caixa começa em janeiro: conta o que foi vendido",
+    "Sublimite de **R$ 3,6 milhões** para ICMS e ISS continua",
+    "Opção pelo Simples híbrido não precisa ser refeita"
+   ],
+   "card_quando": "Mudanças da Reforma a partir de 01/03/2027",
+   "card_acao": "Envie à Moreira todas as notas do mês e informe as vendas a prazo pela data da venda.",
+   "fonte_card": "Receita Federal · Resolução CGSN nº 200/2026",
+   "secoes": [
+    {
+     "t": "1. Janeiro e fevereiro: DAS calculado como em 2026",
+     "p": [
+      "Em janeiro e fevereiro de 2027, as empresas do Simples continuam calculando e pagando a guia com as **tabelas de 2026**.",
+      "As mudanças da Reforma no cálculo do Simples só começam em **1º/03/2027**, acompanhando a decisão do STF."
+     ],
+     "art": "Resolução CGSN nº 200/2026"
+    },
+    {
+     "t": "2. O que ficou para março de 2027",
+     "p": [
+      "Estes pontos só passam a valer em **1º/03/2027**:"
+     ],
+     "lista": [
+      "Cobrança da CBS e do IBS e uso de créditos",
+      "Conceito mais amplo de faturamento (receita bruta)",
+      "Mudança nos meses usados para somar o faturamento acumulado",
+      "Novas regras de separação das receitas",
+      "Mudanças no IPI, no PIS e na Cofins"
+     ],
+     "art": "Resolução CGSN nº 200/2026"
+    },
+    {
+     "t": "3. O que continua em 1º/01/2027",
+     "p": [
+      "O **fim do regime de caixa** não foi adiado: o imposto passa a ser calculado sobre o que foi faturado no mês, e não sobre o que foi recebido.",
+      "Também continuam: a entrada no Simples feita em 2026, com efeito em 1º/01/2027, e o **sublimite único de R$ 3,6 milhões** para ICMS e ISS."
+     ],
+     "ex": "Uma loja vende R$ 8.000,00 no crediário em janeiro, para receber em três vezes. Os R$ 8.000,00 entram no faturamento de janeiro.",
+     "art": "Resolução CGSN nº 200/2026"
+    },
+    {
+     "t": "4. Simples híbrido: opção continua valendo",
+     "p": [
+      "Quem já optou por pagar CBS e IBS fora do DAS (regime regular) **não precisa fazer nova opção**. A escolha permanece válida, mas os efeitos começam em **1º/03/2027**."
+     ],
+     "art": "Resolução CGSN nº 200/2026"
+    },
+    {
+     "t": "Quando passa a valer",
+     "p": [
+      "Tabelas de 2026 em **janeiro e fevereiro de 2027**; mudanças da Reforma no Simples a partir de **1º/03/2027**; fim do regime de caixa e sublimite de R$ 3,6 milhões a partir de **1º/01/2027**."
+     ],
+     "art": "Resolução CGSN nº 200/2026"
+    }
+   ],
+   "quadro": {
+    "titulo": "Resolução CGSN nº 200/2026",
+    "sub": "Simples: o que vale em 2027",
+    "por_parte": 5,
+    "linhas": [
+     {
+      "tema": "CBS e IBS no Simples",
+      "art": "Res. 200",
+      "antes": "Começariam em **1º/01/2027**",
+      "agora": "Começam em **1º/03/2027**"
+     },
+     {
+      "tema": "Guia de jan e fev/2027",
+      "art": "Res. 200",
+      "antes": "Já com as regras novas da Reforma",
+      "agora": "Calculada com as **tabelas de 2026**"
+     },
+     {
+      "tema": "Simples híbrido",
+      "art": "Res. 200",
+      "antes": "Opção valeria a partir de **janeiro/2027**",
+      "agora": "Mesma opção, efeitos a partir de **1º/03/2027**"
+     },
+     {
+      "tema": "Fim do regime de caixa",
+      "art": "Res. 200",
+      "antes": "Previsto para **1º/01/2027**",
+      "agora": "Mantido em 1º/01/2027 (**não adiado**)"
+     },
+     {
+      "tema": "Sublimite ICMS e ISS",
+      "art": "Res. 200",
+      "antes": "Único de **R$ 3,6 milhões** em 2027",
+      "agora": "Mantido, **não adiado**"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-split-payment-gradual-2027",
+   "setor": "fiscal",
+   "data": "2026-12-30",
+   "impacto": "medio",
+   "multa": false,
+   "cliente": false,
+   "aguardando": true,
+   "titulo": "Split payment começa de forma gradual em 2027, opcional e só entre empresas; conclusão prevista para 2028",
+   "orgao": "Receita Federal · Comitê Gestor do IBS (CGIBS)",
+   "resumo": "Em 30/12/2026, a Receita Federal e o Comitê Gestor do IBS publicaram Comunicado Conjunto anunciando que o split payment (o banco separa a CBS e o IBS na hora do pagamento e manda direto ao governo) será implantado aos poucos a partir de 2027, com conclusão prevista para 2028. No começo ele será opcional e valerá só para vendas entre empresas. Os testes com bancos e instituições de pagamento acontecem desde 15/10/2026, e as principais instituições devem estar prontas no segundo semestre de 2027. A cobrança da CBS e do IBS continua começando em 1º/03/2027. O split é uma das cinco formas de pagar a CBS e o IBS previstas no art. 27 da Lei Complementar nº 214/2025, e a empresa compradora do regime regular pode usar o crédito (art. 47).",
+   "quem": "Empresas que vendem para outras empresas; consumidor final não é afetado nesta fase",
+   "acao": "Nada a fazer agora; continuar pagando os impostos pela guia e acompanhar com a Moreira se vale aderir ao split quando ele estiver disponível no seu banco.",
+   "fonte_nome": "Receita Federal (gov.br)",
+   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+   "comunicado": "Prezado(a) cliente,\n\nNo dia 30/12/2026, a Receita Federal e o Comitê Gestor do IBS publicaram um comunicado sobre o split payment, o \"pagamento dividido\": quando a empresa recebe um pagamento, o banco separa a parte da CBS (o novo imposto federal) e do IBS (o novo imposto de estados e municípios) e manda direto para o governo. A notícia é tranquilizadora: ele vai começar devagar e, no início, será opcional.\n\n1) Começa aos poucos em 2027 e termina em 2028\nA implantação será gradual a partir de 2027, com conclusão prevista para 2028. Os grandes bancos devem estar prontos no segundo semestre de 2027.\n\n2) No começo, é opcional e só entre empresas\nNessa primeira fase, o split vale só para vendas de empresa para empresa, e por escolha. Venda para consumidor final não entra.\nExemplo: uma oficina que atende pessoas físicas não terá o imposto separado no Pix ou no cartão do cliente nessa fase.\n\n3) A cobrança da CBS e do IBS continua em março de 2027\nO split não muda a data: a CBS e o IBS começam a ser cobrados em 1º/03/2027, pagos pela guia normalmente.\n\nO que fazer agora\n• Nada muda no seu caixa por enquanto.\n• Continue pagando os impostos pela guia que a Moreira envia.\n• Quando seu banco oferecer o split, fale com a Moreira antes de aderir.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,\nMoreira Contabilidade",
+   "card_tema": "Reforma Tributária",
+   "card_titulo": "Split payment sem pressa",
+   "card_destaque": "Gradual de 2027 a 2028",
+   "card_sub": "O imposto separado na hora do pagamento vai começar aos poucos. No início, será opcional e só nas vendas entre empresas; venda para consumidor final fica de fora.",
+   "card_pontos": [
+    "Implantação gradual a partir de 2027",
+    "Conclusão prevista para 2028",
+    "No início, opcional e só entre empresas",
+    "Bancos devem estar prontos no 2º semestre de 2027",
+    "CBS e IBS seguem começando em **1º/03/2027**"
+   ],
+   "card_quando": "A partir de 2027, de forma gradual",
+   "card_acao": "Fale com a Moreira antes de aderir ao split quando seu banco oferecer.",
+   "fonte_card": "Receita Federal · Comunicado Conjunto RFB/CGIBS de 30/12/2026",
+   "secoes": [
+    {
+     "t": "1. Implantação gradual: 2027 a 2028",
+     "p": [
+      "O split payment começa **aos poucos em 2027**, com conclusão prevista para **2028**.",
+      "Os testes com os bancos acontecem desde **15/10/2026**, e as principais instituições devem estar prontas no **segundo semestre de 2027**."
+     ],
+     "art": "Comunicado Conjunto RFB/CGIBS de 30/12/2026"
+    },
+    {
+     "t": "2. Opcional e só entre empresas",
+     "p": [
+      "Na primeira fase, o split é **opcional** e vale só para operações **entre empresas**. Consumidor final não é afetado."
+     ],
+     "ex": "Um atacado que vende para mercadinhos poderá escolher receber pelo split; uma loja que vende para pessoas físicas não usa o split nessa fase.",
+     "art": "Comunicado Conjunto RFB/CGIBS de 30/12/2026"
+    },
+    {
+     "t": "3. Crédito para quem compra",
+     "p": [
+      "O split é uma das cinco formas de pagar a CBS e o IBS. A empresa compradora do regime regular pode aproveitar o crédito do imposto pago."
+     ],
+     "art": "arts. 27 e 47 da Lei Complementar nº 214/2025"
+    },
+    {
+     "t": "Quando passa a valer",
+     "p": [
+      "De forma gradual a partir de **2027**; a cobrança da CBS e do IBS começa em **1º/03/2027**."
+     ],
+     "art": "Comunicado Conjunto RFB/CGIBS de 30/12/2026"
+    }
+   ],
+   "quadro": {
+    "titulo": "Comunicado RFB/CGIBS",
+    "sub": "Split payment: calendário anunciado",
+    "por_parte": 5,
+    "linhas": [
+     {
+      "tema": "Início",
+      "art": "Comunicado",
+      "antes": "Sem data oficial; dependia de **ato conjunto**",
+      "agora": "Gradual a partir de **2027**"
+     },
+     {
+      "tema": "Conclusão",
+      "art": "Comunicado",
+      "antes": "Não havia regra sobre isso",
+      "agora": "Prevista para **2028**"
+     },
+     {
+      "tema": "Quem usa no início",
+      "art": "Comunicado",
+      "antes": "Manual previa Fase 1 **opcional** entre empresas",
+      "agora": "Confirmado: **opcional** e só entre empresas"
      }
     ]
    }
