@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T11:05:00Z",
+ "gerado_em": "2026-12-31T19:55:00Z",
  "prazos": [
   {
    "data": "2026-11-30",
@@ -6340,6 +6340,181 @@
       "art": "Comunicado",
       "antes": "Manual previa Fase 1 **opcional** entre empresas",
       "agora": "Confirmado: **opcional** e só entre empresas"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-in-rfb-2349-obras-fator-ajuste",
+   "setor": "fiscal",
+   "data": "2026-12-31",
+   "impacto": "medio",
+   "multa": true,
+   "cliente": false,
+   "aguardando": true,
+   "titulo": "Obra de pessoa física: Receita acaba com o \"fator de ajuste\" na regularização a partir de 1º/01/2027 (IN RFB nº 2.349/2026)",
+   "orgao": "Receita Federal",
+   "resumo": "A Receita Federal divulgou em 31/12/2026 a Instrução Normativa RFB nº 2.349/2026, que extingue o fator de ajuste usado na regularização de obras de construção civil de pessoa física e revoga os trechos da IN RFB nº 2.021/2021 sobre esse mecanismo. O fator de ajuste permitia dispensar o pagamento complementar do INSS da obra quando a mão de obra paga atingia percentuais mínimos. Segundo a Receita, o mecanismo vinha sendo usado fora da sua finalidade, por exemplo com trabalhadores enquadrados como MEI ou autônomos sem o registro devido. As novas regras valem a partir de 1º/01/2027. A dispensa para obras de pessoa física com área total de até 70 metros quadrados continua.",
+   "quem": "Pessoas físicas donas de obra (construção, reforma ou ampliação) que precisam regularizar a obra na Receita para obter a certidão (CND) e averbar no cartório; construtores e empreiteiros que atendem esse público",
+   "acao": "Antes de regularizar obra de pessoa física em 2027, peça à Moreira o cálculo do INSS da obra sem o fator de ajuste e guarde notas, recibos e registros dos trabalhadores.",
+   "fonte_nome": "Receita Federal (gov.br)",
+   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-extingue-fator-de-ajuste-para-regularizacao-de-obras-de-construcao-civil",
+   "comunicado": "Prezado(a) cliente,\n\nNo dia 31/12/2026, a Receita Federal divulgou a Instrução Normativa nº 2.349/2026, que acaba com o chamado \"fator de ajuste\" na regularização de obras de pessoa física. A mudança vale a partir de 1º/01/2027 e pode aumentar o INSS a pagar para quem constrói, reforma ou amplia um imóvel em nome próprio e precisa regularizar a obra para conseguir a certidão e averbar no cartório.\n\n1) O que era o fator de ajuste\nEra um desconto na conta do INSS da obra. Se o dono comprovasse que pagou um valor mínimo de mão de obra com INSS recolhido, podia ficar dispensado de pagar a diferença calculada pela Receita.\nExemplo: quem construía uma casa e mostrava a folha dos pedreiros registrados podia não ter diferença a pagar no fim da obra.\n\n2) O que muda a partir de 1º/01/2027\nEsse desconto deixa de existir. A Receita explicou que o mecanismo vinha sendo usado de forma errada, com trabalhadores colocados como MEI ou autônomos sem o registro que a lei exige.\nExemplo: obra regularizada em 2027 terá o INSS calculado sem esse abatimento, o que pode gerar valor a pagar.\n\n3) Obras pequenas continuam dispensadas\nA regra que dispensa obras de pessoa física com área total de até 70 metros quadrados não mudou.\n\nO que fazer agora\n• Se tem obra em andamento ou concluída e ainda não regularizada, fale com a Moreira para calcular o INSS antes de iniciar o pedido.\n• Guarde notas fiscais de material e serviço, recibos e registros dos trabalhadores da obra.\n• Contrate a mão de obra da forma correta (registro ou empresa contratada com nota), para evitar cobrança e multa depois.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,\nMoreira Contabilidade",
+   "card_tema": "INSS de obra",
+   "card_titulo": "Fim do fator de ajuste",
+   "card_destaque": "Vale a partir de 1º/01/2027",
+   "card_sub": "A Receita acabou com o desconto que reduzia o INSS na regularização de obras de pessoa física. Quem for regularizar construção ou reforma em 2027 pode ter mais imposto a pagar.",
+   "card_pontos": [
+    "Vale para obras de pessoa física regularizadas a partir de **1º/01/2027**",
+    "O desconto pela mão de obra paga deixa de existir",
+    "Motivo: uso de MEI e autônomos sem registro correto",
+    "Obras de até 70 m² continuam dispensadas",
+    "Guarde notas, recibos e registros dos trabalhadores"
+   ],
+   "card_quando": "A partir de 1º/01/2027",
+   "card_acao": "Fale com a Moreira antes de regularizar sua obra para calcular o INSS sem o desconto.",
+   "fonte_card": "Receita Federal · IN RFB nº 2.349/2026",
+   "secoes": [
+    {
+     "t": "1. O que era o fator de ajuste",
+     "p": [
+      "Na regularização da obra, a Receita calcula quanto de INSS a obra deveria ter gerado. O **fator de ajuste** permitia dispensar a diferença quando o dono comprovava um valor mínimo de mão de obra com INSS pago."
+     ],
+     "art": "IN RFB nº 2.021/2021 (trechos revogados)"
+    },
+    {
+     "t": "2. O que muda: o desconto acaba",
+     "p": [
+      "A IN RFB nº 2.349/2026 extingue o fator de ajuste. Obras regularizadas a partir de **1º/01/2027** terão o INSS calculado sem esse abatimento.",
+      "A Receita disse que o mecanismo vinha sendo usado fora da finalidade, com trabalhadores enquadrados como MEI ou autônomos sem o registro exigido."
+     ],
+     "ex": "Quem regularizar uma casa em 2027 pode ter valor de INSS a pagar que antes seria dispensado.",
+     "art": "IN RFB nº 2.349/2026"
+    },
+    {
+     "t": "3. Obras de até 70 m² continuam dispensadas",
+     "p": [
+      "A dispensa para obras de pessoa física com área total de até **70 metros quadrados** não muda."
+     ],
+     "art": "IN RFB nº 2.021/2021"
+    },
+    {
+     "t": "Quando passa a valer",
+     "p": [
+      "As novas regras valem a partir de **1º/01/2027**."
+     ],
+     "art": "IN RFB nº 2.349/2026"
+    }
+   ],
+   "quadro": {
+    "titulo": "IN RFB nº 2.349/2026",
+    "sub": "INSS de obra de pessoa física",
+    "por_parte": 5,
+    "linhas": [
+     {
+      "tema": "Fator de ajuste",
+      "art": "IN 2.021/2021",
+      "antes": "Com mão de obra mínima comprovada, a **diferença** do INSS da obra podia ser dispensada",
+      "agora": "O fator de ajuste foi **extinto**: a diferença calculada passa a ser cobrada"
+     },
+     {
+      "tema": "Obra de até 70 m²",
+      "art": "IN 2.021/2021",
+      "antes": "Obra de pessoa física de até 70 m² dispensada",
+      "agora": "Continua **dispensada**: nada muda"
+     },
+     {
+      "tema": "Início",
+      "art": "IN 2.349/2026",
+      "antes": "Regra antiga valia até 31/12/2026",
+      "agora": "Novas regras a partir de **1º/01/2027**"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-17-in-rfb-2353-dirbi-211-itens",
+   "setor": "fiscal",
+   "data": "2026-12-17",
+   "impacto": "medio",
+   "multa": true,
+   "cliente": false,
+   "aguardando": true,
+   "titulo": "Dirbi: lista de benefícios fiscais sobe para 211 itens e passa a incluir a CBS a partir de janeiro/2027 (IN RFB nº 2.353/2026)",
+   "orgao": "Receita Federal",
+   "resumo": "A Instrução Normativa RFB nº 2.353, de 30/11/2026, divulgada pela Receita em 17/12/2026, atualiza a lista de benefícios que devem ser informados na Dirbi, a declaração mensal em que a empresa conta à Receita quanto deixou de pagar por usar benefícios fiscais. A lista passa de 173 para 211 itens (38 novos, do 174 ao 211), a CBS entra entre os tributos da declaração e as informações de PIS/Cofins, inclusive na importação, foram atualizadas. Os novos itens são obrigatórios a partir do período de janeiro de 2027. A Dirbi é entregue até o dia 20 do segundo mês seguinte.",
+   "quem": "Empresas que usam benefícios fiscais federais (alíquota zero, isenção, redução de base, regimes especiais) e precisam entregar a Dirbi",
+   "acao": "Informar à Moreira todos os benefícios fiscais usados pela empresa para conferirmos se estão entre os novos itens da Dirbi a partir de janeiro/2027.",
+   "fonte_nome": "Receita Federal (gov.br)",
+   "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi",
+   "comunicado": "Prezado(a) cliente,\n\nA Receita Federal publicou a Instrução Normativa nº 2.353/2026, divulgada em 17/12/2026, que aumenta a lista de benefícios fiscais que precisam ser informados na Dirbi. A Dirbi é a declaração mensal em que a empresa conta à Receita quanto deixou de pagar de imposto por usar algum benefício (como alíquota zero ou isenção). As mudanças valem a partir das informações de janeiro de 2027.\n\n1) A lista ficou maior\nA lista de benefícios passou de 173 para 211 itens. São 38 benefícios novos que agora também precisam ser declarados.\nExemplo: uma empresa que vende produto com alíquota zero de PIS/Cofins pode passar a ter que informar esse benefício.\n\n2) A CBS entra na declaração\nA CBS, o novo imposto federal que substitui o PIS e a Cofins, passa a fazer parte da Dirbi. Os dados de PIS/Cofins, inclusive na importação, também foram atualizados.\n\n3) Quando entregar\nA Dirbi é entregue até o dia 20 do segundo mês seguinte. A de janeiro/2027, com os novos itens, vence em 20/03/2027.\n\n4) Atenção à multa\nDeixar de entregar, entregar com atraso ou com erro pode gerar multa prevista em lei.\n\nO que fazer agora\n• Envie à Moreira a lista dos benefícios fiscais que sua empresa usa.\n• Avise se começou a usar algum benefício novo em 2027.\n• Não deixe de responder aos pedidos de informação da nossa equipe sobre vendas com alíquota zero ou isenção.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,\nMoreira Contabilidade",
+   "card_tema": "Declarações",
+   "card_titulo": "Dirbi com mais itens",
+   "card_destaque": "211 benefícios na lista",
+   "card_sub": "A Receita aumentou a lista de benefícios fiscais que a empresa precisa informar todo mês na Dirbi. A CBS também entra na declaração a partir das informações de janeiro de 2027.",
+   "card_pontos": [
+    "Lista passa de 173 para 211 benefícios",
+    "38 benefícios novos a declarar",
+    "A CBS entra na Dirbi",
+    "Vale a partir de janeiro de 2027",
+    "A de janeiro/2027 vence em **20/03/2027**"
+   ],
+   "card_quando": "A partir do período de janeiro de 2027",
+   "card_acao": "Envie à Moreira a lista dos benefícios fiscais que sua empresa usa.",
+   "fonte_card": "Receita Federal · IN RFB nº 2.353/2026",
+   "secoes": [
+    {
+     "t": "1. A lista de benefícios ficou maior",
+     "p": [
+      "A lista de benefícios da Dirbi passou de **173** para **211** itens, com 38 novos (do 174 ao 211)."
+     ],
+     "art": "IN RFB nº 2.353/2026, Anexo Único"
+    },
+    {
+     "t": "2. CBS entra na Dirbi",
+     "p": [
+      "A CBS passa a fazer parte dos tributos da declaração, e as informações de PIS/Cofins, inclusive na importação, foram atualizadas."
+     ],
+     "art": "IN RFB nº 2.353/2026"
+    },
+    {
+     "t": "3. Prazo de entrega",
+     "p": [
+      "A Dirbi é mensal e vence até o **dia 20 do segundo mês seguinte**."
+     ],
+     "ex": "Informações de janeiro/2027 vão até 20/03/2027.",
+     "art": "IN RFB nº 2.198/2024"
+    },
+    {
+     "t": "Quando passa a valer",
+     "p": [
+      "Os novos itens são obrigatórios a partir do período de **janeiro de 2027**."
+     ],
+     "art": "IN RFB nº 2.353/2026"
+    }
+   ],
+   "quadro": {
+    "titulo": "IN RFB nº 2.353/2026",
+    "sub": "Dirbi: o que mudou",
+    "por_parte": 5,
+    "linhas": [
+     {
+      "tema": "Tamanho da lista",
+      "art": "Anexo Único",
+      "antes": "**173** benefícios na lista",
+      "agora": "**211** benefícios (38 novos, itens 174 a 211)"
+     },
+     {
+      "tema": "CBS",
+      "art": "IN 2.353/2026",
+      "antes": "Não havia regra sobre isso",
+      "agora": "A **CBS** passa a ser informada na Dirbi"
+     },
+     {
+      "tema": "Início",
+      "art": "IN 2.353/2026",
+      "antes": "Lista antiga",
+      "agora": "Novos itens a partir de **janeiro/2027**"
      }
     ]
    }
