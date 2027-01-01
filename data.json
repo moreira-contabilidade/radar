@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T19:55:00Z",
+ "gerado_em": "2027-01-01T10:50:11Z",
  "prazos": [
   {
    "data": "2026-11-30",
@@ -4018,9 +4018,9 @@
    "multa": false,
    "titulo": "Gasolina e etanol: PIS/Cofins e Cide continuam zerados até 31/12/2026 (Decreto nº 13.200/2026)",
    "orgao": "Presidência da República",
-   "resumo": "O Decreto nº 13.200, de 9 de dezembro de 2026, publicado no Diário Oficial da União de 10/12/2026, prorrogou até 31 de dezembro de 2026 a alíquota zero do PIS/Pasep e da Cofins sobre a gasolina e o etanol hidratado combustível e a alíquota zero da Cide sobre a gasolina. A medida anterior (Decreto nº 13.159/2026) valia só até 9/12/2026; com o novo decreto não houve interrupção, porque o período vai de 10 de outubro a 31 de dezembro de 2026. A ajuda do governo aos produtores de etanol também foi estendida até 31/12/2026. O decreto vale desde a publicação.",
+   "resumo": "Atualizado em 01/01/2027: o Decreto nº 13.226/2026 (DOU de 31/12/2026) mudou a regra para janeiro/2027 — o PIS/Cofins da gasolina volta com desconto (R$ 17,81 e R$ 82,21 por m³), enquanto a Cide da gasolina e o PIS/Cofins do etanol seguem zerados até 31/01/2027. O Decreto nº 13.200, de 9 de dezembro de 2026, publicado no Diário Oficial da União de 10/12/2026, prorrogou até 31 de dezembro de 2026 a alíquota zero do PIS/Pasep e da Cofins sobre a gasolina e o etanol hidratado combustível e a alíquota zero da Cide sobre a gasolina. A medida anterior (Decreto nº 13.159/2026) valia só até 9/12/2026; com o novo decreto não houve interrupção, porque o período vai de 10 de outubro a 31 de dezembro de 2026. A ajuda do governo aos produtores de etanol também foi estendida até 31/12/2026. O decreto vale desde a publicação.",
    "quem": "Postos de combustíveis, distribuidoras, importadores, produtores e cooperativas de etanol, e empresas que gastam muito com combustível (transportadoras, frotas, entregas).",
-   "acao": "Postos e revendas: manter alíquota zero de PIS/Cofins nas notas e na EFD-Contribuições até 31/12/2026 e se preparar para a possível volta da cobrança em 1º/01/2027.",
+   "acao": "Veja a notícia do Decreto nº 13.226/2026 sobre as regras de janeiro/2027. Até 31/12/2026 valeu a alíquota zero.",
    "fonte_nome": "Planalto · Decreto nº 13.200/2026",
    "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13200.htm",
    "comunicado": "Prezado(a) cliente,\n\nO Governo Federal publicou no Diário Oficial de 10/12/2026 o Decreto nº 13.200/2026. Ele mantém zerados até 31 de dezembro de 2026 dois tributos federais sobre a gasolina e o etanol. A regra anterior acabava em 9 de dezembro, então quem vende ou compra combustível precisava saber se a cobrança ia voltar. Não voltou: continua tudo zerado até o fim do ano.\n\n1) PIS e Cofins zerados até 31/12\nPIS e Cofins são contribuições federais cobradas sobre o faturamento. Na venda e na importação de gasolina e de etanol hidratado combustível, elas continuam com alíquota zero até 31/12/2026.\nExemplo: o posto que emitiu nota de gasolina no dia 10/12 continua usando a alíquota zero de PIS/Cofins, como vinha fazendo.\n\n2) Cide da gasolina também zerada\nA Cide é uma contribuição federal cobrada sobre combustíveis. Na gasolina, ela segue zerada no mesmo período.\n\n3) Não houve 'buraco' entre um decreto e outro\nO novo decreto fixa o período de 10 de outubro a 31 de dezembro de 2026. Assim, os dias 10 e 11 de dezembro também ficam cobertos pela alíquota zero.\n\n4) Ajuda aos produtores de etanol continua\nA ajuda do governo (subvenção) aos produtores de etanol também foi estendida até 31/12/2026.\n\nO que fazer agora\n• Postos e revendas: manter as notas e o cálculo do PIS/Cofins com alíquota zero até 31/12/2026.\n• Se alguma nota foi emitida com cobrança nos dias 10 ou 11/12, fale com a gente para corrigir.\n• Frotas e transportadoras: planejar o orçamento de janeiro, porque, sem nova prorrogação, a cobrança pode voltar em 1º/01/2027.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
@@ -6518,6 +6518,94 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-31-decreto-13226-combustiveis-janeiro",
+   "setor": "fiscal",
+   "data": "2026-12-31",
+   "impacto": "medio",
+   "multa": false,
+   "cliente": false,
+   "aguardando": true,
+   "titulo": "Combustíveis em janeiro/2027: PIS/Cofins da gasolina volta em parte; Cide da gasolina e PIS/Cofins do etanol seguem zerados até 31/01 (Decreto nº 13.226/2026)",
+   "orgao": "Presidência da República",
+   "resumo": "O Decreto nº 13.226, de 30 de dezembro de 2026, publicado no Diário Oficial da União de 31/12/2026, define como fica a cobrança federal sobre gasolina e etanol em janeiro de 2027. De 1º a 31/01/2027, o PIS/Pasep e a Cofins da gasolina deixam de ser zero e passam a R$ 17,81 e R$ 82,21 por metro cúbico (1.000 litros), valor ainda reduzido em relação à cobrança cheia. A Cide da gasolina continua zerada até 31/01/2027, e o PIS/Cofins do etanol hidratado combustível também continua zerado até 31/01/2027. O decreto vale desde a publicação.",
+   "quem": "Postos de combustíveis, distribuidoras, importadores e produtores de etanol, e empresas que gastam muito com combustível (transportadoras, frotas, entregas).",
+   "acao": "Postos e revendas: a partir de 1º/01/2027, conferir com o fornecedor e no sistema de notas os novos valores de PIS/Cofins da gasolina; etanol segue com alíquota zero até 31/01/2027.",
+   "fonte_nome": "Planalto · Decreto nº 13.226/2026",
+   "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm",
+   "comunicado": "Prezado(a) cliente,\n\nO Governo Federal publicou no Diário Oficial de 31/12/2026 o Decreto nº 13.226/2026. Ele diz como ficam, em janeiro de 2027, os tributos federais sobre a gasolina e o etanol. A regra anterior zerava tudo só até 31/12/2026. Agora, parte da cobrança volta na gasolina e o resto continua zerado até 31 de janeiro. Isso pode mexer no preço do combustível e no custo de quem tem frota.\n\n1) Gasolina: PIS e Cofins voltam, mas ainda com desconto\nPIS e Cofins são contribuições federais cobradas sobre o faturamento. Na gasolina, elas saem do zero e passam a R$ 17,81 (PIS) e R$ 82,21 (Cofins) por metro cúbico, ou seja, a cada 1.000 litros. Esse valor ainda é bem menor que a cobrança cheia. Vale de 1º a 31 de janeiro de 2027.\nExemplo: em 1.000 litros de gasolina, somando PIS e Cofins, a cobrança fica em cerca de R$ 100,02, algo perto de 10 centavos por litro.\n\n2) Cide da gasolina continua zerada\nA Cide é uma contribuição federal cobrada sobre combustíveis. Na gasolina, ela segue zerada até 31/01/2027.\n\n3) Etanol continua sem PIS e Cofins\nNo etanol hidratado combustível (o álcool da bomba), o PIS e a Cofins continuam zerados até 31/01/2027.\n\n4) Gasolina de aviação fica de fora\nAs regras da gasolina não valem para a gasolina de aviação.\n\nO que fazer agora\n• Postos e revendas: conferir com a distribuidora e no sistema de notas os novos valores de PIS/Cofins da gasolina desde 1º/01/2027.\n• Etanol: manter a alíquota zero de PIS/Cofins nas notas até 31/01/2027.\n• Frotas e transportadoras: prever um pequeno aumento no custo da gasolina em janeiro e acompanhar o que vale a partir de fevereiro.\n\nQualquer dúvida, é só chamar a nossa equipe no WhatsApp (94) 99119-8085.\n\nAtenciosamente,",
+   "secoes": [
+    {
+     "t": "1. Gasolina: PIS e Cofins voltam com desconto",
+     "p": [
+      "De **1º a 31 de janeiro de 2027**, o PIS/Pasep da gasolina fica em **R$ 17,81** e a Cofins em **R$ 82,21** por metro cúbico (1.000 litros).",
+      "É uma cobrança reduzida: o decreto fixa um redutor de 0,8738 sobre o valor cheio. A gasolina de aviação fica de fora."
+     ],
+     "ex": "Em 1.000 litros de gasolina, PIS e Cofins somam cerca de R$ 100,02 (perto de 10 centavos por litro).",
+     "art": "art. 1º · Decreto nº 13.226/2026 (altera o Decreto nº 5.059/2004)"
+    },
+    {
+     "t": "2. Cide da gasolina segue zerada",
+     "p": [
+      "A Cide-Combustíveis da gasolina continua **zerada** de 10/10/2026 até **31/01/2027**."
+     ],
+     "art": "art. 2º · Decreto nº 13.226/2026 (altera o Decreto nº 5.060/2004)"
+    },
+    {
+     "t": "3. Etanol segue sem PIS e Cofins",
+     "p": [
+      "No **etanol hidratado combustível**, o PIS/Pasep e a Cofins continuam zerados de 10/10/2026 até **31/01/2027**."
+     ],
+     "art": "art. 3º · Decreto nº 13.226/2026 (altera o Decreto nº 13.134/2026)"
+    },
+    {
+     "t": "4. Quando passa a valer",
+     "p": [
+      "O decreto vale desde a publicação, em **31/12/2026**. As regras de janeiro valem até **31/01/2027**; para fevereiro, será preciso acompanhar nova norma."
+     ],
+     "art": "art. 4º · Decreto nº 13.226/2026"
+    }
+   ],
+   "quadro": {
+    "titulo": "Decreto nº 13.226/2026",
+    "sub": "Combustíveis: como fica em janeiro/2027",
+    "por_parte": 5,
+    "linhas": [
+     {
+      "tema": "PIS/Cofins da gasolina",
+      "art": "art. 1º",
+      "antes": "**Zerados** até 31/12/2026 (Decreto nº 13.200/2026).",
+      "agora": "Em janeiro/2027: **R$ 17,81** (PIS) e R$ 82,21 (Cofins) por m³."
+     },
+     {
+      "tema": "Cide da gasolina",
+      "art": "art. 2º",
+      "antes": "Zerada até **31/12/2026**.",
+      "agora": "Zerada até **31/01/2027**."
+     },
+     {
+      "tema": "PIS/Cofins do etanol",
+      "art": "art. 3º",
+      "antes": "Zerados até **31/12/2026**.",
+      "agora": "Zerados até **31/01/2027**."
+     }
+    ]
+   },
+   "card_tema": "Combustíveis",
+   "card_titulo": "Gasolina e etanol",
+   "card_destaque": "Regras de janeiro/2027",
+   "card_sub": "O Decreto nº 13.226/2026 fez o PIS/Cofins da gasolina voltar com desconto em janeiro. A Cide da gasolina e o PIS/Cofins do etanol seguem zerados até **31/01/2027**.",
+   "card_pontos": [
+    "Gasolina: PIS de R$ 17,81 e Cofins de R$ 82,21 a cada 1.000 litros",
+    "Cerca de 10 centavos por litro somando os dois",
+    "Cide da gasolina continua zerada",
+    "Etanol continua sem PIS e Cofins",
+    "Gasolina de aviação fica de fora"
+   ],
+   "card_quando": "De 1º a 31 de janeiro de 2027",
+   "card_acao": "Postos: conferir os novos valores nas notas da gasolina. Frotas: prever o custo de janeiro.",
+   "fonte_card": "Planalto · Decreto nº 13.226/2026"
   }
  ]
 }
